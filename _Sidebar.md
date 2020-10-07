@@ -1,3 +1,3 @@
 [Home](home)\
-**Dead Center**
+### Dead Center
 * [1 - Hotel](c1m1)
