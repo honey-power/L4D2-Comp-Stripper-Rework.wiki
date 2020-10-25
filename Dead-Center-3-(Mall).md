@@ -59,6 +59,7 @@
 > **Developer Note:** This appears to be left over content from when the map had a different, more dark aesthetic.
 
 ### Props
+* Added various fence covers around the map.
 
 ### Ladder Attack Nerf
 
