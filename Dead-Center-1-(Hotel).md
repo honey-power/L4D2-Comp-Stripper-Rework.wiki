@@ -36,16 +36,24 @@
 ### Exploits Blocked
 * Blocked standing on the pointed pipe in the saferoom.
 * Blocked skipping the first floor by jumping from the left-side balconies.
-<img src="https://i.imgur.com/FLWBGM4.jpeg" width="400">
-
+* Blocked skipping the first floor by dropping from the window by the elevator shaft.
+* Blocked skipping the first floor by dropping to the lower ledge in the outside section.
 
 ### Out of Bounds
+* Blocked survivors getting on the roof at the first outside section.
+* Blocked survivors from getting out of the map through the windows above the end saferoom area.
 
 ### Stuck Spots
+* Blocked a stuck spot on top of the suitcase pile before the kitchen.
+* Blocked a stuck spot on top of the saferoom door barricade.
+* Blocked a stuck spot on top of the saferoom photocopier.
 
 ### Nuisance & Quality of Life Changes
 
 ### Props
+* Added an AC unit in the saferoom for the weapon spawns and a potential SI spawn.
+* Added railings around the first outside section to reduce the ease of death charges.
+<img src="https://i.imgur.com/jpgMKPT.jpg" width="400">
 
 ### Ladder Attack Nerf
 
