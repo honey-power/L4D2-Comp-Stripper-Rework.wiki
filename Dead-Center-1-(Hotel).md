@@ -77,6 +77,7 @@
 * Removed the push triggers around the fires on the ground floor.
 * Reduced the damage of the 2 overlapping fire triggers before the end saferoom to 8 damage each (from 10).
 <img src="https://i.imgur.com/fBTaq7Q.jpg" width="400">
+
 > **Developer Note:** These fire triggers did far more damage than any other fire on this map. The damage was reduced lessen the changes of it being almost a guarrenteed kill on an incapped survivor here, but still keeping it dangerous.
 * Infected will no longer be killed by going near the glass above the end saferoom area.
 
