@@ -6,12 +6,12 @@
 ## [Map number - map name]
 
 ### Distance Points
-**Rework:**
-**Vanilla:**
+**Vanilla:**  
+**Rework:**  
 
 ### Tank Ban Range
-**Rework:**
-**Vanilla:**
+**Vanilla:**  
+**Rework:**  
 
 ### Finite Event Horde
 **Horde Limit:**
