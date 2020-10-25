@@ -74,12 +74,13 @@ Blocked a stuck spot on top of the saferoom photocopier.
 
 ### Props
 * Added a street light to the street near the start behind the tent.
-<img src="<img src="https://i.imgur.com/oPnXWN6.jpeg" width="400">" width="400">
+<img src="https://i.imgur.com/oPnXWN6.jpeg" width="400">
 
 * Added a hedge at the highway sign above the underpass street soinfected can jump on the sign to reach the other side.
-<img src="<img src="https://i.imgur.com/CMgTBNj.jpg" width="400">" width="400">
+<img src="https://i.imgur.com/CMgTBNj.jpg" width="400">
 
 * Added some plywood by the green dumpster to make spawning here slightly easier.
+https://i.imgur.com/llh4KQP.jpeg
 
 ### Ladder Attack Nerf
 
