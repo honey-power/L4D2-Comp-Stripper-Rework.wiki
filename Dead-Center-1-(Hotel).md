@@ -58,7 +58,7 @@
 * Added some vending machines to the banquet hall for some extra spawns.
 * Added some extra props by the end saferoom for spawns.
 
-<img src="https://i.imgur.com/4bJyJPP.jpg" width="300"> <img src="https://i.imgur.com/fhUBUxq.jpg" width="300"> <img src="https://i.imgur.com/WPvzwSU.jpg" width="300">
+<img src="https://i.imgur.com/4bJyJPP.jpg" width="400"> <img src="https://i.imgur.com/fhUBUxq.jpg" width="400"> <img src="https://i.imgur.com/WPvzwSU.jpg" width="400">
 
 ### Ladder Attack Nerf
 
