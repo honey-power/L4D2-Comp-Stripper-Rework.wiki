@@ -80,11 +80,19 @@ Blocked a stuck spot on top of the saferoom photocopier.
 <img src="https://i.imgur.com/CMgTBNj.jpg" width="400">
 
 * Added some plywood by the green dumpster to make spawning here slightly easier.
-https://i.imgur.com/llh4KQP.jpeg
+<img src="https://i.imgur.com/llh4KQP.jpeg" width="400">
+
+* Added a crashed bus after the event.
+<img src="https://i.imgur.com/LE4BoS5.jpeg" width="400">
+
+* Added some props by the end saferoom for extra spawns.
+    * Pictured: Bus, hedges, van.
+<img src="https://i.imgur.com/vBWe4g4.jpg" width="400"> <img src="https://i.imgur.com/0ChoSAY.jpeg" width="400"> <img src="https://i.imgur.com/dkLVKXB.jpg" width="400">
 
 ### Ladder Attack Nerf
 
 ### Map Sounds
+* Event alarm fades out after a few seconds.
 
 ### Particles and Visual Effects
 
