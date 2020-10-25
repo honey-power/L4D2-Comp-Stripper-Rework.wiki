@@ -31,12 +31,25 @@
 ### Saferoom Items
 
 ### Map Items
+* Added pickups for all of the alternative weapon skins in the gun store.
+* Added the Counter Strike: Source weapons to the gun store.
 
 ### Ammo Piles
 
 ### Hittables
+* Moved the hittable police car from the bottom of the ramp by saferoom to the back area behind the tent.
+<img src="https://i.imgur.com/RONpvKr.jpg" width="400">
 
 ### Exploits Blocked
+* Blocked survivors from standing on both of the white trucks.
+* Blocked survivors from climbing up all the generator poles.
+* Blocked survivors from standing on the edge of the tent at the start of the map.
+* Blocked survivors from standing on the hedges at the start of the map.
+* Blocked survivors from standing on the electrical box outside before the one way drop.
+* Blocked survivors from standing on the raised up platform by the stairs at the one way drop.
+<img src="https://i.imgur.com/dE2Nb3e.jpg" width="400">
+
+> **Developer Note:** This is to prevent survivors from climbing on the props in this area and blocking spawns, and prevents returning back up the one way drop with a strafe jump
 
 ### Out of Bounds
 
