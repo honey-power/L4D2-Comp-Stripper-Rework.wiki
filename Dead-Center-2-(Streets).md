@@ -50,6 +50,7 @@
 <img src="https://i.imgur.com/dE2Nb3e.jpg" width="400">
 
 > **Developer Note:** This is to prevent survivors from climbing on the props in this area and blocking spawns, and prevents returning back up the one way drop with a strafe jump
+* Blocked being able to stand on the highway sign on the street under the walkway.
 
 ### Out of Bounds
 
