@@ -2,17 +2,18 @@
 ## [Map number - map name]
 
 ### Distance Points
-**Vanilla:**  
-**Zonemod 1.9.9:**  
-**Rework:**  
+**Vanilla:**
+**Zonemod 1.9.9:**
+**Rework:**
 
 ### Tank Ban Range
-**Vanilla:**  
-**Zonemod 1.9.9:**  
-**Rework:**  
+**Vanilla:**
+**Zonemod 1.9.9:**
+**Rework:**
 
-### Finite Event Horde
-**Horde Limit:**
+### Finite Event Horde Limit
+**Zonemod 1.9.9:**
+**Rework:**
 
 <hr>
 
