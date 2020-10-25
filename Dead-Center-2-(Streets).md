@@ -2,17 +2,19 @@
 ## 2 - Streets
 
 ### Distance Points
-**Vanilla:**  
-**Zonemod 1.9.9:**  
-**Rework:**  
+**Vanilla:** 600  
+**Zonemod 1.9.9:** 600  
+**Rework:** 600  
 
 ### Tank Ban Range
-**Vanilla:**  
-**Zonemod 1.9.9:**  
-**Rework:**  
+**Vanilla:** N/A  
+**Zonemod 1.9.9:** N/A  
+**Rework:** N/A  
 
-### Finite Event Horde
-**Horde Limit:**
+### Event Horde Limit
+**Vanilla:**  
+**Zonemod 1.9.9:** 120  
+**Rework:** 150  
 
 <hr>
 
