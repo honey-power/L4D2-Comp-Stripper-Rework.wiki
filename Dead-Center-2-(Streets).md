@@ -68,7 +68,6 @@ Blocked a stuck spot on top of the saferoom photocopier.
 * Added a highway sign by the one way drop to show where the skybox / invisible wall cuts through the map.
 <img src="https://i.imgur.com/oPnXWN6.jpeg" width="400">
 
-* Fully opened up the roof above the one way drop.
 * Ghost SI can now pass through the Save 4 Less doors before the event has started.
 * Improved clipping on various car stoppers around the parking lot / event area.
 
@@ -98,6 +97,12 @@ Blocked a stuck spot on top of the saferoom photocopier.
 ### Particles and Visual Effects
 
 ### Clips
+* Removed some infected clips added by the Last Stand update:
+    * Opened up the area at the back of the street near the start.
+    * Opened up the at the back of the underpass.
+    * Opened up the area above the bridge near the start past the billboard.
+    * Fully opened up the roof above the one way drop.
+    * Removed a clip above the end saferoom.
 
 ### Triggers
 
@@ -111,5 +116,3 @@ Blocked a stuck spot on top of the saferoom photocopier.
 ### Tank Spawn Fix
 
 Non-stripper changes, e.g. config changes, spit block, spawns, tank spawn warps/fixes
-
-`**Developer Note:**`
