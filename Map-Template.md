@@ -13,8 +13,6 @@
 **Rework:**
 **Vanilla:**
 
-### Flow Distance Changes
-
 ### Finite Event Horde
 **Horde Limit:**
 
