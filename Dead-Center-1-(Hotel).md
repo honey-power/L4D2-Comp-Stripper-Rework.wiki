@@ -2,8 +2,7 @@
 ## 1 - Hotel
 
 ### Distance Points
-**Rework:** 400  
-**Vanilla:** 500
+**Rework:** 400 (**Vanilla:** 500)
 
 ### Tank Ban Range
 **Rework:** 38% - 79%  
