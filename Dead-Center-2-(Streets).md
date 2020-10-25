@@ -1,5 +1,4 @@
-# Dead Center
-## 2 - Streets
+# Dead Center 2 - Streets
 
 ### Distance Points
 **Vanilla:** 600  
