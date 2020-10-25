@@ -66,11 +66,16 @@
 * Removed the chopper sound effect during the intro.
 
 ### Particles and Visual Effects
-* Removed the effect sequences for the hotel walls / ceiling burning and collapsing.
+* Removed the effect sequences for the hotel walls / ceiling burning.
+* Reduced the density of the fog and smoke on the ground floor.
+* Removed the contrast effect on the ground floor made objects difficult to see.
 
 ### Clips
 
 ### Triggers
+* Removed the push triggers around the fires on the ground floor.
+* Reduced the damage of the 2 overlapping fire triggers before the end saferoom to 8 damage (from 10)
+> **Developer Note:** These fire triggers did far more damage than any other fire on this map. The damage was reduced lessen the changes of it being almost a guarrenteed kill on an incapped survivor here, but still keeping it dangerous.
 
 ### Infected Ladders
 
