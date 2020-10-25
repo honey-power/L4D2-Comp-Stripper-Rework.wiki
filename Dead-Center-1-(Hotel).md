@@ -14,6 +14,7 @@
 ### Director Modification
 
 ### Event Modification
+The elevator door will open automatically 30 seconds after reaching the ground floor.
 
 ### Saferoom Items
 
