@@ -53,7 +53,7 @@
 ### Props
 * Added an AC unit in the saferoom for the weapon spawns and a potential SI spawn.
 * Added railings around the first outside section to reduce the ease of death charges.
-<img src="https://i.imgur.com/jpgMKPT.jpg" width="400">
+<img src="https://i.imgur.com/jpgMKPT.jpg" width="600">
 
 ### Ladder Attack Nerf
 
