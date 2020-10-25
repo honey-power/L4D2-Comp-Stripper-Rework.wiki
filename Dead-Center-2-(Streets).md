@@ -107,6 +107,16 @@ Blocked a stuck spot on top of the saferoom photocopier.
 ### Triggers
 
 ### Infected Ladders
+* Added a ladder to prevent infected from getting stuck behind the barricade at the back of the street near the start.
+* Added a ladder to get over the hedges from the side at the bottom of the ramp near the start.
+<img src="https://i.imgur.com/5xXXcta.jpeg" width="400">
+
+* Added a ladder to get above the back of the underpass.
+https://i.imgur.com/5xXXcta.jpeg
+
+* Added a ladder to climb over the fence at the back of the underpass.
+
+* Added a ladder to prevent infected from getting stuck behind the fence at the back of the underpass.
 
 ### [Map Specific Changes]
 <hr>
