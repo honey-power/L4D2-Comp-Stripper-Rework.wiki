@@ -22,8 +22,7 @@
 ### Map Items
 * Added a single pickup magnum on the cleaning cart just outside the saferoom.
 * Added a single pickup Pump Shotgun and Unsilenced SMG on the cleaning cart on the corner of the first hallway
-`**Developer Note:** This is to make the beginning section of the map more balanced and enjoyable for survivors, as well as encouraging players to leave the saferoom if they want everyone to have a gun for the early tank, forcing them to let infected spawn in the saferoom.`
-> Test
+> **Developer Note:** This is to make the beginning section of the map more balanced and enjoyable for survivors, as well as encouraging players to leave the saferoom if they want everyone to have a gun for the early tank, forcing them to let infected spawn in the saferoom.
 
 ### Ammo Piles
 
