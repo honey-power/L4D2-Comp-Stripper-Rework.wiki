@@ -1,7 +1,5 @@
-`
-> **Developer Note:** 
-<img src="image" width="400">
-`
+`> **Developer Note:**`
+`<img src="image" width="400">`
 
 # [Campaign name]
 ## [Map number - map name]
