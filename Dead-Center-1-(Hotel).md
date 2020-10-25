@@ -13,6 +13,11 @@
 <img src="https://i.imgur.com/3d5QK5p.jpg" width="400"> <img src="https://i.imgur.com/RTCSl8H.jpg" width="400">
 > **Developer Note:** This should help add a bit of variety to the tank spawns on this map.
 
+### Event Horde Limit
+**Vanilla:**  
+**Zonemod 1.9.9:**  
+**Rework:**  
+
 <hr>
 
 ### Director Modification
