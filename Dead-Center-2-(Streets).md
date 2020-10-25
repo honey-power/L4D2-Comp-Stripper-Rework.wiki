@@ -51,14 +51,35 @@
 
 > **Developer Note:** This is to prevent survivors from climbing on the props in this area and blocking spawns, and prevents returning back up the one way drop with a strafe jump
 * Blocked being able to stand on the highway sign on the street under the walkway.
+* Blocked survivors from standing on the fence at the end of the street under the walkway.
+* Removed a traffic barrel that could be used to skip taking the stairs at the street under the walkway.
+* Blocked survivors from standing on top of and behind fence above the stairs leading to the walkway.
 
 ### Out of Bounds
+* Blocked players from getting out of bounds above the start saferoom.
+* Blocked infected going too far out of bounds behind the street at the underpass near the start.
 
 ### Stuck Spots
+Blocked a stuck spot on top of the saferoom door barricade.
+Blocked a stuck spot on top of the saferoom photocopier.
 
 ### Nuisance & Quality of Life Changes
+* Made all of the red trashbags on the map solid.
+* Added a highway sign by the one way drop to show where the skybox / invisible wall cuts through the map.
+<img src="https://i.imgur.com/oPnXWN6.jpeg" width="400">
+
+* Fully opened up the roof above the one way drop.
+* Ghost SI can now pass through the Save 4 Less doors before the event has started.
+* Improved clipping on various car stoppers around the parking lot / event area.
 
 ### Props
+* Added a street light to the street near the start behind the tent.
+<img src="<img src="https://i.imgur.com/oPnXWN6.jpeg" width="400">" width="400">
+
+* Added a hedge at the highway sign above the underpass street soinfected can jump on the sign to reach the other side.
+<img src="<img src="https://i.imgur.com/CMgTBNj.jpg" width="400">" width="400">
+
+* Added some plywood by the green dumpster to make spawning here slightly easier.
 
 ### Ladder Attack Nerf
 
