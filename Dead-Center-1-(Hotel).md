@@ -36,7 +36,7 @@
 ### Exploits Blocked
 * Blocked standing on the pointed pipe in the saferoom.
 * Blocked skipping the first floor by jumping from the left-side balconies.
-<img src="https://i.imgur.com/FLWBGM4.jpeg" width="720">
+<img src="https://i.imgur.com/FLWBGM4.jpeg" width="400">
 
 
 ### Out of Bounds
