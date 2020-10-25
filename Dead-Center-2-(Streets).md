@@ -87,6 +87,7 @@ Blocked a stuck spot on top of the saferoom photocopier.
 
 * Added some props by the end saferoom for extra spawns.
     * Pictured: Bus, hedges, van.
+
 <img src="https://i.imgur.com/vBWe4g4.jpg" width="400"> <img src="https://i.imgur.com/0ChoSAY.jpeg" width="400"> <img src="https://i.imgur.com/dkLVKXB.jpg" width="400">
 
 ### Ladder Attack Nerf
