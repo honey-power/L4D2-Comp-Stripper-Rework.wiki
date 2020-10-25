@@ -53,7 +53,7 @@
 ### Props
 * Added an AC unit in the saferoom for the weapon spawns and a potential SI spawn.
 * Added railings around the first outside section to reduce the ease of death charges.
-<img src="https://i.imgur.com/jpgMKPT.jpg" width="600"> 
+<img src="https://i.imgur.com/jpgMKPT.jpg" width="600">  
 * Added some vending machines to the banquet hall for some extra spawns.
 * Added some extra props by the end saferoom for spawns.
 <img src="https://i.imgur.com/4bJyJPP.jpg" width="300"> <img src="https://i.imgur.com/fhUBUxq.jpg" width="300"> <img src="https://i.imgur.com/WPvzwSU.jpg" width="300">
