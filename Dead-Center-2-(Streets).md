@@ -111,7 +111,7 @@ Blocked a stuck spot on top of the saferoom photocopier.
 <img src="https://i.imgur.com/5xXXcta.jpeg" width="400">
 
 * Added a ladder to get above the back of the underpass.
-<img src="https://i.imgur.com/5xXXcta.jpeg" width="400">
+<img src="https://i.imgur.com/WB0ebCz.jpeg" width="400">
 
 * Added a ladder to climb over the fence at the back of the underpass.
 <img src="https://i.imgur.com/cjTApQj.jpg" width="400">
@@ -121,7 +121,7 @@ Blocked a stuck spot on top of the saferoom photocopier.
 <img src="https://i.imgur.com/0VETqp8.jpeg" width="400">
 
 * Added a ladder to climb onto the street from under the walkway.
-<img src="https://i.imgur.com/0VETqp8.jpeg" width="400">
+<img src="https://i.imgur.com/fg99SaS.jpeg" width="400">
 
 * Added a ladder to climb up the fence onto the raised platform by the van at the event.
 <img src="https://i.imgur.com/jqXyEKH.jpg" width="400">
