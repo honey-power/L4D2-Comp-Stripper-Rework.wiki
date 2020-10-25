@@ -40,7 +40,7 @@
 
 ### Map Items
 * Removed an impossible to reach item spawn at the start of the map.
-* The pill cabinet on the lower event route has been moved to the hallway on the other side of the wall it originally was.
+* The pill cabinet on the lower event route has been moved to the hallway on the other side of the wall from the room it was in.
 
 ### Ammo Piles
 
