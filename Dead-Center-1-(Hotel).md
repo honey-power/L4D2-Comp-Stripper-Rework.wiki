@@ -8,7 +8,7 @@
 ### Tank Ban Range
 **Vanilla:** 0% - 60%  
 **Rework:** 38% - 79%  
-<img src="https://i.imgur.com/3d5QK5p.jpg" width="400"> <img src="https://i.imgur.com/RTCSl8H.jpg" width="400">
+<img src="https://i.imgur.com/3d5QK5p.jpg" width="500"> <img src="https://i.imgur.com/RTCSl8H.jpg" width="500">
 > **Developer Note:** This should help add a bit of variety to the tank spawns on this map.
 
 <hr>
