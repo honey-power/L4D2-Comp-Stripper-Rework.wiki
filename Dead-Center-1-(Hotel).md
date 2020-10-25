@@ -56,7 +56,7 @@
 <img src="https://i.imgur.com/jpgMKPT.jpg" width="400">
 
 * Added some vending machines to the banquet hall for some extra spawns.
-* Added some extra props by the end saferoom for spawns.
+* Added some extra props (baggage cart, dresser, hotel chair, luggage pile) by the end saferoom for spawns.
 
 <img src="https://i.imgur.com/4bJyJPP.jpg" width="400"> <img src="https://i.imgur.com/fhUBUxq.jpg" width="400"> <img src="https://i.imgur.com/WPvzwSU.jpg" width="400">
 
