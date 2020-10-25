@@ -11,7 +11,8 @@
 **Zonemod 1.9.9:**  
 **Rework:**  
 
-### Finite Event Horde Limit
+### Event Horde Limit
+**Vanilla:**  
 **Zonemod 1.9.9:**  
 **Rework:**  
 
