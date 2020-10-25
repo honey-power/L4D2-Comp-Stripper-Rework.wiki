@@ -2,7 +2,7 @@
 
 `<img src="image" width="400">`
 
-# [Campaign Name] [Map #] - [Name]
+# [Campaign] [Map #] - [Map]
 
 ### Distance Points
 **Vanilla:**  
