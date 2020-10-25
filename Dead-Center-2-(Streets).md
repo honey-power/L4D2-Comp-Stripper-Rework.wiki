@@ -26,7 +26,7 @@
 <img src="https://i.imgur.com/t8piKWK.jpg" width="400">
 
 * Added a movable shopping cart by the stairs in the parking lot as an alternative way up.
-<img src="https://i.imgur.com/DKEpI6C.jpg" width="400">
+<img src="https://i.imgur.com/xzgA9S7.jpg" width="400">
 
 ### Saferoom Items
 
