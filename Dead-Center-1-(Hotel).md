@@ -6,11 +6,8 @@
 **Vanilla:** 500
 
 ### Tank Ban Range
-**Rework:** 38% - 79%
+**Rework:** 38% - 79%  
 **Vanilla:** 0% - 60%
-
-### Finite Event Horde
-**Horde Limit:**
 
 <hr>
 
