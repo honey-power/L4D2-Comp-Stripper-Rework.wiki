@@ -63,8 +63,10 @@
 ### Ladder Attack Nerf
 
 ### Map Sounds
+* Removed the chopper sound effect during the intro.
 
 ### Particles and Visual Effects
+* Removed the effect sequences for the hotel walls / ceiling burning and collapsing.
 
 ### Clips
 
