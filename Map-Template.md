@@ -16,13 +16,6 @@
 ### Tank Spawn Fixes
 [Describe any tank spawn fixes/tank warps]
 
-### Witch Ban Range
-**Rework:**
-**Vanilla:**
-
-### Witch Spawn Fixes
-[Describe any witch spawn fixes/witch warps]
-
 ### Flow Distance Changes
 [Describe any flow distance changes - needs looking into start_extra_dist etc]
 
