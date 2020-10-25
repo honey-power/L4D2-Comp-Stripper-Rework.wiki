@@ -2,11 +2,10 @@
 ## 1 - Hotel
 
 ### Distance Points
-**Rework:** 400 (**Vanilla:** 500)
+400 (**Vanilla:** 500)
 
 ### Tank Ban Range
-**Rework:** 38% - 79%  
-**Vanilla:** 0% - 60%
+38% - 79% (**Vanilla:** 0% - 60%)
 ![38%](https://i.imgur.com/yZpllyG.jpg)
 > **Developer Note:** This should help add a bit of variety to the tank spawns on this map.
 
