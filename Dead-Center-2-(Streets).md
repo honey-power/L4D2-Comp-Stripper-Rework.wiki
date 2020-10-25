@@ -12,7 +12,7 @@
 **Rework:** N/A  
 
 ### Event Horde Limit
-**Vanilla:**  
+**Vanilla:** Infinite  
 **Zonemod 1.9.9:** 120  
 **Rework:** 150  
 
