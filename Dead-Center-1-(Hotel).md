@@ -29,10 +29,12 @@
 > **Developer Note:** This is to make the beginning section of this map more balanced and enjoyable. The guns will encouraging players to leave the saferoom for the early tank, forcing them to let infected spawn in the saferoom in exchange for everyone having a gun.
 
 ### Ammo Piles
+* Added an ammo pile on the table in the map / conference room right of the saferoom.
 
 ### Hittables
 
 ### Exploits Blocked
+* Blocked standing on the pointed pipe in the saferoom.
 
 ### Out of Bounds
 
