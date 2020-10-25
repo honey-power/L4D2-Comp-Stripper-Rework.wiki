@@ -57,6 +57,7 @@
 ### Infected Ladders
 
 ### [Map Specific Changes]
+
 <hr>
 
 ### Spit Block
