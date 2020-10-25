@@ -112,17 +112,26 @@ Blocked a stuck spot on top of the saferoom photocopier.
 <img src="https://i.imgur.com/5xXXcta.jpeg" width="400">
 
 * Added a ladder to get above the back of the underpass.
-https://i.imgur.com/5xXXcta.jpeg
+<img src="https://i.imgur.com/5xXXcta.jpeg" width="400">
 
 * Added a ladder to climb over the fence at the back of the underpass.
+<img src="https://i.imgur.com/cjTApQj.jpg" width="400">
 
 * Added a ladder to prevent infected from getting stuck behind the fence at the back of the underpass.
+* Added a ladder to get on the roof before the one way drop from the opposite side.
+<img src="https://i.imgur.com/0VETqp8.jpeg" width="400">
 
-### [Map Specific Changes]
+* Added a ladder to climb onto the street from under the walkway.
+<img src="https://i.imgur.com/0VETqp8.jpeg" width="400">
+
+* Added a ladder to climb up the fence onto the raised platform by the van at the event.
+<img src="https://i.imgur.com/jqXyEKH.jpg" width="400">
+
+* Added a ladder to climb onto the tent at the end of the map.
+<img src="https://i.imgur.com/Nl5snEq.jpeg" width="400">
+
 <hr>
 
 ### Spit Block
 
 ### Tank Spawn Fix
-
-Non-stripper changes, e.g. config changes, spit block, spawns, tank spawn warps/fixes
