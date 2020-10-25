@@ -7,10 +7,12 @@
 
 ### Distance Points
 **Vanilla:**  
+**Zonemod 1.9.9:**  
 **Rework:**  
 
 ### Tank Ban Range
 **Vanilla:**  
+**Zonemod 1.9.9:**  
 **Rework:**  
 
 ### Finite Event Horde
