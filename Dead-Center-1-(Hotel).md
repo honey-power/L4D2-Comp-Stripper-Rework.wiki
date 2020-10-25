@@ -82,7 +82,10 @@
 
 ### Infected Ladders
 
-### [Map Specific Changes]
 <hr>
 
-Non-stripper changes, e.g. config changes, spit block, spawns, tank spawn warps/fixes
+### Spit Block
+* Spit does not deal damage in the elevator.
+
+### Tank Spawn Fix
+* Tanks that spawn on the ground floor before the survivors have reached the elevator will be warped up to the elevator.
