@@ -8,6 +8,8 @@
 ### Tank Ban Range
 **Rework:** 38% - 79%  
 **Vanilla:** 0% - 60%
+![38%](https://i.imgur.com/yZpllyG.jpg)
+> **Developer Note:** This should help add a bit of variety to the tank spawns on this map.
 
 <hr>
 
@@ -22,7 +24,7 @@
 ### Map Items
 * Added a single pickup magnum on the cleaning cart just outside the saferoom.
 * Added a single pickup Pump Shotgun and Unsilenced SMG on the cleaning cart on the corner of the first hallway
-> **Developer Note:** This is to make the beginning section of the map more balanced and enjoyable for survivors, as well as encouraging players to leave the saferoom if they want everyone to have a gun for the early tank, forcing them to let infected spawn in the saferoom.
+> **Developer Note:** This is to make the beginning section of this map more balanced and enjoyable. The guns will encouraging players to leave the saferoom for the early tank, forcing them to let infected spawn in the saferoom in exchange for everyone having a gun.
 
 ### Ammo Piles
 
