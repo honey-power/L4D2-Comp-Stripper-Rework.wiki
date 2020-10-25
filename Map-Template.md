@@ -14,13 +14,47 @@
 **Vanilla:**
 
 ### Flow Distance Changes
-[Describe any flow distance changes - needs looking into start_extra_dist etc]
 
 ### Finite Event Horde
 **Horde Limit:**
-[If map uses finite event horde feature instead of infinite events]
 
 <hr>
-All stripper changes
+
+### Director Modification
+
+### Event Modification
+
+### Saferoom Items
+
+### Map Items
+
+### Ammo Piles
+
+### Hittables
+
+### Exploits Blocked
+
+### Out of Bounds
+
+### Stuck Spots
+
+### Nuisance & Quality of Life Changes
+
+### Props
+
+### Ladder Attack Nerf
+
+### Map Sounds
+
+### Particles and Visual Effects
+
+### Clips
+
+### Triggers
+
+### Infected Ladders
+
+### [Map Specific Changes]
 <hr>
+
 Non-stripper changes, e.g. config changes, spit block, spawns, tank spawn warps/fixes
