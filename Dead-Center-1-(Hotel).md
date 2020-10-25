@@ -64,6 +64,7 @@
 
 ### Map Sounds
 * Removed the chopper sound effect during the intro.
+* Removed the sounds from the hotel walls / ceiling burning.
 
 ### Particles and Visual Effects
 * Removed the effect sequences for the hotel walls / ceiling burning.
