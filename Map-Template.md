@@ -13,9 +13,6 @@
 **Rework:**
 **Vanilla:**
 
-### Tank Spawn Fixes
-[Describe any tank spawn fixes/tank warps]
-
 ### Flow Distance Changes
 [Describe any flow distance changes - needs looking into start_extra_dist etc]
 
@@ -26,4 +23,4 @@
 <hr>
 All stripper changes
 <hr>
-Non-stripper changes, e.g. config changes, spit block, spawns
+Non-stripper changes, e.g. config changes, spit block, spawns, tank spawn warps/fixes
