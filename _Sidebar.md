@@ -8,5 +8,5 @@
 * [1 - Highway](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dark-Carnival-1---Highway)
 * [2 - Fairgrounds](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dark-Carnival-2---Fairgrounds)
 * [3 - Coaster](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dark-Carnival-3---Coaster)
-* [4 - Barns](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dark Carnival-4---Barns)
+* [4 - Barns](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dark-Carnival-4---Barns)
 * [5 - Concert](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dark Carnival-5---Concert)
