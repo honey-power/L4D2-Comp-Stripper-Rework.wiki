@@ -1,9 +1,3 @@
-`> **Developer Note:**`
-
-`<img src="image" width="400">`
-
-# Dead Center 3 - Mall
-
 ### Distance Points
 **Vanilla:** 700  
 **Zonemod 1.9.9:** 600  
