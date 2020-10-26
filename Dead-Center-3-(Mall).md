@@ -60,10 +60,16 @@
 
 ### Props
 * Added various fence covers around the map.
+* Added props to divide the area before the drop where survivors usually run back for tank.
+[insert image]
+* Added a vending machine to help survivors return back over the drop.
+* Added some props near the end saferoom.
+[insert images]
 
 ### Ladder Attack Nerf
 
 ### Map Sounds
+* Event alarm fades out after a few seconds.
 
 ### Particles and Visual Effects
 
@@ -72,13 +78,14 @@
 ### Triggers
 
 ### Infected Ladders
+* Added ladders to climb over some of the added in props.
 
-### [Map Specific Changes]
+### End Saferoom Route Reword
+* The path survivors must take to reach the end saferoom has been extended, forcing them to loop around the middle floor to reach the escalator.
+* The small gap in the fences to the left has been blocked.
 
 <hr>
 
 ### Spit Block
 
 ### Tank Spawn Fix
-
-Non-stripper changes, e.g. config changes, spit block, spawns, tank spawn warps/fixes
