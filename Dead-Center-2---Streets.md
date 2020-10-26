@@ -1,5 +1,3 @@
-# Dead Center 2 - Streets
-
 ### Distance Points
 **Vanilla:** 600  
 **Zonemod 1.9.9:** 600  
