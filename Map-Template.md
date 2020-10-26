@@ -2,8 +2,6 @@
 
 `<img src="image" width="400">`
 
-# [Campaign] [Map #] - [Map]
-
 ### Distance Points
 **Vanilla:**  
 **Zonemod 1.9.9:**  
