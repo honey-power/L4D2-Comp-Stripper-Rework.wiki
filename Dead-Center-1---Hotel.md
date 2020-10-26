@@ -1,5 +1,3 @@
-# Dead Center 1 - Hotel
-
 ### Distance Points
 **Vanilla:** 500  
 **Zonemod 1.9.9:** 400  
