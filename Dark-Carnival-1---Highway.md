@@ -2,8 +2,6 @@
 
 `<img src="image" width="400">`
 
-# Dark Carnival 1 - Highway
-
 ### Distance Points
 **Vanilla:**  
 **Zonemod 1.9.9:**  
