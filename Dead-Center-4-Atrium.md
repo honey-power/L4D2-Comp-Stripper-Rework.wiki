@@ -57,6 +57,7 @@
 <hr>
 
 ### Spit Block
+* Spit does not deal damage in the elevator.
 
 ### Tank Spawn Fix
 
