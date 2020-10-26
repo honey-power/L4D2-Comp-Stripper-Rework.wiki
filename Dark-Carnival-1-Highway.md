@@ -95,7 +95,7 @@
 * Fixed a ladder on a van near the start of the map so players don't get stuck at the top.
 * Added an infected ladder to climb to the motel stairs before the one way drop.
     * Speed climbing as a ghost allows SI to reach the motel roof, but the tank and spawned infected cannot.
-> **Developer Note:** The new ladders, props and alarm car here make the potential for this tank fight very different than it has been in the past. Now, survivors need to take a bigger risk to push the tank successfully, while the tank can risk taking chip in order to get a stronger position on the motel roof by going around to the other side, instead of it being a risk free rock tank position. The tank has been given some new tools to reach the motel safely, and to have a stronger commit.
+> **Developer Note:** The new ladders, props and alarm car here make the potential for this tank fight very different than it has been in the past. Now, survivors need to take a bigger risk to push the tank successfully, while the tank can risk taking chip in order to get a stronger position on the motel roof by going around to the other side, instead of it being a risk free rotation. The tank has been given some new tools to reach the motel safely, and to have a stronger commit.
 
 ### [Map Specific Changes]
 
