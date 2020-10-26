@@ -83,6 +83,7 @@
 ### End Saferoom Route Reword
 * The path survivors must take to reach the end saferoom has been extended, forcing them to loop around the middle floor to reach the escalator.
 * The small gap in the fences to the left has been blocked.
+[insert images]
 
 <hr>
 
