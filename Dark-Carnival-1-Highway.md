@@ -3,19 +3,19 @@
 `<img src="image" width="400">`
 
 ### Distance Points
-**Vanilla:**  
-**Zonemod 1.9.9:**  
-**Rework:**  
+**Vanilla:** 400  
+**Zonemod 1.9.9:** 400  
+**Rework:** 400  
 
 ### Tank Ban Range
-**Vanilla:**  
-**Zonemod 1.9.9:**  
-**Rework:**  
+**Vanilla:** N/A  
+**Zonemod 1.9.9:** N/A  
+**Rework:** N/A  
 
 ### Event Horde Limit
-**Vanilla:**  
-**Zonemod 1.9.9:**  
-**Rework:**  
+**Vanilla:** N/A  
+**Zonemod 1.9.9:** N/A  
+**Rework:** N/A  
 
 <hr>
 
@@ -26,20 +26,59 @@
 ### Saferoom Items
 
 ### Map Items
+* Added shotgun and SMG spawns to the corner room on the upper floor before the one way drop.
 
 ### Ammo Piles
+* Replaced the hunting rifle on the bridge with an ammo pile.
+* Ammo pile always spawns on the patch of dry land opposite the one way drop.
+* Ammo pile always spawns by the outhouse after the one way drop.
+    * The other item spawns after the drop will not spawn ammo piles.
 
 ### Hittables
+* Added an alarm car on the highway before the one way drop.
+[insert image]
+`> **Developer Note:**` This should help make this area a bit more infected sided for tank fights, as well as providing an extra hittable for the motel tank.
 
 ### Exploits Blocked
+* Blocked being able to common hop onto the white truck and part of the fence on the bridge.
+* Blocked survivors from being able to get on the motel roof.
+* Blocked survivors from being able to climb back up to one of the platforms on the one way drop.
+* Blocked jumping from the outhouse to the tree.
+* Removed some shopping carts that could be used for exploits.
 
 ### Out of Bounds
 
 ### Stuck Spots
+* Fixed players getting partially stuck between a shrub and a barricade on the offramp.
+* Blocked a stuck spot on the truck under the bridge.
 
 ### Nuisance & Quality of Life Changes
+* Improved clipping on the car window on the left path exiting the saferoom.
+* Improved clipping on the back of the white taxi outside the saferoom so players can jump on it reliably.
+* The door for the smoker pull at the billboard spawns in an open position.
+* Added windows to trucks that didn't have glass.
+* Clipped the car stoppers in both parking lots to prevent players getting stuck.
+* Improved clipping on the police car to stop players getting stuck on the lights.
+* Added a billboard on the motel roof by the one way drop to show where the skybox cuts through the map, and to block LOS for spawns.
 
 ### Props
+[do images for all of these]
+* Added an extra shrub on the left side of the saferoom.
+* Added 2 shrubs to the right side of the saferoom.
+* Added a crashed humvee by the billboard in the saferoom.
+* Added some trees in the corner after the billboard in the saferoom.
+* Added a van behind a truck in the saferoom to assist with jumping over it and spawning.
+* Added a vending machine under the stairs by the one way drop.
+* Added a shrub near the police car by the one way drop.
+* Added 2 shrubs and a tree in the grassy area before the one way drop.
+* Added an ambulance on the highway before the one way drop.
+* Added a shrub opposite the stairs before the one way drop.
+* Added some rocks in the open area before the steep hill.
+* Added a tree in the back of the open area before the steep hill.
+* Added a parking lot light on the left by the end saferoom.
+* Added a bus by the end saferoom.
+* Extended a concrete barrier by the end saferoom for spawns.
+* Added some fence covers around the end saferoom.
 
 ### Ladder Attack Nerf
 
@@ -48,10 +87,15 @@
 ### Particles and Visual Effects
 
 ### Clips
+* Removed the clip on the motel roof by the drop from the Last Stand update.
 
 ### Triggers
 
 ### Infected Ladders
+* Fixed a ladder on a van near the start of the map so players don't get stuck at the top.
+* Added an infected ladder to climb to the motel stairs before the one way drop.
+    * Speed climbing as a ghost allows SI to reach the motel roof.
+`> **Developer Note:**` This means tanks cannot get on the roof directly from here. The new ladders on the other side of the motel, and the various props and alarm car added to this area make the potential for this tank fight very different than it has been in past configs. Now, the survivors need to take a bigger risk to push the tank successfully, while the tank can choose risk taking chip in order to get a strong position on the balcony or the motel roof by going around to the other side.
 
 ### [Map Specific Changes]
 
