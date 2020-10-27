@@ -53,7 +53,7 @@
 > **Developer Note:** This appears to be left over content from when the map had a different, more dark aesthetic.
 
 ### Props
-* Added various fence covers around the map.
+* Added covers to various fences around the map.
 * Added props to divide the area before the drop where survivors usually run back for tank.
 [insert image]
 * Added a vending machine to help survivors return back over the drop.
