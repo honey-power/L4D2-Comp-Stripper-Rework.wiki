@@ -27,7 +27,7 @@
 
 ### Map Items
 
-`Fixed pill spawns from promod may have been preventing pills from spawning anywhere else in the map due to the lower pill limit in later configs`
+`Static pill spawns from promod may have been preventing pills from spawning anywhere else in the map due to the lower pill limit in later configs`
 
 ### Ammo Piles
 
