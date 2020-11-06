@@ -22,7 +22,7 @@
 * Moved the cola to a new location outside the store room in the middle of the store.
 <img src="https://i.imgur.com/t8piKWK.jpg" width="400">
 
-* Added a movable shopping cart by the stairs in the parking lot as an alternative way up.
+* Added a crate as an alternative way up the stairs at the gun store exit.
 <img src="https://i.imgur.com/xzgA9S7.jpg" width="400">
 
 ### Saferoom Items
