@@ -47,6 +47,8 @@
 * Removed some shopping carts that could be used for exploits.
 
 ### Out of Bounds
+* Blocked an out of bounds spot on the left of the final hill behind the fences.
+* Blocked survivors from being able to get out of bounds behind a hedge before the final hill.
 
 ### Stuck Spots
 * Fixed players getting partially stuck between a shrub and a barricade on the offramp.
