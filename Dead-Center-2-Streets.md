@@ -44,10 +44,12 @@
 * Blocked survivors from standing on the hedges at the start of the map.
 * Blocked survivors from standing on the electrical box outside before the one way drop.
 * Blocked survivors from standing on the raised up platform by the stairs at the one way drop.
+    * Added some trees to visually indicate this.
 <img src="https://i.imgur.com/dE2Nb3e.jpg" width="400">
 
 > **Developer Note:** This is to prevent survivors from climbing on the props in this area and blocking spawns, and prevents returning back up the one way drop with a strafe jump
-* Blocked being able to stand on the highway sign on the street under the walkway.
+* Blocked surviors from standing on the hedge up the stairs after the one way drop.
+* Blocked survivors from being able to stand on the highway sign on the street under the walkway.
 * Blocked survivors from standing on the fence at the end of the street under the walkway.
 * Removed a traffic barrel that could be used to skip taking the stairs at the street under the walkway.
 * Blocked survivors from standing on top of and behind fence above the stairs leading to the walkway.
