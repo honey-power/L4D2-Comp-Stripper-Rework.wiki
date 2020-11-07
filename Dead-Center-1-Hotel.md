@@ -58,6 +58,7 @@
 * Added railings around the first outside section to reduce the ease of death charges.
 <img src="https://i.imgur.com/jpgMKPT.jpg" width="400">
 
+* Added a vending machine in the room before the elevator for spawns.
 * Added some vending machines to the banquet hall for some extra spawns.
 * Added some extra props by the end saferoom for spawns.
     * Pictured: Baggage cart, dresser, hotel chair, luggage pile.
