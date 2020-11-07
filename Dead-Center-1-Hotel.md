@@ -20,7 +20,7 @@
 ### Director Modification
 
 ### Event Modification
-* The elevator door will open automatically 30 seconds after reaching the ground floor.
+* The elevator door will open automatically 20 seconds after reaching the ground floor.
 
 ### Saferoom Items
 * Added a single pickup Chrome Shotgun and Silenced SMG to the saferoom.
