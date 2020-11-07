@@ -56,6 +56,7 @@
 * Blocked a stuck spot on top of the saferoom photocopier.
 
 ### Nuisance & Quality of Life Changes
+* Removed the window by the elevator that can occasionally prevent death charges and ledge hangs.
 
 ### Props
 * Added an AC unit in the saferoom for the weapon spawns and a potential SI spawn.
