@@ -12,15 +12,18 @@
 > **Developer Note:** This should help add a bit of variety to the tank spawns on this map.
 
 ### Event Horde Limit
-**Vanilla:**  
-**Zonemod 1.9.9:**  
-**Rework:**  
+**Vanilla:** N/A  
+**Zonemod 1.9.9:** N/A  
+**Rework:** N/A  
 
 <hr>
 
 ### Director Modification
 
 ### Event Modification
+* The survivors must now call the elevator up to them, starting a panic event!
+    * Press the elevator call button to start the event.
+    * The event lasts about 40 seconds from pressing the button to the doors opening
 * The elevator door will open automatically 20 seconds after reaching the ground floor.
 
 ### Saferoom Items
@@ -33,6 +36,7 @@
 
 ### Ammo Piles
 * Added an ammo pile on the table in the map / conference room right of the saferoom.
+* Added an ammo pile to the room before the elevator by the sleeping bags.
 
 ### Hittables
 
