@@ -45,7 +45,7 @@
 * Blocked survivors from standing on the electrical box outside before the one way drop.
 * Blocked survivors from standing on the raised up platform by the stairs at the one way drop.
     * Added some trees to visually indicate this.
-<img src="https://user-images.githubusercontent.com/934223/98447322-d1a4bc80-211b-11eb-82d6-6d3c85df16f7.jpg" width="400">
+<img src="https://i.imgur.com/g3cYX2T.jpg" width="400">
 
 > **Developer Note:** This is to prevent survivors from climbing on the props in this area and blocking spawns, and prevents returning back up the one way drop with a strafe jump
 * Blocked surviors from standing on the hedge up the stairs after the one way drop.
