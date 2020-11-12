@@ -30,6 +30,8 @@
 ### Ammo Piles
 
 ### Hittables
+; --- Removed one of the dumpsters after the bumper cars
+`to compensated for the added forklift (adding more variety), reduce dependence on hittables here, and make it easier to get a spawn behind the other dumpster`
 
 ### Exploits Blocked
 
