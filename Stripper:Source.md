@@ -40,7 +40,7 @@ The `/maps` folder contains configurations for each individual map with Stripper
 * Each property **MUST** be enclosed in quotes: `" "`
 * Properties are two quoted strings per line, separated by a space.
 * The first quote is the `key` (name of the property), the second quote is the value of that key.
-* Each token (function) must be followed by a colon: `:`
+* Each token (function) must be followed by a colon: `:`, example: `add:`
 * Tokens do not need to be specified for each block, they will continue until another token is used.
 * Whitespace (tabs, spaces, new lines) outside of a quote-enclosed property is ignored
     * However it is good practice to indent with 4-spaced tabs for readability
