@@ -223,7 +223,7 @@ Example of all `modify` functions combined:
 ; --- Take an existing entity and change it to perform the functions we want it to
 modify:
 {
-	; --- Find the trigger we want to change based on it origin position
+	; --- Find the trigger we want to change based on its type and origin position
 	match:
 	{
 		"classname" "trigger_once"
