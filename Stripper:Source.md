@@ -1,1 +1,12 @@
-A
+## What is Stripper:Source?
+Stripper:Source is a metamod plugin that enables modification of map entities. This includes adding entities, removing entities, and modifying entity data.
+
+The **[official website](https://www.bailopan.net/stripper/)** contains some useful references for Stripper functions. More information on Stripper:Source can be found in the readme.
+
+From this point Stripper:Source will be referred to as Stripper for conciseness.
+
+## Installing Stripper:Source
+Full installation instructions can be found in the **installation guide**. 
+
+## Important Information
+Stripper modifications occur **during** the loading of a map. Unlike the vscript based modifications from TLS update, Valve's _commentary.txt modifications, and most SourceMod plugins, which occur after the map has loaded. This also means that Stripper changes occur after the director spawns items, resulting in more correct item distributions than other methods.
