@@ -216,7 +216,7 @@ modify:
 ```
 
 
-These functions can be combined to change the properties of any modifiable entity.
+These functions can be combined to change the properties of any entity.
 
 Example of all `modify` functions combined:
 ```c#
