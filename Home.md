@@ -6,7 +6,7 @@ The sidebar has links to the changelogs for every map, you can also find per-ver
 
 If you notice any problems with the documentation please raise an **[issue](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/issues)** about it.
 
-More information on general L4D2 mapping can be found on the **[Valve Developer Wiki](https://developer.valvesoftware.com/wiki/Left_4_Dead_2_Level_Creation)**, comprehensive and reliable information on every aspect of the Source engine, L4D2, or mapping can be found here.
+More information on general L4D2 mapping can be found on the **[Valve Developer Wiki](https://developer.valvesoftware.com/wiki/Left_4_Dead_2_Level_Creation)**, comprehensive and reliable information on every aspect of the Source engine, L4D2, and mapping can be found here.
 
 ## Contents
 ### Guides
