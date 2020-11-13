@@ -3,7 +3,7 @@ Stripper:Source is a metamod plugin that enables modification of map entities. T
 
 The **[Stripper:Source website](https://www.bailopan.net/stripper/)** contains some useful references for Stripper functions. More information on Stripper:Source can be found in the readme.
 
-Templates for Stripper:Source files can be found **[here](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/tree/master/_Templates)**.
+Templates for Stripper:Source files can be found **[here](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/tree/master/_Templates)**. The templates contain more specific documentation on entities and techniques for working around Stripper:Source's limitations.
 
 From this point Stripper:Source will be referred to as Stripper for conciseness.
 
@@ -113,6 +113,7 @@ filter:
 {
 	"targetname" "strongman-strongman_adrenaline_hit_relay"
 }
+; --- Unnamed brush the tank can hit to set off the Strongman event
 {
 	"hammerid" "2364357"
 }
@@ -127,15 +128,15 @@ filter:
 ### modify:
 The `modify` function is the most advanced tool Stripper provides, it directly modifies the properties of entities at run time (on map load).
 
-Entities added or changed by Stripper **CAN** be searched by `modify`, this allows for on-the-fly renaming of entities to modify desired entities in a group, for example.
+Entities added or changed by Stripper **CAN** be searched by `modify`, this allows for on-the-fly renaming of entities to modify specific entities, for example.
 
 Execution order is very important with this kind of modification, and due to the order Stripper is loaded compared to other modifications, there can be some limitations with modifying non-compiled entities such as those added by The Last Stand update. This can be circumvented by using entity logic with a delay.
 
 Modify has four sub-blocks:
-* match - Criteria for determining which entities to modify
-* replace - Replaces the value of an existing property with the value specified
-* delete - Removes a property from an entity, resetting it to its default value
-* insert - Adds a new property to an entity
+* **match** - Criteria for determining which entities to modify
+* **replace** - Replaces the value of an existing property with the value specified
+* **delete** - Removes a property from an entity, resetting it to its default value
+* **insert** - Adds a new property to an entity
 
 The order these sub-blocks are specified in does not matter, they always run in the same order:\
 `match -> replace -> delete -> insert`.\
