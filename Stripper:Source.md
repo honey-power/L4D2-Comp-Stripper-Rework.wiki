@@ -30,7 +30,7 @@ There are two main files used for Stripper, these will be in different locations
 
 `global_filters.cfg` contains Stripper code that is executed on every map, before per-map configurations.
 
-The `maps` folder contains configurations for each individual map with Stripper modifications. The configuration file will be loaded on maps with the same name, for example a file for Dark Carnival map 2 should be named: `c2m2_fairgrounds.cfg`
+The `/maps` folder contains configurations for each individual map with Stripper modifications. The configuration file will be loaded on maps with the same name, for example a file for Dark Carnival map 2 should be named: `c2m2_fairgrounds.cfg`
 
 ## Stripper:Source Functions
 Stripper has 3 main functions, called **tokens**: `add`, `filter`, and `modify`.
