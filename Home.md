@@ -6,10 +6,10 @@ The sidebar has links to the changelogs for every map, you can also find per-ver
 
 If you notice any problems with the documentation please raise an **[issue](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/issues)** about it.
 
-# Contents
-## Guides
+## Contents
+### Guides
 
-## Map Changelogs
+### Official Map Changes
 #### Dead Center
 * [1 - Hotel](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dead-Center-1-Hotel)
 * [2 - Streets](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dead-Center-2-Streets)
@@ -33,4 +33,4 @@ If you notice any problems with the documentation please raise an **[issue](http
 #### Blood Harvest
 #### Cold Stream
 #### The Last Stand
-### Custom Campaigns
+### Custom Campaign Changes
