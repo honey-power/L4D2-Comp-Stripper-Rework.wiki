@@ -89,6 +89,11 @@ add:
 }
 ```
 
+### filter:
+The `filter` function removes entities from the map that match the properties specified.
+
+Each filter block contains a list of properties that Stripper will search for matches with, if **ALL** of an entity's properties match those specified in the block, it will be removed from the level.
+
 
 
 
