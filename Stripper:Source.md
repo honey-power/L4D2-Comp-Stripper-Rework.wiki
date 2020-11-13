@@ -14,5 +14,12 @@ Full installation instructions can be found in the **setup guide**.
 Stripper modifications occur **during** the loading of a map. Unlike the vscript based modifications from TLS update, Valve's _commentary.txt modifications, and most SourceMod plugins, which occur after the map has loaded.\
 This also means that Stripper changes occur after the director spawns items, resulting in more correct item distributions than other methods.
 
+Stripper cannot modify any object "baked" into the map, this includes:
+* Non-entity brushes
+* Displacements
+* Static props (prop_static)
+* VRAD compiled lighting
+* **[Internal entities](https://developer.valvesoftware.com/wiki/Internal_entity)**, except ladders as in the L4D series they are converted to func_simpleladder
+
 ## Stripper:Source Functions
 Stripper has 3 main functions: `add`, `filter`, and `modify`.
