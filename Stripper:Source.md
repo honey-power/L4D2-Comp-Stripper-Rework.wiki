@@ -72,14 +72,15 @@ Other more specific entities such as doors have their own prop type, see the [Va
 
 Example of `add`:
 ```c#
+; --- Create a vending machine prop
 add:
 {
-    "classname" "prop_dynamic"
-    "origin" "3096 778 -192"
-    "angles" "0 180 0"
-    "model" "models/props_urban/outhouse002.mdl"
-    "solid" "6"
-    "disableshadows" "1"
+	"classname" "prop_dynamic"
+	"origin" "2817 3233 -968"
+	"angles" "0 90 0"
+	"model" "models/props_office/vending_machine01.mdl"
+	"solid" "6"
+	"disableshadows" "1"
 }
 ```
 
