@@ -22,3 +22,15 @@ If you notice any problems with the documentation please raise an **[issue](http
 * [4 - Barns](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dark-Carnival-4-Barns)
 * [5 - Concert](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dark-Carnival-5-Coaster)
 #### Swamp Fever
+#### Hard Rain
+#### The Parish
+#### The Passing
+#### The Sacrifice
+#### No Mercy
+#### Crash Course
+#### Death Toll
+#### Dead Air
+#### Blood Harvest
+#### Cold Stream
+#### The Last Stand
+### Custom Campaigns
