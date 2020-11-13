@@ -37,9 +37,9 @@ The `add` function allows for the creation of new entities, the type of entity c
 Stripper has a non-flexible syntax, each item **must** be declared on a seprate line.
 
 
-Each block, or entity, **must** be enclosed in its own braces (`{ and }`).
+Each block, or entity, **must** be enclosed in its own braces: `{ and }`
 
-Each property must be enclosed in quotes (`" "`)
+Each property must be enclosed in quotes: `" "`
 
 
 
