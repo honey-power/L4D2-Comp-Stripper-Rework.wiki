@@ -1,7 +1,7 @@
 ## What is Stripper:Source?
 Stripper:Source is a metamod plugin that enables modification of map entities. This includes adding entities, removing entities, and modifying entity data.
 
-The **[Stipper:Source website](https://www.bailopan.net/stripper/)** contains some useful references for Stripper functions. More information on Stripper:Source can be found in the readme.
+The **[Stripper:Source website](https://www.bailopan.net/stripper/)** contains some useful references for Stripper functions. More information on Stripper:Source can be found in the readme.
 
 Templates for Stripper:Source files can be found **[here](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/tree/master/_Templates)**.
 
