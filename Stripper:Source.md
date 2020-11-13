@@ -36,7 +36,7 @@ The `/maps` folder contains configurations for each individual map with Stripper
 
 ## Syntax
 * Stripper has a non-flexible syntax, each item **must** be declared on a seprate line.
-* Each block, or entity, **MUST** be enclosed in its own braces: `{ and }`
+* Each block (entity), **MUST** be enclosed in its own braces: `{ and }`
 * Each property **MUST** be enclosed in quotes: `" "`
 * Properties are two quoted strings per line, separated by a space.
 * The first quote is the `key` (name of the property), the second quote is the value of that key.
