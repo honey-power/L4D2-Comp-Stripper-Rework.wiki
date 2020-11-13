@@ -258,6 +258,7 @@ modify:
 
 ## Commands
 Stripper adds one console command: `stripper_dump`
+
 This command dumps the entity data of every entity on the map to text. This is incredibly useful as it can be searched and copied from directly, instead of trying to track down an entity in hammer, or using trial and error to find properties.
 
 Stripper dumps provide an easy way to find the `hammerid` of an entity, which is the unique ID for each entity in the map. Sometimes this can be the only way to match with a desired entity.
