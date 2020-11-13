@@ -13,7 +13,7 @@ Full installation instructions can be found in the **setup guide**.
 
 
 ## Important Information
-Stripper modifications occur **during** the loading of a map. Unlike the vscript based modifications from TLS update, Valve's _commentary.txt modifications, and most SourceMod plugins, which occur after the map has loaded.
+Stripper modifications occur **during** the loading of a map. Unlike the vscript based modifications from The Last Stand update, Valve's _commentary.txt modifications, and most SourceMod plugins, which occur after the map has loaded.
 
 This allows for modification of certain properties that would otherwise be impossible to modify in a clean and compatible way, such as `targetname`.
 
@@ -129,7 +129,7 @@ The `modify` function is the most advanced tool Stripper provides, it directly m
 
 Entities added or changed by Stripper **CAN** be searched by `modify`, this allows for on-the-fly renaming of entities to modify desired entities in a group, for example.
 
-Execution order is very important with this kind of modification, and due to the order Stripper is loaded compared to other modifications, there can be some limitations with modifying non-compiled entities such as those added by TLS update. This can be circumvented by using entity logic with a delay.
+Execution order is very important with this kind of modification, and due to the order Stripper is loaded compared to other modifications, there can be some limitations with modifying non-compiled entities such as those added by The Last Stand update. This can be circumvented by using entity logic with a delay.
 
 Modify has four sub-blocks:
 * match - Criteria for determining which entities to modify
