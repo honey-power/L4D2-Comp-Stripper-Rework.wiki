@@ -70,7 +70,7 @@ Since we cannot interact with entities compiled into the map, a prop_static cann
 * prop_physics
 * prop_physics_override (for models that do not support being a dynamic prop)
 
-Other more specific entities such as doors have their own prop type, see the [Valve Developer Wiki](https://developer.valvesoftware.com/wiki/Main_Page) for more information.
+Other more specific entities such as doors have their own prop type, see the **[Valve Developer Wiki](https://developer.valvesoftware.com/wiki/Main_Page)** for more information.
 
 Example of `add:`
 ```c#
