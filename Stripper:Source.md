@@ -218,7 +218,7 @@ modify:
 
 These functions can be combined to change the properties of any modifiable entity.
 
-Example of complete using `modify` function:
+Example of all `modify` functions combined:
 ```c#
 ; --- Take an existing entity and change it to perform the functions we want it to
 modify:
@@ -249,6 +249,7 @@ modify:
 		"OnEntireTeamStartTouch" "door_sound,StopSound,,3,-1"
 	}
 }
+```
 
 ## Commands
 `stripper_dump`
