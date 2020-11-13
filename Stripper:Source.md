@@ -13,6 +13,7 @@ Full installation instructions can be found in the **setup guide**.
 ## Important Information
 Stripper modifications occur **during** the loading of a map. Unlike the vscript based modifications from TLS update, Valve's _commentary.txt modifications, and most SourceMod plugins, which occur after the map has loaded.
 
+This allows for modification of certain properties that would otherwise be impossible to modify in a clean and compatible way, such as `targetname`.
 This also means that Stripper changes occur after the director spawns items, resulting in more correct item distributions than other methods.
 
 Stripper cannot modify any object "baked" into the map, this includes:
@@ -32,6 +33,23 @@ There are two main files used for Stripper, these will be in different locations
 
 The `/maps` folder contains configurations for each individual map with Stripper modifications. The configuration file will be loaded on maps with the same name, for example a file for Dark Carnival map 2 should be named: `c2m2_fairgrounds.cfg`
 
+## Syntax
+* Stripper has a non-flexible syntax, each item **must** be declared on a seprate line.
+* Each block, or entity, **MUST** be enclosed in its own braces: `{ and }`
+* Each property **MUST** be enclosed in quotes: `" "`
+* Properties are two quoted strings per line, separated by a space.
+* The first quote is the `key` (name of the property), the second quote is the value of that key.
+* Each token (function) must be followed by a colon: `:`
+* Tokens do not need to be specified for each block, they will continue until another token is used.
+* Whitespace (tabs, spaces, new lines) outside of a quote-enclosed property is ignored
+    * However it is good practice to indent with 4-spaced tabs for readability
+* Comments are opened with a `;` character, and are only closed by line endings.
+    * Multi-line/block comments are not supported.
+* Rules are read in order, future rules can override previous rules.
+
+
+
+
 ## Stripper:Source Functions
 Stripper has 3 main functions, called **tokens**: `add`, `filter`, and `modify`.
 
@@ -39,21 +57,6 @@ Stripper has 3 main functions, called **tokens**: `add`, `filter`, and `modify`.
 The `add` function allows for the creation of new entities, the type of entity created is specified by the `classname` property.
 
 
-
-
-
-## Syntax
-* Stripper has a non-flexible syntax, each item **must** be declared on a seprate line.
-* Each block, or entity, **MUST** be enclosed in its own braces: `{ and }`
-* Each property **MUST** be enclosed in quotes: `" "`
-* Each token (function) must be followed by a colon: `:`
-* Tokens do not need to be specified for each block, they will continue until another token is used.
-* Whitespace (tabs, spaces, new lines) outside of a quote-enclosed property is ignored
-    * However it is good practice to indent with 4-spaced tabs for readability
-
-
-
-Comments are opened with a `;` character, and are only closed by line endings. Multi-line/block comments are not supported.
 
 
 
