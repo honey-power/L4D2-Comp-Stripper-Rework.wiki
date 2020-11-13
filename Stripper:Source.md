@@ -64,6 +64,8 @@ The `add` function allows for the creation of new entities, the type of entity c
 
 Properties of the entity can be specified and will be set upon entity creation, as long as that property is valid for the type of entity.
 
+The `classname` property **MUST** be specified, otherwise the game will crash with the message: `Engine Error: classname missing from entity!`.
+
 Since we cannot interact with entities compiled into the map, a `prop_static` cannot be created with `add`.
 
 To create props, alternative entity types must be used:
@@ -93,6 +95,10 @@ add:
 The `filter` function removes entities from the map that match the properties specified.
 
 Each filter block contains a list of properties that Stripper will search for matches with, if **ALL** of an entity's properties match those specified in the block, it will be removed from the level.
+
+Removing entities that are relied upon for entity inputs and outputs will not cause a crash, but it will cause anything depending on it to perform the functions it depended on the removed entity for. This is often the desired result of the filter funtion, though.
+
+Using the filter function without specifying any properties, or using an invalid syntax such as missing quotes will cause the game to crash.
 
 
 
