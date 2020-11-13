@@ -23,6 +23,15 @@ Stripper cannot modify any object "baked" into the map, this includes:
 * **[Internal entities](https://developer.valvesoftware.com/wiki/Internal_entity)**, except ladders as in the L4D series they are converted to func_simpleladder
 * Water
 
+## Stripper:Source Configuration
+There are two main files used for Stripper, these will be in different locations depending on the installation type.
+* For local servers, files are located in: `left4dead2/addons/stripper`
+* For competitive configs, files are located in: `cfg/stripper/[config name]`
+
+`global_filters.cfg` contains Stripper code that is executed on every map, before per-map configurations.
+
+The `maps` folder contains configurations for each individual map with Stripper modifications. The configuration file will be loaded on maps with the same name, for example a file for Dark Carnival map 2 should be named: `c2m2_fairgrounds.cfg`
+
 ## Stripper:Source Functions
 Stripper has 3 main functions, called **tokens**: `add`, `filter`, and `modify`.
 
@@ -40,7 +49,7 @@ The `add` function allows for the creation of new entities, the type of entity c
 * Each token (function) must be followed by a colon: `:`
 * Tokens do not need to be specified for each block, they will continue until another token is used.
 * Whitespace (tabs, spaces, new lines) outside of a quote-enclosed property is ignored
-    * However it is good practice to indent with 4-spaced tabs.
+    * However it is good practice to indent with 4-spaced tabs for readability
 
 
 
