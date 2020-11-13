@@ -80,8 +80,8 @@ Other more specific entities such as doors have their own prop type, see the **[
 
 Example of using `add` function:
 ```c#
-; --- Create a vending machine prop
 add:
+; --- Create a vending machine prop
 {
 	"classname" "prop_dynamic"
 	"origin" "2817 3233 -968"
@@ -95,15 +95,33 @@ add:
 ### filter:
 The `filter` function removes entities from the map that match the properties specified.
 
-Each filter block contains a list of properties that Stripper will search for matches with, if **ALL** of an entity's properties match those specified in the block, it will be removed from the level.
+Each filter block contains a list of properties that Stripper will search for matches with, if **ALL** of the properties in the block match with those of the entity's properties, it will be removed from the level.
 
-Removing entities that are relied upon for entity inputs and outputs will not cause a crash, but it will cause anything depending on it to perform the functions it depended on the removed entity for. This is often the desired result of the filter funtion, though.
+To filter mutliple different types entities with separate criteria, separate blocks must be created.
 
-Using the filter function without specifying any properties, or using an invalid syntax such as missing quotes will cause the game to crash.
+Removing entities that are relied upon for entity inputs and outputs will not cause a crash, but it will prevent anything anything depending on that entity to perform an action from doing so. This is often the desired result of the filter function, though.
 
+Using the filter function without specifying any properties, or using an invalid syntax such as missing quotes will cause the game to crash without an error message.
 
-
-
+Example of using `filter` function:
+```c#
+filter:
+; --- Disable the Strongman event
+{
+	"targetname" "strongman-strongman_button"
+}
+{
+	"targetname" "strongman-strongman_adrenaline_hit_relay"
+}
+{
+	"hammerid" "2364357"
+}
+; --- Remove all fireaxe spawns from the map
+{
+	"classname" "weapon_melee_spawn"
+	"melee_weapon" "fireaxe"
+}
+```
 
 
 
@@ -111,6 +129,8 @@ Using the filter function without specifying any properties, or using an invalid
 
 ## Commands
 `stripper_dump`
+
+notes on hammerid
 
 ## Common Issues / Debugging
 
