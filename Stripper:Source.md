@@ -63,6 +63,18 @@ The `add` function allows for the creation of new entities, the type of entity c
 
 Properties of the entity can be specified and will be set upon entity creation, as long as that property is valid for the type of entity.
 
+Example of `add`:
+```c
+add:
+{
+    "classname" "prop_dynamic"
+    "origin" "3096 778 -192"
+    "angles" "0 180 0"
+    "model" "models/props_urban/outhouse002.mdl"
+    "solid" "6"
+    "disableshadows" "1"
+}
+```
 
 
 
