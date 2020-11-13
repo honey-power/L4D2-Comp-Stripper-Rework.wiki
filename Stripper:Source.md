@@ -131,7 +131,7 @@ Entities added or changed by Stripper **CAN** be searched by `modify`, this allo
 
 Execution order is very important with this kind of modification, and due to the order Stripper is loaded compared to other modifications, there can be some limitations with modifying non-compiled entities such as those added by TLS update. This can be circumvented by using entity logic with a delay.
 
-It has four sub-blocks:
+Modify has four sub-blocks:
 * match - Criteria for determining which entities to modify
 * replace - Replaces the value of an existing property with the value specified
 * delete - Removes a property from an entity, resetting it to its default value
