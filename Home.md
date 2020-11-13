@@ -7,3 +7,6 @@ The sidebar has links to the changelogs for every map, you can also find per-ver
 If you notice any problems with the documentation please raise an **[issue](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/issues)** about it.
 
 ## Contents
+### Guides
+
+### Map Changelogs
