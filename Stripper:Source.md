@@ -259,7 +259,8 @@ Stripper adds one console command: `stripper_dump`
 This command dumps the entity data of every entity on the map to text. This is incredibly useful as it can be searched and copied from directly, instead of trying to track down an entity in hammer, or using trial and error to find properties.
 
 Stripper dumps provide an easy way to find the `hammerid` of an entity, which is the unique ID for each entity in the map. Sometimes this can be the only way to match with a desired entity.
-Alternatively `ent_dump` can be used to find entity properties, but its functionality isnt as powerful as `stripper_dump`.
+
+Alternatively, `ent_dump` can be used to find entity properties, but its functionality isnt as powerful as `stripper_dump`.
 
 Dumps are located in the Stripper installation folder: `left4dead2/addons/stripper/dumps`
 
