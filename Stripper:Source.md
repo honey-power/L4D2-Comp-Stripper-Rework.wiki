@@ -142,6 +142,8 @@ The order these sub-blocks are specified in does not matter, they always run in 
 #### match
 Match functions in the same way as filter, allowing properties to be specified to search all entities on the map for a match. If all of the specified criteria of the search match an entity's properties, it will be modified by the other functions.
 
+Wildcard searches can be used with this function.
+
 Example of using `match` function:
 ```c#
 modify:
@@ -157,6 +159,8 @@ modify:
 #### replace
 Replace matches the specified `key` name and replaces the original value of that property with the value specified in the `replace` sub-block.
 
+This is used to change the properties of the matched entities.
+
 Example of using `replace` function:
 ```c#
 modify:
@@ -164,13 +168,17 @@ modify:
 	; --- Insert match sub-block above
 	replace:
 	{
-		"classname" "weapon_smg_spawn"
+		"spawnflags" "4"
 	}
 }
 ```
 
 #### delete
 Delete removes a property from the entity, providing that both the `key` and the `value` specified match a property in the entity's data.
+
+This will reset that property to its default value. In cases where there is no "default value", such as entity I/O logic, it will simply remove the  property from the entity data.
+
+Wildcard searches can be used with this function.
 
 Example of using `delete` function:
 ```c#
@@ -184,9 +192,22 @@ modify:
 }
 ```
 
+#### insert
+Insert adds a new key or property to the entity, using the `key` and `value` specified
 
+This can be used to add entity I/O logic to an entity, or to add a property that has not yet been specified in the entity data. It cannot be used to add an invalid property to the entity.
 
-
+Example of using `insert` function:
+```c#
+modify:
+{
+	; --- Insert match sub-block above
+	insert:
+	{
+		"OnMapSpawn" "randompath_1_navblockerBlockNav0-1"
+	}
+}
+```
 
 {
 	match:
