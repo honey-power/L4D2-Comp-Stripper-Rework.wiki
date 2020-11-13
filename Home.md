@@ -14,10 +14,12 @@ More information on general L4D2 mapping can be found on the **[Valve Developer 
 * [Source Engine Entities](https://developer.valvesoftware.com/wiki/Category:Entities)
 
 ## Contents
-### Guides
+### Technical Guides
 1. Setup Guide - Setting up SourceMod on a local server
 2. Server Installation Guide - Integrating with your config
 3. [Stripper:Source Guide](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Stripper:Source-Guide)
+
+### Design Guides
 
 ### Official Map Changes
 #### Dead Center
