@@ -65,6 +65,7 @@ The `add` function allows for the creation of new entities, the type of entity c
 Properties of the entity can be specified and will be set upon entity creation, as long as that property is valid for the type of entity.
 
 Since we cannot interact with entities compiled into the map, a prop_static cannot be created with `add`.
+
 To create props, alternative entity types must be used:
 * prop_dynamic - Prop that can animate, move, or change in some way with entity inputs
     * This is the main replacement for static props
