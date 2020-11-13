@@ -235,7 +235,7 @@ modify:
 		"classname" "trigger_multiple"
 		"origin" "-64 30 -100"
 	}
-	; --- Remove some the original I/O logic that triggers when players touch the trigger
+	; --- Remove the original I/O logic that triggers when players touch the trigger
 	delete:
 	{
 		"OnTrigger" "chopper_prop,Enable,,0,-1"
