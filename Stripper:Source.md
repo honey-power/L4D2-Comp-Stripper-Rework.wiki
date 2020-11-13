@@ -203,6 +203,8 @@ Insert adds a new key or property to the entity, using the `key` and `value` spe
 
 This can be used to add entity I/O logic to an entity, or to add a property that has not yet been specified in the entity data. It cannot be used to add an invalid property to the entity.
 
+There can be some overlap between using `insert` and using `replace`, if a modification isn't working as expected try using the other function.
+
 Example of using `insert` function:
 ```c#
 modify:
