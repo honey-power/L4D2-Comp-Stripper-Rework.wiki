@@ -8,8 +8,8 @@ If you notice any problems with the documentation please raise an **[issue](http
 
 ## Contents
 ### Guides
-1. [Stripper:Source Guide](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Stripper:Source)
-2. A
+1. Installation Guide - Getting 
+2. [Stripper:Source Guide](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Stripper:Source)
 
 ### Official Map Changes
 #### Dead Center
