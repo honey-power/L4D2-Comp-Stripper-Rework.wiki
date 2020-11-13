@@ -139,7 +139,10 @@ It has four sub-blocks:
 
 The order these sub-blocks are specified in does not matter, they always run in the same order: `match -> replace -> delete -> insert`. The `match` function is always required, the other functions are optional.
 
-#### match
+Like with the other functions, the `modify` token does not need to be specified for every modify block desired.
+
+
+#### match:
 Match functions in the same way as filter, allowing properties to be specified to search all entities on the map for a match. If all of the specified criteria of the search match an entity's properties, it will be modified by the other functions.
 
 Wildcard searches can be used with this function.
@@ -156,7 +159,8 @@ modify:
 }
 ```
 
-#### replace
+
+#### replace:
 Replace matches the specified `key` name and replaces the original value of that property with the value specified in the `replace` sub-block.
 
 This is used to change the properties of the matched entities.
@@ -173,7 +177,8 @@ modify:
 }
 ```
 
-#### delete
+
+#### delete:
 Delete removes a property from the entity, providing that both the `key` and the `value` specified match a property in the entity's data.
 
 This will reset that property to its default value. In cases where there is no "default value", such as entity I/O logic, it will simply remove the  property from the entity data.
@@ -192,7 +197,8 @@ modify:
 }
 ```
 
-#### insert
+
+#### insert:
 Insert adds a new key or property to the entity, using the `key` and `value` specified
 
 This can be used to add entity I/O logic to an entity, or to add a property that has not yet been specified in the entity data. It cannot be used to add an invalid property to the entity.
@@ -209,11 +215,38 @@ modify:
 }
 ```
 
+
+These functions can be combined to change the properties of any modifiable entity.
+
+Example of complete using `modify` function:
+```c#
+; --- Take an existing entity and change it to perform the functions we want it to
+modify:
 {
+	; --- Find the trigger we want to change based on it origin position
 	match:
 	{
-		"classname" "prop_dynamic"
-		"targetname" "store_door02_dynamic"
+		"classname" "trigger_once"
+		"origin" "256 0 -128"
+	}
+	; --- Change it to the type of trigger we want and move it to another location
+	replace:
+	{
+		"classname" "trigger_multiple"
+		"origin" "-64 30 -100"
+	}
+	; --- Remove some the original I/O logic that triggers when players touch the trigger
+	delete:
+	{
+		"OnTrigger" "chopper_prop,Enable,,0,-1"
+		"OnTrigger" "chopper_beams_template,ForceSpawn,,0,-1"
+	}
+	; --- Add in the I/O logic we want the trigger to use
+	insert:
+	{
+		"OnEntireTeamStartTouch" "automatic_sliding_door,Open,,0,-1"
+		"OnEntireTeamStartTouch" "door_sound,PlaySound,,0,-1"
+		"OnEntireTeamStartTouch" "door_sound,StopSound,,3,-1"
 	}
 }
 
