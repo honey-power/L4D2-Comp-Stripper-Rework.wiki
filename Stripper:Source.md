@@ -215,6 +215,7 @@ modify:
 }
 ```
 
+#### Combined
 
 These functions can be combined to change the properties of any entity.
 
