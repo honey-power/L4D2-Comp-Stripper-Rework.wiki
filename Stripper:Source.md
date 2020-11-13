@@ -7,8 +7,10 @@ Templates for Stripper:Source files can be found **[here](https://github.com/Der
 
 From this point Stripper:Source will be referred to as Stripper for conciseness.
 
+
 ## Installing Stripper:Source
 Full installation instructions can be found in the **setup guide**.
+
 
 ## Important Information
 Stripper modifications occur **during** the loading of a map. Unlike the vscript based modifications from TLS update, Valve's _commentary.txt modifications, and most SourceMod plugins, which occur after the map has loaded.
@@ -25,6 +27,7 @@ Stripper cannot modify any object "baked" into the map, this includes:
 * **[Internal entities](https://developer.valvesoftware.com/wiki/Internal_entity)**, except ladders as in the L4D series they are converted to func_simpleladder
 * Water
 
+
 ## Stripper:Source Configuration
 There are two main files used for Stripper, these will be in different locations depending on the installation type.
 * For local servers, files are located in: `left4dead2/addons/stripper`
@@ -33,6 +36,7 @@ There are two main files used for Stripper, these will be in different locations
 `global_filters.cfg` contains Stripper code that is executed on every map, before per-map configurations.
 
 The `/maps` folder contains configurations for each individual map with Stripper modifications. The configuration file will be loaded on maps with the same name, for example a file for Dark Carnival map 2 should be named: `c2m2_fairgrounds.cfg`
+
 
 ## Syntax
 * Stripper has a non-flexible syntax, each item **must** be declared on a seprate line.
@@ -51,13 +55,15 @@ The `/maps` folder contains configurations for each individual map with Stripper
 * Rules are read in order, future rules can override previous rules.
 
 
-
-
 ## Stripper:Source Functions
 Stripper has 3 main functions, called **tokens**: `add`, `filter`, and `modify`.
 
-### add
+### add:
 The `add` function allows for the creation of new entities, the type of entity created is specified by the `classname` property.
+
+Properties of the entity can be specified and will be set upon entity creation, as long as that property is valid for the type of entity.
+
+
 
 
 
