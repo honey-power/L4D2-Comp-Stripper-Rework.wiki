@@ -8,8 +8,8 @@ If you notice any problems with the documentation please raise an **[issue](http
 
 ## Contents
 ### Guides
-**1.** Stripper:Source Guide
-**2.** A
+1. Stripper:Source Guide
+2. A
 
 ### Official Map Changes
 #### Dead Center
