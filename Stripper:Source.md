@@ -24,7 +24,7 @@ Stripper cannot modify any object "baked" into the map, this includes:
 * Water
 
 ## Stripper:Source Functions
-Stripper has 3 main functions: `add`, `filter`, and `modify`.
+Stripper has 3 main functions, called **tokens**: `add`, `filter`, and `modify`.
 
 ### add
 The `add` function allows for the creation of new entities, the type of entity created is specified by the `classname` property.
@@ -36,10 +36,13 @@ The `add` function allows for the creation of new entities, the type of entity c
 ## Syntax
 Stripper has a non-flexible syntax, each item **must** be declared on a seprate line.
 
-
 Each block, or entity, **MUST** be enclosed in its own braces: `{ and }`
 
 Each property **MUST** be enclosed in quotes: `" "`
+
+Each token (function) must be followed by a colon: `:`
+
+Tokens do not need to be specified for each block, they will continue until another token is used.
 
 
 
