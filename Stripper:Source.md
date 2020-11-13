@@ -19,7 +19,7 @@ This allows for modification of certain properties that would otherwise be impos
 
 This also means that Stripper changes occur after the director spawns items, resulting in more correct item distributions than other methods.
 
-Stripper cannot modify any object "baked" into the map, this includes:
+Stripper cannot modify or interact with any type of object that is "baked" into the map on compile, this includes:
 * Non-entity brushes
 * Displacements
 * Static props (prop_static)
@@ -62,6 +62,13 @@ Stripper has 3 main functions, called **tokens**: `add`, `filter`, and `modify`.
 The `add` function allows for the creation of new entities, the type of entity created is specified by the `classname` property.
 
 Properties of the entity can be specified and will be set upon entity creation, as long as that property is valid for the type of entity.
+
+Since we cannot interact with entities compiled into the map, a prop_static cannot be created with `add`. To add props four alternative entity types must be used:
+* prop_dynamic
+* prop_dynamic_override (for models that do not support being a dynamic prop)
+* prop_physics
+* prop_physics_override (for models that do not support being a dynamic prop)
+Other more specific entities such as doors have their own 
 
 Example of `add`:
 ```c#
