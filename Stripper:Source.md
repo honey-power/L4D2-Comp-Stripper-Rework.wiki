@@ -266,6 +266,8 @@ Dumps are located in the Stripper installation folder: `left4dead2/addons/stripp
 
 Take care when copying entity data from Stripper dumps, as the braces (`{ }`) are often on the same line, which won't work if copied directly in this format.
 
+Stripper dumps will not capture any entities that are added after Stripper loads, such as those added by _commentary.txt.
+
 
 ## Common Issues / Debugging
 
