@@ -139,7 +139,7 @@ Modify has four sub-blocks:
 
 The order these sub-blocks are specified in does not matter, they always run in the same order: `match -> replace -> delete -> insert`. The `match` function is always required, the other functions are optional.
 
-Like with the other functions, the `modify` token does not need to be specified for every modify block desired.
+Like with the other functions, the `modify` token does not need to be specified for each modify block as long as it is not interrupted by another token.
 
 
 #### match:
