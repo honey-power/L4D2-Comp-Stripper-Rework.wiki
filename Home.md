@@ -8,10 +8,10 @@ If you notice any problems with the documentation please raise an **[issue](http
 
 More information on general L4D2 mapping can be found on the **[Valve Developer Wiki](https://developer.valvesoftware.com/wiki/Main_Page)**, comprehensive and reliable information on every aspect of the Source engine, L4D2, and mapping can be found here.
 #### Useful pages:
-[L4D2 Level Creation](https://developer.valvesoftware.com/wiki/Left_4_Dead_2_Level_Creation)
-[L4D2 Entities](https://developer.valvesoftware.com/wiki/List_of_L4D2_Entities)
-[L4D2 Entities](https://developer.valvesoftware.com/wiki/Category:Left_4_Dead_2_Entities)
-[Source Engine Entities](https://developer.valvesoftware.com/wiki/Category:Entities)
+* [L4D2 Level Creation](https://developer.valvesoftware.com/wiki/Left_4_Dead_2_Level_Creation)
+* [L4D2 Entities](https://developer.valvesoftware.com/wiki/List_of_L4D2_Entities)
+* [L4D2 Entities](https://developer.valvesoftware.com/wiki/Category:Left_4_Dead_2_Entities)
+* [Source Engine Entities](https://developer.valvesoftware.com/wiki/Category:Entities)
 
 ## Contents
 ### Guides
