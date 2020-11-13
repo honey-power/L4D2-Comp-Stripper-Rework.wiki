@@ -75,7 +75,7 @@ To create props, alternative entity types must be used:
 
 Other more specific entities such as doors have their own prop type, see the **[Valve Developer Wiki](https://developer.valvesoftware.com/wiki/Main_Page)** for more information.
 
-Example of `add:`
+Example:`
 ```c#
 ; --- Create a vending machine prop
 add:
