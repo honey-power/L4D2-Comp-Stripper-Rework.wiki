@@ -44,7 +44,7 @@ The `/maps` folder contains configurations for each individual map with Stripper
 * Tokens do not need to be specified for each block, they will continue until another token is used.
 * Whitespace (tabs, spaces, new lines) outside of a quote-enclosed property is ignored.
     * However it is good practice to indent with 4-spaced tabs for readability.
-* Wildcard searches (checking strings for a partial match) can be performed by using `.*` in place of the unknown characters, example: `/prop_phys.*/`
+* Wildcard searches (checking strings for a partial match) can be performed by using `/.*` or `.*/` in place of the unknown characters, example: `"model" "/.*prop_junk.*/"`
 * Comments are opened with a `;` character, and are only closed by line endings.
     * Multi-line/block comments are not supported.
 * Rules are read in order, future rules can override previous rules.
