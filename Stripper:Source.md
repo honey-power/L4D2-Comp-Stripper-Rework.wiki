@@ -210,7 +210,7 @@ modify:
 	; --- Insert match sub-block above
 	insert:
 	{
-		"OnMapSpawn" "randompath_1_navblockerBlockNav0-1"
+		"OnMapSpawn" "randompath_1_navblocker,BlockNav,,0,-1"
 	}
 }
 ```
