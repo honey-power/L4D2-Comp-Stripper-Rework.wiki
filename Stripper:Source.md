@@ -125,7 +125,11 @@ filter:
 
 
 ### modify:
-`modify` is the most advanced function Stripper provides, it directly modifies the properties of entities at run time (on map load).
+The `modify` function is the most advanced tool Stripper provides, it directly modifies the properties of entities at run time (on map load).
+
+Entities added or changed by Stripper **CAN** be searched by `modify`, this allows for on-the-fly renaming of entities to modify desired entities in a group, for example.
+
+Execution order is very important with this kind of modification, and due to the order Stripper is loaded compared to other modifications, there can be some limitations with modifying non-compiled entities such as those added by TLS update. This can be circumvented by using entity logic with a delay.
 
 It has four sub-blocks:
 * match - Criteria for determining which entities to modify
@@ -133,9 +137,36 @@ It has four sub-blocks:
 * delete - Removes a property from an entity, resetting it to its default value
 * insert - Adds a new property to an entity
 
-The order these sub-blocks are specified in does not matter, they always run in the same order: `match -> replace -> delete -> insert`. The `match` function is always required.
+The order these sub-blocks are specified in does not matter, they always run in the same order: `match -> replace -> delete -> insert`. The `match` function is always required, the other functions are optional.
+
+#### match
+Match functions in the same way as filter, allowing properties to be specified to search all entities on the map for a match. If all of the specified criteria of the search match an entity's properties, it will be modified by the other functions.
+Example of using `match` function:
+```c#
+modify:
+{
+	match:
+	{
+		"targetname" "cola"
+	}
+	; --- Insert modification sub-blocks
+}
+```
+
+#### replace
+Replace matches the specified `key` name and replaces the original value of that property with the value specified in the `replace` sub-block.
+
+#### delete
+Delete removes a property from the entity, providing that both the `key` and the `value` specified match a property in the entity's data.
 
 
+{
+	match:
+	{
+		"classname" "prop_dynamic"
+		"targetname" "store_door02_dynamic"
+	}
+}
 
 ## Commands
 `stripper_dump`
