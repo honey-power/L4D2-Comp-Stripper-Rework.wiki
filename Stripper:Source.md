@@ -39,7 +39,8 @@ The `add` function allows for the creation of new entities, the type of entity c
 * Each property **MUST** be enclosed in quotes: `" "`
 * Each token (function) must be followed by a colon: `:`
 * Tokens do not need to be specified for each block, they will continue until another token is used.
-* Whitespace (tabs, spaces, new lines) outside of quote-enclosed properties is ignored, however it is good practice to indent with 4-spaced tabs.
+* Whitespace (tabs, spaces, new lines) outside of a quote-enclosed property is ignored
+    * However it is good practice to indent with 4-spaced tabs.
 
 
 
