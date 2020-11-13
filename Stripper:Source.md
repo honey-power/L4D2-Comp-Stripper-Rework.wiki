@@ -179,7 +179,7 @@ modify:
 	; --- Insert match sub-block above
 	delete:
 	{
-		"OnTrigger" "directorBeginScriptc12m4_onslaught1.5-1"
+		"OnTrigger" "director,BeginScript,c12m4_onslaught,1.5,-1"
 	}
 }
 ```
