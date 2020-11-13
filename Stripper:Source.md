@@ -25,3 +25,39 @@ Stripper cannot modify any object "baked" into the map, this includes:
 
 ## Stripper:Source Functions
 Stripper has 3 main functions: `add`, `filter`, and `modify`.
+
+### add
+The `add` function allows for the creation of new entities, the type of entity created is specified by the `classname` property.
+
+
+
+
+
+## Syntax
+Stripper has a non-flexible syntax, each item **must** be declared on a seprate line.
+
+
+Each block, or entity, **must** be enclosed in its own braces (`{ and }`).
+
+Each property must be enclosed in quotes (`" "`)
+
+
+
+Comments are opened with a `;` character, and are only closed by line endings. Multi-line/block comments are not supported.
+
+
+
+
+
+
+## Commands
+`stripper_dump`
+
+## Common Issues / Debugging
+
+
+
+
+
+
+
