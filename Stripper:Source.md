@@ -21,6 +21,7 @@ Stripper cannot modify any object "baked" into the map, this includes:
 * Static props (prop_static)
 * VRAD compiled lighting
 * **[Internal entities](https://developer.valvesoftware.com/wiki/Internal_entity)**, except ladders as in the L4D series they are converted to func_simpleladder
+* Water
 
 ## Stripper:Source Functions
 Stripper has 3 main functions: `add`, `filter`, and `modify`.
