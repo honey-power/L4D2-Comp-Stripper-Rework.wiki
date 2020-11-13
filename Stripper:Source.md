@@ -64,7 +64,8 @@ The `add` function allows for the creation of new entities, the type of entity c
 
 Properties of the entity can be specified and will be set upon entity creation, as long as that property is valid for the type of entity.
 
-The `classname` property **MUST** be specified, otherwise the game will crash with the message: `Engine Error: classname missing from entity!`.
+The `classname` property **MUST** be specified, otherwise the game will crash with the message:\
+`Engine Error: classname missing from entity!`.
 
 Since we cannot interact with entities compiled into the map, a `prop_static` cannot be created with `add`.
 
