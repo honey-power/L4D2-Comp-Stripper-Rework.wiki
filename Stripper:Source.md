@@ -64,7 +64,7 @@ The `add` function allows for the creation of new entities, the type of entity c
 Properties of the entity can be specified and will be set upon entity creation, as long as that property is valid for the type of entity.
 
 Example of `add`:
-```c
+```stripper
 add:
 {
     "classname" "prop_dynamic"
