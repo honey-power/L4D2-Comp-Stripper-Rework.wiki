@@ -49,7 +49,7 @@ The `/maps` folder contains configurations for each individual map with Stripper
 * Whitespace (tabs, spaces, new lines) outside of a quote-enclosed property is ignored.
     * However it is good practice to indent with 4-spaced tabs for readability.
 * Wildcard searches (checking strings for a partial match) can be performed by using `/.*` or `.*/` in place of the unknown characters, example: `"model" "/.*prop_junk.*/"`
-    * NOTE: Confirm syntax on wildcards.
+    * NOTE: Confirm syntax on wildcards/regular expressions.
 * Comments are opened with a `;` character, and are only closed by line endings.
     * Multi-line/block comments are not supported.
     * Prepending comments with `---` is not required, it is a historical formatting choice used by L4D2 Stripper configs.
@@ -124,6 +124,16 @@ filter:
 ```
 
 
+### modify:
+`modify` is the most advanced function Stripper provides, it directly modifies the properties of entities at run time (on map load).
+
+It has four sub-blocks:
+* match - Criteria for determining which entities to modify
+* replace - Replaces the value of an existing property with the value specified
+* delete - Removes a property from an entity, resetting it to its default value
+* insert - Adds a new property to an entity
+
+The order these sub-blocks are specified in does not matter, they always run in the same order: `match -> replace -> delete -> insert`. The `match` function is always required.
 
 
 
