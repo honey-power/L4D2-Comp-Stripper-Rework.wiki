@@ -52,6 +52,7 @@ The `/maps` folder contains configurations for each individual map with Stripper
     * NOTE: Confirm syntax on wildcards.
 * Comments are opened with a `;` character, and are only closed by line endings.
     * Multi-line/block comments are not supported.
+    * Pre-pending comments with `---` is not required, it is a historical formatting choice used by L4D2 Stripper configs.
 * Rules are read in order, future rules can override previous rules.
 
 
