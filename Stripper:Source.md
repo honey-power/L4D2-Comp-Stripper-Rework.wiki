@@ -141,6 +141,7 @@ The order these sub-blocks are specified in does not matter, they always run in 
 
 #### match
 Match functions in the same way as filter, allowing properties to be specified to search all entities on the map for a match. If all of the specified criteria of the search match an entity's properties, it will be modified by the other functions.
+
 Example of using `match` function:
 ```c#
 modify:
@@ -149,15 +150,42 @@ modify:
 	{
 		"targetname" "cola"
 	}
-	; --- Insert modification sub-blocks
+	; --- Insert modification sub-blocks below
 }
 ```
 
 #### replace
 Replace matches the specified `key` name and replaces the original value of that property with the value specified in the `replace` sub-block.
 
+Example of using `replace` function:
+```c#
+modify:
+{
+	; --- Insert match sub-block above
+	replace:
+	{
+		"classname" "weapon_smg_spawn"
+	}
+}
+```
+
 #### delete
 Delete removes a property from the entity, providing that both the `key` and the `value` specified match a property in the entity's data.
+
+Example of using `delete` function:
+```c#
+modify:
+{
+	; --- Insert match sub-block above
+	delete:
+	{
+		"OnTrigger" "directorBeginScriptc12m4_onslaught1.5-1"
+	}
+}
+```
+
+
+
 
 
 {
