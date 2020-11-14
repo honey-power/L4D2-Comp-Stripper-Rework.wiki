@@ -25,16 +25,16 @@ More information on general L4D2 mapping can be found on the **[Valve Developer 
 
 ### Official Map Changes
 #### Dead Center
-* [1 - Hotel](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dead-Center-1-Hotel)
-* [2 - Streets](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dead-Center-2-Streets)
-* [3 - Mall](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dead-Center-3-Mall)
-* [4 - Atrium](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dead-Center-4-Atrium)
+1. [Hotel](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dead-Center-1-Hotel)
+2. [Streets](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dead-Center-2-Streets)
+3. [Mall](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dead-Center-3-Mall)
+4. [Atrium](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dead-Center-4-Atrium)
 #### Dark Carnival
-* [1 - Highway](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dark-Carnival-1-Highway)
-* [2 - Fairgrounds](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dark-Carnival-2-Fairgrounds)
-* [3 - Coaster](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dark-Carnival-3-Coaster)
-* [4 - Barns](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dark-Carnival-4-Barns)
-* [5 - Concert](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dark-Carnival-5-Coaster)
+1. [Highway](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dark-Carnival-1-Highway)
+2. [Fairgrounds](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dark-Carnival-2-Fairgrounds)
+3. [Coaster](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dark-Carnival-3-Coaster)
+4. [Barns](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dark-Carnival-4-Barns)
+5. [Concert](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dark-Carnival-5-Coaster)
 #### Swamp Fever
 #### Hard Rain
 #### The Parish
