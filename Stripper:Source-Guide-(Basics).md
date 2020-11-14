@@ -1,4 +1,5 @@
-[<- Previous](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Server-Installation-Guide) | [Next ->](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Stripper:Source-Guide-(Advanced))
+[<- Server Installation Guide (Previous)](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Server-Installation-Guide) |
+ [Stripper:Source Guide - Basics (Next) ->](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Stripper:Source-Guide-(Advanced))
 
 ## What is Stripper:Source?
 Stripper:Source is a metamod plugin that enables modification of map entities. This includes adding entities, removing entities, and modifying entity data.
