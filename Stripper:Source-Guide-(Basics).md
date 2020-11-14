@@ -154,6 +154,7 @@ Example of using `match` function:
 ```c#
 modify:
 {
+	; --- Find all entities with the name "cola"
 	match:
 	{
 		"targetname" "cola"
@@ -173,6 +174,7 @@ Example of using `replace` function:
 modify:
 {
 	; --- Insert match sub-block above
+	; --- Change all spawnflags to 4
 	replace:
 	{
 		"spawnflags" "4"
@@ -193,6 +195,7 @@ Example of using `delete` function:
 modify:
 {
 	; --- Insert match sub-block above
+	; --- Remove trigger for starting director script
 	delete:
 	{
 		"OnTrigger" "director,BeginScript,c12m4_onslaught,1.5,-1"
@@ -213,6 +216,7 @@ Example of using `insert` function:
 modify:
 {
 	; --- Insert match sub-block above
+	; --- Add an output to enable a nav blocker
 	insert:
 	{
 		"OnMapSpawn" "randompath_1_navblocker,BlockNav,,0,-1"
