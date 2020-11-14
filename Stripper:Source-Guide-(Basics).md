@@ -95,11 +95,11 @@ add:
 ### filter:
 The `filter` function removes entities from the map that match the properties specified.
 
-Each filter block contains a list of properties that Stripper will search for matches with, if **ALL** of the properties in the block match with those of the entity's properties, it will be removed from the level.
+Each filter block contains a list of properties that Stripper will search for matches with, if **ALL** of the properties in the block match with the entity's properties, it will be removed from the level.
 
 To filter mutliple different types entities with separate criteria, separate blocks must be created.
 
-Removing entities that are relied upon for entity inputs and outputs will not cause a crash, but it will prevent anything anything depending on that entity to perform an action from doing so. This is often the desired result of the filter function, though.
+Removing entities that are relied upon for entity inputs and outputs will not cause a crash, but it will prevent anything depending on that entity to perform an action from doing so. This is often the desired result of the filter function, though.
 
 Using the filter function without specifying any properties, or using an invalid syntax such as missing quotes will cause the game to crash without an error message.
 
