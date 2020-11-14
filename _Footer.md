@@ -4,4 +4,4 @@
  [Stripper:Source Guide - Basics](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Stripper:Source-Guide-(Basics)) |
  [Stripper:Source Guide - Advanced](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Stripper:Source-Guide-(Advanced)) |
 
-#### Design Guides
+#### Design & Contribution Guides
