@@ -4,7 +4,7 @@ On this wiki you will find comprehensive documentation on everything relating to
 
 The sidebar has links to the complete changelogs for every map, you can also find per-version changelogs in the **[releases](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/releases)** section, and in the **[changelog file](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/blob/master/CHANGELOG.md)**.
 
-Click the pages dropdown above the sidebar to access any page on the wiki.
+Click the "Pages" dropdown above the sidebar to access any page on the wiki.
 
 If you notice any problems with the documentation please raise an **[issue](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/issues)**.
 
