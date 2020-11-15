@@ -42,7 +42,16 @@ More info on targetname can be found **[here](https://developer.valvesoftware.co
 Where `X` is the `East/West` axis, `Y` is the `North/South` axis, and `Z` is the `Up/Down` axis, or height.\
 More info can be found **[here](https://developer.valvesoftware.com/wiki/Coordinates)**.
 
-* `angles`
+* `angles` - Rotation of the entity about its origin. Angles are separated by a single space in the format:
+```c#
+"angles" "Y Z X"
+// OR
+"angles" "Yaw Roll Pitch"
+```
+Where `Y / Yaw` is the `+Left/-Right or Y-axis` rotation, `Z / Roll` is the `+Right/-Left or Z-axis` rotation, and `X / Pitch` is the `+Down/-Up or  X-axis` rotation.\
+Confusingly, none of these align with the coordinates in the origin and are listed as `Y Z X` in Hammer, as such it may require some experimentation to get the exact angles desired. However, copying the angle directly from the entity properties in Hammer **IS** be correct.\
+More info can be found **[here](https://developer.valvesoftware.com/wiki/QAngle)**, and useful diagrams **[here](https://en.wikipedia.org/wiki/Aircraft_principal_axes)**.
+
 * `spawnflags`
 * `model` - Model has two distinctly different values. One is the file path of a model, used to select the model for a `prop_` entity. The second is a precached `brush model` for brush entities (e.g. `trigger_once`), this is an `*` followed by a number (e.g. `*51`)
 * `solid`
