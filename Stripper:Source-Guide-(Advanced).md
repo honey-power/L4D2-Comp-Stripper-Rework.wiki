@@ -12,3 +12,23 @@ It is highly recommended to read **[Stripper:Source Guide - Basics](https://gith
 Knowledge of Source engine and its entities, and Hammer Editor will also be useful, though not required when starting out.
 
 Ideally the **[decompiled versions of Valve's maps](https://github.com/spumer/left_4_dead_2__decompiled_maps)** should be used for reference and to author your changes before transferring them into Stripper, as for more advanced modifications relying entirely on Stripper dumps and in-game coordinates/entity placement will not be enough.
+
+
+## Standard Entity Properties
+Entities in the Source engine share a standard set of properties that define key information about each individual instances of the entity.
+
+Almost all entities have these properties, though for some they do not support every property, or it is not relevant to some specific entities. Many entities have their own unique properites which will be covered in later sections.
+
+The **[Valve Developer Wiki](https://developer.valvesoftware.com/wiki/Main_Page)** is the best resource for finding these properties, along with accurate explainations of what they do and what values they accept. This information is also available in the Hammer Editor.
+
+#### Standard Properties
+* `classname`
+* `targetname`
+* `parentname`
+* `hammerid`
+* `origin`
+* `angles`
+* `spawnflags`
+* `model`
+* `solid`
+* `StartDisabled`
