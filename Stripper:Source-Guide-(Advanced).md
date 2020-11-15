@@ -19,6 +19,8 @@ Entities in the Source engine share a standard set of properties that define key
 
 Almost all entities have these properties, though for some they do not support every property, or it is not relevant to some specific entities. Many entities have their own unique properites which will be covered in later sections.
 
+As mentioned in the basics guide, each property in Stripper is defined by two strings, the `key` and the `value`. The `key` is the name of the property, and must be exact (though case is ignored), and the `value` can be any valid type of value for that key.
+
 The **[Valve Developer Wiki](https://developer.valvesoftware.com/wiki/Main_Page)** is the best resource for finding these properties, along with accurate explainations of what they do and what values they accept. This information is also available in the Hammer Editor.
 
 #### Standard Properties
@@ -39,13 +41,22 @@ The **[Valve Developer Wiki](https://developer.valvesoftware.com/wiki/Main_Page)
 All non-static entities are capable of receiving inputs from other entities, and sending outputs to other entities. 
 `I/O` is a shorthand way of referring to Inputs/Outputs.
 
-The inputs and outputs of each entity varies depending on its type, though there is a standard set that all entities share. There are many I/Os that are also shared between many standard and L4D2-exclusive entities.
+The `inputs` and `outputs` of each entity varies depending on its type, though there is a standard set that all entities share. There are many I/Os that are also shared between many standard and L4D2-exclusive entities.
 
 This input and output system how entities interact with each other in maps. It is the main method for scripting events and actions in Source engine maps, in L4D2 it is used heavily for things players interact with directly, and things that happen around them in the background. It is a very powerful system that has many possible uses beyond the scope of Stripper's three main functions.
 
-The system works by having one entity send an output upon specific events, another entity can then receive that input and perform an action. For example, when a door is opened, it has an output to make a light entity turn on.
+The system works by having one entity send an output upon specific events, another entity can then receive that input and perform an action. For example, when a door is opened, it has an output to make a light entity turn on. An `input` is just another entity's `output`.
 
-For a more detailed explaination of how this system works, read **[this article](https://developer.valvesoftware.com/wiki/Inputs_and_Outputs)** on the Valve Developer Wiki.
+For a more detailed explaination of how this system works, read **[this article](https://developer.valvesoftware.com/wiki/Inputs_and_Outputs)** on the Valve Developer Wiki. A full overview of the system can be found on **[IO System category](https://developer.valvesoftware.com/wiki/Category:IO_System) page.
 
+### I/O Syntax
+The I/O system has two parts, the `event` which causes the output to `fire`, and the actual `parameter` that defines what the output does.
+
+The `event` types that can be used depend on the entity the output is tied to, these events occur either naturally through players interacting with the game, or by other entities firing outputs.
+
+For example, a `prop_door_rotating` can use `OnOpen` as an output event. This could fire when a player manually opens a door, or when the door receives an `Open` input from another entity.
+
+"[event name]" "[target entities named],[input name],[parameter override],[delay in seconds],[trigger only once]"
+"[output named]" "[target entities named],[via this input],[parameter override],[delay in seconds],[trigger only once]"
 
 ## Useful Entities
