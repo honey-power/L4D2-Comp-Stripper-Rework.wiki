@@ -39,7 +39,7 @@ The **[Valve Developer Wiki](https://developer.valvesoftware.com/wiki/Main_Page)
 All non-static entities are capable of receiving inputs from other entities, and sending outputs to other entities. 
 `I/O` is a shorthand way of referring to Inputs/Outputs.
 
-The inputs and outputs of each entity varies depending on its type, though there is a standard set that all entities share, and more standard I/Os that *most* entities can use.
+The inputs and outputs of each entity varies depending on its type, though there is a standard set that all entities share. There are many I/Os that are also shared between many standard and L4D2-exclusive entities.
 
 This input and output system how entities interact with each other in maps. It is the main method for scripting events and actions in Source engine maps, in L4D2 it is used heavily for things players interact with directly, and things that happen around them in the background. It is a very powerful system that has many possible uses beyond the scope of Stripper's three main functions.
 
