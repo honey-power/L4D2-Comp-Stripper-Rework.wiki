@@ -73,8 +73,9 @@ More information about these values can be found **[here](https://developer.valv
 Usually, an entity will have an output type for any input that can be fired for it, so when an input is fired it can be followed up with an output by that entity. Though this is not the case for all inputs on all entities.
 
 Together, the event and the parameter will create a single key-value pair like this:
-
-"[event name]" "[target entities named],[input name],[parameter override],[delay in seconds],[trigger only once]"
-"[output named]" "[target entities named],[via this input],[parameter override],[delay in seconds],[trigger only once]"
+```c#
+// Event        Parameter String
+"[Output Name]" "[Target],[Input Name],[Parameter Override],[Delay],[Fire Only Once]"
+```
 
 ## Useful Entities
