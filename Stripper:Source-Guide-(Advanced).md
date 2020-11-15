@@ -65,7 +65,7 @@ The values defined in the parameter are:
 * `Target Entities Named` - Name of the entities to apply the output to. This can be either the `targetname` or the `classname`, and it will apply to all entities that match. An entity **CAN** target itself with an output. Special entity names can be used too, as seen **[here](https://developer.valvesoftware.com/wiki/Targetname)**.
 * `Via This Input` / `Input Name` - Name of the input to fire on the selected entity. The inputs available will depend on the type of entity targeted. The input selected will cause the entity to change that property or perform an action, such as changing color.
 * `Parameter Override` - Specifies additional **[arguments](https://en.wikipedia.org/wiki/Parameter_(computer_programming))** for the input, meaning different values can be given for an input if applicable.
-* `Delay This Input` - Delay in seconds before this input is fired by the target entity. Can be a **[non-integer](https://en.wikipedia.org/wiki/Integer)** value.
+* `Delay This Input` - Delay in seconds before this input is fired by the target entity, from when the output is triggered. Can be a **[non-integer](https://en.wikipedia.org/wiki/Integer)** value.
 * `Fire Only Once` - Number of times the output can be fired. `-1` is infinite (no limit), and is the default.
 
 More information about these values can be found **[here](https://developer.valvesoftware.com/wiki/Setting_up_an_Output)**.
