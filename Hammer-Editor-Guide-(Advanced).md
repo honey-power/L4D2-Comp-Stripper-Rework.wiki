@@ -1,1 +1,2 @@
-Hammer
+[<- (Previous) Hammer Editor Guide - Advanced](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hammer-Editor-Guide-(Advanced)) |
+ [Additional Tools Guide (Next) ->](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Additional-Tools-Guide)
