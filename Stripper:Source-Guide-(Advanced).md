@@ -40,4 +40,10 @@ All non-static entities are capable of receiving inputs from other entities, and
 
 The inputs and outputs of each entity varies depending on its type, though there is a standard set that all entities share, and more standard inputs that *most* entities can use.
 
+This input and output system how entities interact with each other in maps. It is the main method for scripting events and actions in Source engine maps, in L4D2 it is used heavily for things players interact with directly, and things that happen around them in the background. It is a very powerful system that has many possible uses beyond the scope of Stripper's 3 main functions.
+
+The system works by having one entity send an output upon specific events, entities receive an input from another entity. For example, when a door is opened, it has an output to make a light entity turn on.
+
+For a more detailed explaination of how this system works, read **[this article](https://developer.valvesoftware.com/wiki/Inputs_and_Outputs) on the Valve Developer Wiki.
+
 `I/O` is a shorthand way of referring to Inputs/Outputs.
