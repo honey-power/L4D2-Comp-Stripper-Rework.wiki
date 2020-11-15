@@ -32,3 +32,6 @@ The **[Valve Developer Wiki](https://developer.valvesoftware.com/wiki/Main_Page)
 * `model`
 * `solid`
 * `StartDisabled`
+* `disableshadows`
+
+All non-static entities are capable of receiving inputs from other entities, and sending outputs to other entities. The inputs and outputs of each entity varies depending on its type, though there is a standard set that all entities share, and more standard inputs that *most* entities can use.
