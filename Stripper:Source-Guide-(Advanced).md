@@ -70,7 +70,7 @@ The values defined in the parameter are:
 
 More information about these values can be read **[here](https://developer.valvesoftware.com/wiki/Setting_up_an_Output)**.
 
-Usually, an entity will have an output type for any input that can be fired for it, so when an input is fired it can be followed up with an output by that entity. This is not the case for all inputs on all entities though.
+Usually, an entity will have an output type for any input that can be fired for it, so when an input is fired it can be followed up with an output by that entity. Though this is not the case for all inputs on all entities.
 
 Together, the event and the parameter will create a single key-value pair like this:
 
