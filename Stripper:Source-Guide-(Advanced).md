@@ -84,6 +84,7 @@ add:
 	"classname" "func_button"
 	"origin" "2048 5706 2884.89"
 	"model" "*5"
+	; When the button is pressed, wait 3 seconds, then tell the director to spawn a panic event horde
 	"OnPressed" "director,ForcePanicEvent,,3,-1"
 }
 ```
