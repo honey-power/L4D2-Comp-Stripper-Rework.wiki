@@ -1,3 +1,5 @@
+#### [Map Changes Index](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Map-Changes)
+
 #### Technical Guides
 [Setup Guide](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Setup-Guide) |
  [Server Installation Guide](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Server-Installation-Guide) |
