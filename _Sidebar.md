@@ -1,4 +1,7 @@
 ## [Home](home)
+
+### [Map Changes Index](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Map-Changes)
+
 ### Dead Center
 1. [Hotel](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dead-Center-1-Hotel)
 2. [Streets](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dead-Center-2-Streets)
