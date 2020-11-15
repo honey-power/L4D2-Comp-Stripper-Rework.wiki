@@ -7,3 +7,4 @@ GCFscape
 _commentary.txt
 mission files
 sourcemod/sourcepawn
+text editors (notepad++, vim, sublime text, etc)
