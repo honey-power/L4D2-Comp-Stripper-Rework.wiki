@@ -34,7 +34,7 @@ x. **[GitHub Guide](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/G
 
 ### [Map Changes Index](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Map-Changes)
 
-#### [Global Changes](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/All-Maps)
+#### [Global Changes](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Global-Changes)
 
 ### Dead Center
 1. [Hotel](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dead-Center-1-Hotel)
