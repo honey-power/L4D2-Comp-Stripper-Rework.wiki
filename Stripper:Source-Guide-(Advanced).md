@@ -35,7 +35,13 @@ More info on targetname can be found **[here](https://developer.valvesoftware.co
 
 * `hammerid` - Unique ID of each entity. This is selected on creation (when the map is compiled) and cannot be changed or manually selected, and is not exposed directly in-game or in Hammer. It is most often used for selecting entities without a unique targetname. Entities added after map compile time do not have a hammerid.
 
-* `origin`
+* `origin` - Position of the entity on the map. The origin is defined by:
+```c#
+"origin" "X Y Z"
+```
+
+Coordinates are separated by a single space, 
+More info can be found **[here](https://developer.valvesoftware.com/wiki/Coordinates)**.
 * `angles`
 * `spawnflags`
 * `model` - Model has two distinctly different values. One is the file path of a model, used to select the model for a `prop_` entity. The second is a precached `brush model` for brush entities (e.g. `trigger_once`), this is an `*` followed by a number (e.g. `*51`)
