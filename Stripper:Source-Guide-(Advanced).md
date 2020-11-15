@@ -69,7 +69,7 @@ The values defined in the parameter are:
 * `Delay This Input` - Delay in seconds before this input is fired by the target entity, from when the output is triggered. Can be a **[non-integer](https://en.wikipedia.org/wiki/Integer)** value.
 * `Fire Only Once` - Number of times the output can be fired. `-1` is infinite (no limit), and is the default.
 
-More information about these values can be found **[here](https://developer.valvesoftware.com/wiki/Setting_up_an_Output)**.
+More information on these parameters can be found **[here](https://developer.valvesoftware.com/wiki/Setting_up_an_Output)**.
 
 Usually, an entity will have an output type for any input that can be fired for it, so when an input is fired it can be followed up with an output by that entity. Though this is not the case for all inputs on all entities.
 
