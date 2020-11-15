@@ -33,7 +33,7 @@ It can also be useful to look in Stripper dumps for the properties of specific e
 * `origin`
 * `angles`
 * `spawnflags`
-* `model` - Model has two distinctly different values. One is the file path of a model, used to select the model for a `prop_` entity. The second is a precached `brush model` for brush entities (e.g. `trigger_once`), this will be an integer prefixed with a `*` (e.g. `*51`)
+* `model` - Model has two distinctly different values. One is the file path of a model, used to select the model for a `prop_` entity. The second is a precached `brush model` for brush entities (e.g. `trigger_once`), this is an `*` followed by a number (e.g. `*51`)
 * `solid`
 * `StartDisabled`
 * `disableshadows`
