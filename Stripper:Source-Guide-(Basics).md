@@ -81,7 +81,7 @@ The `/maps` folder contains configurations for each individual map with Stripper
 * Comments are opened with a `;` character, and are only closed by line endings.
     * Multi-line/block comments are not supported.
     * Prepending comments with `---` is not required, it is a historical formatting choice used by L4D2 Stripper configs.
-> **NOTE:** For the purposes of this wiki, the standard `//` comment string will be used to correctly format the code blocks, as there is no syntax highlighting for Stripper on GitHub.
+> **NOTE:** For the purposes of this wiki, the standard `//` comment string will be used instead of `---` to correctly format the code blocks, as there is no syntax highlighting for Stripper on GitHub. Since it is within a comment, it does not affect functionality.
 * Rules are read in order, future rules can override previous rules.
 
 
