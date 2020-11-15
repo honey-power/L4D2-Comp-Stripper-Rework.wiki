@@ -36,7 +36,7 @@ Install Metamod/SourceMod as per the setup guide.
 
 Download Stripper from **[here](https://www.bailopan.net/stripper/)**.
 
-Simply paste the contents addons folder in the download into the `left4dead2/addons` folder.
+Simply paste the contents of the download into the `left4dead2/addons` folder.
 
 Add `-insecure` to your L4D2 launch options to run the game with Metamod/SourceMod/Stripper enabled.
 
