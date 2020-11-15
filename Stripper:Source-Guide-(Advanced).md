@@ -33,7 +33,8 @@ More info on targetname can be found **[here](https://developer.valvesoftware.co
 
 * `parentname` - Name of the entity's **[parent](https://developer.valvesoftware.com/wiki/Entity_Hierarchy_(parenting))**. The `parentname` should be the `targetname` of the desired parent entity. A `parented` object is called a `child`. The entity is attached to the parent entity and moves with it relative to its origin. If the parent is `killed` (removed from the game), the `child` entity is killed too.
 
-* `hammerid`
+* `hammerid` - Unique ID of each entity. This is selected on creation (when the map is compiled) and cannot be changed or manually selected, and is not exposed directly in-game or in Hammer. It is most often used for selecting entities without a unique targetname. Entities added after map compile time do not have a hammerid.
+
 * `origin`
 * `angles`
 * `spawnflags`
