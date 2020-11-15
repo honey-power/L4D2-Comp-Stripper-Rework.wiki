@@ -32,7 +32,7 @@ x. **[GitHub Guide](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/G
 
 ## Official Map Changes
 
-### [Map Changes Index](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Map-Changes)
+### [Map Changes Index](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Map-Changes) - Changes applied to all maps
 
 #### [Global Changes](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Global-Changes)
 
