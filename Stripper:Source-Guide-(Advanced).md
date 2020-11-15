@@ -74,7 +74,7 @@ Usually, an entity will have an output type for any input that can be fired for 
 
 Together, the event and the parameter will create a single key-value pair like this:
 ```c#
-// Event        Parameter String
+// Event                                 Parameter String                            
 "[Output Name]" "[Target],[Input Name],[Parameter Override],[Delay],[Fire Only Once]"
 ```
 
