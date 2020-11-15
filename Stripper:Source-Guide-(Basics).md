@@ -17,7 +17,6 @@
         4. [insert](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Stripper:Source-Guide-(Basics)#insert)
         5. [Combined](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Stripper:Source-Guide-(Basics)#combined)
 7. [Commands](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Stripper:Source-Guide-(Basics)#commands)
-8. [Common Issues / Debugging](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Stripper:Source-Guide-(Basics)#common-issues--debugging)
 
 ## What is Stripper:Source?
 Stripper:Source is a Metamod plugin that enables modification of map entities. This includes adding entities, removing entities, and modifying entity data.
@@ -304,13 +303,3 @@ Dumps are located in the Stripper installation folder: `left4dead2/addons/stripp
 Take care when copying entity data from Stripper dumps, as the braces (`{ }`) are often on the same line, which won't work if copied directly in this format.
 
 Stripper dumps will not capture any entities that are added after Stripper loads, such as those added by _commentary.txt.
-
-
-## Common Issues / Debugging
-
-
-
-
-
-
-
