@@ -60,7 +60,7 @@ The `event` types that can be used depend on the entity the output is fired by, 
 For example, a `prop_door_rotating` can use `OnOpen` as an output event. This could fire when a player manually opens a door, or when the door receives an `Open` input from another entity.
 
 The output `parameter` defines what an output does. Technically, these are multiple separate values, but for Stripper's purposes they are all in a single string, **[separated by commas](https://en.wikipedia.org/wiki/Comma-separated_values)**.
-> NOTE: In Stripper dumps, this will be the unicode escape character `u001b` instead, which depending on the text editor used may not be displayed. It can be replaced by a comma without issue. It is recommended to use a source code editor such as Notepad++ for Stripper.
+> **NOTE:** In Stripper dumps, this will be the unicode escape character `u001b` instead, which depending on the text editor used may not be displayed. It can be replaced by a comma without issue. It is recommended to use a source code editor such as Notepad++ for Stripper.
 
 The values defined in the parameter are:
 * `Target Entities Named` - Name of the entities to apply the output to. This can be either the `targetname` or the `classname`, and it will apply to all entities that match. An entity **CAN** target itself with an output. Special entity names can be used too, as seen **[here](https://developer.valvesoftware.com/wiki/Targetname)**.
