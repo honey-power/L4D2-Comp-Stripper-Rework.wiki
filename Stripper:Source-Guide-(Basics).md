@@ -110,7 +110,7 @@ Other more specific entities such as doors have their own prop type, see the **[
 Example of using `add` function:
 ```c#
 add:
-; --- Create a vending machine prop
+; // Create a vending machine prop
 {
 	"classname" "prop_dynamic"
 	"origin" "2817 3233 -968"
@@ -135,18 +135,18 @@ Using the filter function without specifying any properties, or using an invalid
 Example of using `filter` function:
 ```c#
 filter:
-; --- Disable the Strongman event
+; // Disable the Strongman event
 {
 	"targetname" "strongman-strongman_button"
 }
 {
 	"targetname" "strongman-strongman_adrenaline_hit_relay"
 }
-; --- Unnamed brush the tank can hit to set off the Strongman event
+; // Unnamed brush the tank can hit to set off the Strongman event
 {
 	"hammerid" "2364357"
 }
-; --- Remove all fireaxe spawns from the map
+; // Remove all fireaxe spawns from the map
 {
 	"classname" "weapon_melee_spawn"
 	"melee_weapon" "fireaxe"
@@ -183,12 +183,12 @@ Example of using `match` function:
 ```c#
 modify:
 {
-	; --- Find all entities with the name "cola"
+	; // Find all entities with the name "cola"
 	match:
 	{
 		"targetname" "cola"
 	}
-	; --- Insert modification sub-blocks below
+	; // Insert modification sub-blocks below
 }
 ```
 
@@ -202,8 +202,8 @@ Example of using `replace` function:
 ```c#
 modify:
 {
-	; --- Insert match sub-block above
-	; --- Change all spawnflags to 4
+	; // Insert match sub-block above
+	; // Change all spawnflags to 4
 	replace:
 	{
 		"spawnflags" "4"
@@ -223,8 +223,8 @@ Example of using `delete` function:
 ```c#
 modify:
 {
-	; --- Insert match sub-block above
-	; --- Remove trigger for starting director script
+	; // Insert match sub-block above
+	; // Remove trigger for starting director script
 	delete:
 	{
 		"OnTrigger" "director,BeginScript,c12m4_onslaught,1.5,-1"
@@ -244,8 +244,8 @@ Example of using `insert` function:
 ```c#
 modify:
 {
-	; --- Insert match sub-block above
-	; --- Add an output to enable a nav blocker
+	; // Insert match sub-block above
+	; // Add an output to enable a nav blocker
 	insert:
 	{
 		"OnMapSpawn" "randompath_1_navblocker,BlockNav,,0,-1"
@@ -259,28 +259,28 @@ These functions can be combined to change the properties of any entity.
 
 Example of all `modify` functions combined:
 ```c#
-; --- Take an existing entity and change it to perform the functions we want it to
+; // Take an existing entity and change it to perform the functions we want it to
 modify:
 {
-	; --- Find the trigger we want to change based on its type and origin position
+	; // Find the trigger we want to change based on its type and origin position
 	match:
 	{
 		"classname" "trigger_once"
 		"origin" "256 0 -128"
 	}
-	; --- Change it to the type of trigger we want and move it to another location
+	; // Change it to the type of trigger we want and move it to another location
 	replace:
 	{
 		"classname" "trigger_multiple"
 		"origin" "-64 30 -100"
 	}
-	; --- Remove the original I/O logic that triggers when a player touches it
+	; // Remove the original I/O logic that triggers when a player touches it
 	delete:
 	{
 		"OnTrigger" "chopper_prop,Enable,,0,-1"
 		"OnTrigger" "chopper_beams_template,ForceSpawn,,0,-1"
 	}
-	; --- Add in the I/O logic we want the trigger to use
+	; // Add in the I/O logic we want the trigger to use
 	insert:
 	{
 		"OnEntireTeamStartTouch" "automatic_sliding_door,Open,,0,-1"
