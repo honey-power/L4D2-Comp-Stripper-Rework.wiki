@@ -49,7 +49,7 @@ More info can be found **[here](https://developer.valvesoftware.com/wiki/Coordin
 "angles" "Yaw Roll Pitch"
 ```
 Where `Y / Yaw` is the `+Left/-Right or Y-axis` rotation, `Z / Roll` is the `+Right/-Left or Z-axis` rotation, and `X / Pitch` is the `+Down/-Up or  X-axis` rotation.\
-Confusingly, none of these align with the coordinates in the origin and are listed as `Y Z X` in Hammer, as such it may require some experimentation to get the exact angles desired. However, copying the angle directly from the entity properties in Hammer **IS** be correct.\
+Confusingly, none of these align with the coordinates in the origin and are listed as `Y Z X` in Hammer, as such it may require some experimentation to get the exact angles desired. However, copying the angle directly from the entity properties in Hammer **WILL** be correct.\
 More info can be found **[here](https://developer.valvesoftware.com/wiki/QAngle)**, and useful diagrams **[here](https://en.wikipedia.org/wiki/Aircraft_principal_axes)**.
 
 * `spawnflags`
