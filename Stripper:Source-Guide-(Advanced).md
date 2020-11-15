@@ -19,7 +19,7 @@ Entities in the Source engine share a standard set of properties that define key
 
 Almost all entities have these properties, though for some they do not support every property, or it is not relevant to some specific entities. Many entities have their own unique properites which will be covered in later sections.
 
-As mentioned in the basics guide, each property in Stripper is defined by two strings, the `key` and the `value`. The `key` is the name of the property, and must be exact (though case is ignored), and the `value` can be any valid type of value for that key.
+As mentioned in the basics guide, each property in Stripper is defined by a pair of strings, the `key` and the `value`. The `key` is the name of the property, and must be exact (though case is ignored), and the `value` can be any valid type of value for that key.
 
 The **[Valve Developer Wiki](https://developer.valvesoftware.com/wiki/Main_Page)** is the best resource for finding these properties, along with accurate explainations of what they do and what values they accept. This information is also available in the Hammer Editor.
 
