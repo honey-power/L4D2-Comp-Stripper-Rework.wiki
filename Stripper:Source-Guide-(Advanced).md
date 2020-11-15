@@ -23,6 +23,8 @@ As mentioned in the basics guide, each property in Stripper is defined by two st
 
 The **[Valve Developer Wiki](https://developer.valvesoftware.com/wiki/Main_Page)** is the best resource for finding these properties, along with accurate explainations of what they do and what values they accept. This information is also available in the Hammer Editor.
 
+It can also be useful to look in Stripper dumps for the properties of specific entities, to see exactly what they use in-game.
+
 #### Standard Properties
 * `classname`
 * `targetname`
