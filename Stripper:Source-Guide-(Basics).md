@@ -42,7 +42,7 @@ Add `-insecure` to your L4D2 launch options to run the game with Metamod/SourceM
 
 
 ## Important Information
-Stripper modifications occur **during** the loading of a map. Unlike the VScript based modifications from The Last Stand update, Valve's _commentary.txt modifications, and most SourceMod plugins, which occur after the map has loaded.
+Stripper modifications occur **during** the loading of a map. This is unlike the VScript based modifications from The Last Stand update, Valve's _commentary.txt modifications, and most SourceMod plugins, which occur after the map has loaded.
 
 This allows for modification of certain properties that would otherwise be impossible to modify in a clean and compatible way, such as `targetname`.
 
