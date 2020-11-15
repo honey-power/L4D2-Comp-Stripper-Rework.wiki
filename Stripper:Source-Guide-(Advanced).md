@@ -50,7 +50,7 @@ This input and output system how entities interact with each other in maps. It i
 
 The system works by having one entity send an output upon specific events, another entity can then receive that input and perform an action. For example, when a door is opened, it has an output to make a light entity turn on. An `input` is just another entity's `output`.
 
-For a more detailed explaination of how this system works, read **[this article](https://developer.valvesoftware.com/wiki/Inputs_and_Outputs)** on the Valve Developer Wiki. A full overview of the system can be found on **[IO System category](https://developer.valvesoftware.com/wiki/Category:IO_System) page.
+For a more detailed explaination of how this system works, read **[this article](https://developer.valvesoftware.com/wiki/Inputs_and_Outputs)** on the Valve Developer Wiki. A full overview of the system can be found on **[I/O System category](https://developer.valvesoftware.com/wiki/Category:IO_System)** page.
 
 ### I/O Syntax
 The I/O system has two parts, the `event` which causes the output to `fire`, and the actual `parameter` that defines what the output does.
