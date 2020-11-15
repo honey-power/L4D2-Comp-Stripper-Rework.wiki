@@ -75,8 +75,17 @@ Usually, an entity will have an output type for any input that can be fired for 
 
 Together, the event and the parameter will create a single key-value pair like this:
 ```c#
-//   Event                               Parameter String                            
+;    Event                               Parameter String                            
 "[Output Name]" "[Target],[Input Name],[Parameter Override],[Delay],[Fire Only Once]"
+
+; --- Example of I/O system in use on an entity
+add:
+{
+	"classname" "func_button"
+	"origin" "2048 5706 2884.89"
+	"model" "*5"
+	"OnPressed" "director,ForcePanicEvent,,3,-1"
+}
 ```
 
 ## Useful Entities
