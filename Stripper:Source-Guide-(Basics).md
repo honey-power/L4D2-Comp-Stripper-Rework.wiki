@@ -1,4 +1,4 @@
-[<- Server Installation Guide (Previous)](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Server-Installation-Guide) |
+[<- (Previous) Server Installation Guide](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Server-Installation-Guide) |
  [Stripper:Source Guide - Advanced (Next) ->](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Stripper:Source-Guide-(Advanced))
 
 ## Contents
