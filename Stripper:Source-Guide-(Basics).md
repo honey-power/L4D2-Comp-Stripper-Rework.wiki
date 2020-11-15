@@ -20,7 +20,7 @@
 8. [Common Issues / Debugging](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Stripper:Source-Guide-(Basics)#common-issues--debugging)
 
 ## What is Stripper:Source?
-Stripper:Source is a metamod plugin that enables modification of map entities. This includes adding entities, removing entities, and modifying entity data.
+Stripper:Source is a Metamod plugin that enables modification of map entities. This includes adding entities, removing entities, and modifying entity data.
 
 The **[Stripper:Source website](https://www.bailopan.net/stripper/)** contains some useful references for Stripper functions. More information on Stripper:Source can be found in the readme.
 
@@ -31,6 +31,12 @@ From this point Stripper:Source will be referred to as Stripper for conciseness.
 
 ## Installing Stripper:Source
 Full installation instructions can be found in the **setup guide**.
+
+Install Metamod/SourceMod as per the setup guide.
+
+Download Stripper from **[here](https://www.bailopan.net/stripper/). Then simply paste the contents addons folder in the download into the `left4dead2/addons` folder.
+
+Add `-insecure` to your L4D2 launch options.
 
 
 ## Important Information
