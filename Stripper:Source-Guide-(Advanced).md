@@ -53,7 +53,10 @@ Where `Y / Yaw` is the `+Left/-Right` or `Y-axis` rotation, `Z / Roll` is the `+
 Confusingly, none of these align with the coordinates in the origin and are listed as `Y Z X` in Hammer, as such it may require some experimentation to get the exact angles desired. However, copying the angle directly from the entity properties in Hammer **WILL** be correct.\
 More info can be found **[here](https://developer.valvesoftware.com/wiki/QAngle)**, and useful diagrams **[here](https://en.wikipedia.org/wiki/Aircraft_principal_axes)**.
 
-* `spawnflags`
+* `spawnflags` - The value of `spawnflags` is a number that represents which flags are enabled. Each entity has a set of **[boolean](https://en.wikipedia.org/wiki/Boolean_data_type)** `spawnflags`, enabling one of the flags increases the value by a unique amount. This is known as a **[bitwise](https://en.wikipedia.org/wiki/Bitwise_operation)** operation. The value each flag is represented by can be found on the **[wiki](https://developer.valvesoftware.com/wiki/Category:Left_4_Dead_2_Entities)** or by setting the desired flags in Hammer.
+
+Bitwise operations are better understood by demonstration, see this wiki page to understand how it works and how to apply it to spawnflags.
+
 * `model` - Model has two distinctly different values. One is the file path of a model, used to select the model for a `prop_` entity. The second is a precached `brush model` for brush entities (e.g. `trigger_once`), this is an `*` followed by a number (e.g. `*51`)
 * `solid`
 * `StartDisabled`
