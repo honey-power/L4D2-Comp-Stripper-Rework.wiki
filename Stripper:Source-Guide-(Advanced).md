@@ -40,4 +40,4 @@ All non-static entities are capable of receiving inputs from other entities, and
 
 The inputs and outputs of each entity varies depending on its type, though there is a standard set that all entities share, and more standard inputs that *most* entities can use.
 
-I/O is a shorthand way of referring to Inputs/Outputs.
+`I/O` is a shorthand way of referring to Inputs/Outputs.
