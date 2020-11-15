@@ -1,4 +1,4 @@
-[<- (Previous) Additional Tools Guide](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Additional-Tools-Guide) |
+[<- (Previous) Hammer Editor Guide - Advanced](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hammer-Editor-Guide-(Advanced)) |
  [... (Next) ->]()
 
 TLS update tools
