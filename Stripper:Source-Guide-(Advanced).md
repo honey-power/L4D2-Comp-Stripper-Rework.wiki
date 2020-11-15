@@ -47,3 +47,5 @@ The system works by having one entity send an output upon specific events, anoth
 For a more detailed explaination of how this system works, read **[this article](https://developer.valvesoftware.com/wiki/Inputs_and_Outputs)** on the Valve Developer Wiki.
 
 `I/O` is a shorthand way of referring to Inputs/Outputs.
+
+## Useful Entities
