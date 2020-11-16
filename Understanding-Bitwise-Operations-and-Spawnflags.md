@@ -54,7 +54,7 @@ Now you can experiment with this to understand bitwise operations and how to cal
 Next, it is useful to know how spawnflags are presented in Hammer, how they are set, and how to find the spawnflags value of an entity.
 
 1. Open Hammer Editor and create an entity.
-    * See the **[basic Hammer guide](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hammer-Editor-Guide-(Basics))** if you don't know how.
+    * See the **[basic Hammer guide](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hammer-Editor-Guide-(Basics))** if you don't know how to do this.
 2. Make the entity a `prop_car_alarm` and select the `Flags` tab.
 https://i.imgur.com/lU011Yl.png
 
