@@ -38,7 +38,14 @@ However, the Windows 10 calculator actually has a very useful feature for visual
 
 <img src="https://i.imgur.com/2PB7aXJ.png">
 
+6. This will increase the overall value by the value of that bit.
 
-<;img src="https://i.imgur.com/Be4jg7d.png" height="200">
+<img src="https://i.imgur.com/IYFM95i.png">
+
+For example, these represent the spawnflags value in our second example:
+
+<img src="https://i.imgur.com/rPQNtxf.png">
+
+Experiment with this to understand bitwise operations.
 
 
