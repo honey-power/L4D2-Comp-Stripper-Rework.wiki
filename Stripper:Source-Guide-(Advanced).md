@@ -82,7 +82,7 @@ The system works by having one entity send an output upon specific events, anoth
 For a more detailed explaination of how this system works, read **[this article](https://developer.valvesoftware.com/wiki/Inputs_and_Outputs)** on the Valve Developer Wiki. A full overview of the system can be found on **[I/O System category](https://developer.valvesoftware.com/wiki/Category:IO_System)** page.
 
 ### I/O Syntax
-The I/O system has two parts, the `event`, or `Output Name` which causes the output to `fire`, and the actual `parameter` that defines what the output does.
+The I/O system has two parts, the `event`, or `Output Name`, which causes the output to `fire`, and the actual `parameter` that defines what the output does.
 
 The `event` types that can be used depend on the entity the output is fired by, these events can occur through players interacting with the game, or by other entities firing outputs.
 
