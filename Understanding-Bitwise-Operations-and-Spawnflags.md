@@ -10,7 +10,7 @@ Spawnflags use a base-2 system, or a binary numeral system. This means that each
 2⁴ = 16  |  2^4 = 16
 ```
 
-For example, the `weapon_item_spawn` has 3 possible spawnflags:
+For example, the `weapon_item_spawn` entity has 3 possible spawnflags:
 ```c
 1 : Enable Physics on spawned item
 2 : Spawned Item Must Exist
