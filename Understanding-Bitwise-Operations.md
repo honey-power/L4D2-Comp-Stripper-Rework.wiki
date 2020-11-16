@@ -20,7 +20,10 @@ So a `spawnflags` value of `2` would mean: the item must exist.\
 A `spawnflags` value of `9` would mean: physics is enabled **AND** there is an infinite amount of the item.
 
 
-However, the Windows 10 calculator actually has a very useful feature for this.
+However, the Windows 10 calculator actually has a very useful feature for visualizing this:
+1. Open the Calculator app.
+2. Click the `≡` dropdown, and select `Programmer`.
+https://i.imgur.com/YpakMoz.png
 
 
 
