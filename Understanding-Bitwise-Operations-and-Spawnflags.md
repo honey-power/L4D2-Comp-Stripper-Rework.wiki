@@ -11,7 +11,7 @@ Spawnflags use a base-2 system, or a binary numeral system. This means that each
 ```
 
 For example, the `weapon_item_spawn` has 3 possible spawnflags:
-```c#
+```c
 1 : Enable Physics on spawned item
 2 : Spawned Item Must Exist
 8 : Infinite Items
@@ -60,8 +60,8 @@ https://i.imgur.com/lU011Yl.png
 
 ```c
 1: Start Asleep.
-2: Don't take physics damage.
-4: Debris - Don't collide with the player or other debris.
+2: Dont take physics damage.
+4: Debris - Dont collide with the player or other debris.
 8: Motion Disabled.
 64: Enable motion when grabbed by gravity gun.
 128: Not affected by rotor wash.
