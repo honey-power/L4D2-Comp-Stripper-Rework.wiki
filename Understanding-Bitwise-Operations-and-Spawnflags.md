@@ -74,7 +74,7 @@ https://i.imgur.com/lU011Yl.png
 ```
 
 on the class info tab, click the `SmartEdit` button to toggle it off, this will expose the value of spawnflags
-https://i.imgur.com/ooFsuDs.png
+https://i.imgur.com/l92BkwT.png
 
 https://i.imgur.com/N7gEgz1.png
 
