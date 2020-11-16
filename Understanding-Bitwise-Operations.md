@@ -25,6 +25,7 @@ However, the Windows 10 calculator actually has a very useful feature for visual
 2. Click the `≡` dropdown, and select `Programmer`.
 
 <img src="https://i.imgur.com/YPFMZPW.png">
+
 3. Select `DEC` for decimal.
 
 <img src="https://i.imgur.com/Be4jg7d.png">
