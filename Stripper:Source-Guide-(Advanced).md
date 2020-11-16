@@ -38,8 +38,10 @@ More info on targetname can be found **[here](https://developer.valvesoftware.co
 * `origin` - Cardinal position of the entity on the map. Coordinates are separated by a single space in the format:
 ```c#
 "origin" "X Y Z"
+X = East / West axis
+Y = North / South axis
+Z = Up / Down axis (vertical)
 ```
-Where `X = East/West` axis, `Y` is the `North/South` axis, and `Z` is the `Up/Down` axis, or height.\
 More info can be found **[here](https://developer.valvesoftware.com/wiki/Coordinates)**.
 
 * `angles` - Rotation of the entity about its origin. Angles are separated by a single space in the format:
