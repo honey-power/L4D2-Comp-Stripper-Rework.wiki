@@ -59,20 +59,22 @@ Next, it is useful to know how spawnflags are presented in Hammer, how they are 
 https://i.imgur.com/lU011Yl.png
 
 ```c
-1: Start Asleep.
-2: Dont take physics damage.
-4: Debris - Dont collide with the player or other debris.
-8: Motion Disabled.
-64: Enable motion when grabbed by gravity gun.
-128: Not affected by rotor wash.
-256: Generate output on +use.
-512: Prevent pickup.
-1024: Prevent motion enable on player bump.
-4096: Debris with trigger interaction.
-8192: Force server-side (Multiplayer only; see sv_pushaway_clientside_size)
-1048576: Gravity gun can ALWAYS pick up. No matter what.
+1 : Start Asleep.
+2 : Dont take physics damage.
+4 : Debris - Dont collide with the player or other debris.
+8 : Motion Disabled.
+64 : Enable motion when grabbed by gravity gun.
+128 : Not affected by rotor wash.
+256 : Generate output on +use.
+512 : Prevent pickup.
+1024 : Prevent motion enable on player bump.
+4096 : Debris with trigger interaction.
+8192 : Force server-side (Multiplayer only; see sv_pushaway_clientside_size)
+1048576 : Gravity gun can ALWAYS pick up. No matter what.
 16 : Break on Touch
 32 : Break on Pressure
+// Not listed on wiki
+32768 : Enable +use glow effect
 ```
 
 on the class info tab, click the `SmartEdit` button to toggle it off, this will expose the value of spawnflags
