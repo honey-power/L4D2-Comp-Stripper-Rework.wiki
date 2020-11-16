@@ -3,6 +3,7 @@ A bitwise operation operates on a `bit string` at the level of individual bits. 
 
 Spawnflags use a base-2 system, or a binary numeral system. This means that each value, or bit, is a power of 2. Example:
 ```c#
+2⁰ = 1   |  2^0 = 1
 2¹ = 2   |  2^1 = 2
 2² = 4   |  2^2 = 4
 2³ = 8   |  2^3 = 8
@@ -35,6 +36,7 @@ However, the Windows 10 calculator actually has a very useful feature for visual
 <img src="https://i.imgur.com/JayE5mX.png">
 
 5. You will now see this display, each `0` represents a `bit`. Starting from the bottom right, click one of the bits to toggle it.
+    * The value under the bits is the power of 2 that bit is on.
 
 <img src="https://i.imgur.com/2PB7aXJ.png">
 
