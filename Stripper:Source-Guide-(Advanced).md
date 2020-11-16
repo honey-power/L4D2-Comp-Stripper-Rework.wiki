@@ -55,6 +55,7 @@ Y / Yaw   = +Left  / -Right / Y-axis rotation
 Z / Roll  = +Right / -Left  / Z-axis rotation
 X / Pitch = +Down  / -Up    / X-axis rotation
 ```
+> this needs work because it is inaccurate, see VDC article
 Confusingly, none of these align with the coordinates in the origin and are listed as `Y Z X` in Hammer, as such it may require some experimentation to get the exact angles desired. However, copying the angle directly from the entity properties in Hammer **WILL** be correct.\
 More info can be found **[here](https://developer.valvesoftware.com/wiki/QAngle)**, and useful diagrams **[here](https://en.wikipedia.org/wiki/Aircraft_principal_axes)**.
 
