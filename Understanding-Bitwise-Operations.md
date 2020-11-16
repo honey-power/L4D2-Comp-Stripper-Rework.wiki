@@ -42,7 +42,7 @@ However, the Windows 10 calculator actually has a very useful feature for visual
 
 <img src="https://i.imgur.com/IYFM95i.png">
 
-For example, these represent the spawnflags value in our second example:
+For example, these bits represent the spawnflags value in our second example:
 
 <img src="https://i.imgur.com/rPQNtxf.png">
 
