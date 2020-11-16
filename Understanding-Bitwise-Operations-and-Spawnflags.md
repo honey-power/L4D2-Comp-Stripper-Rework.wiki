@@ -73,6 +73,10 @@ https://i.imgur.com/lU011Yl.png
 1048576: Gravity gun can ALWAYS pick up. No matter what.
 ```
 
+on the class info tab, click the `SmartEdit` button to toggle it off, this will expose the value of spawnflags
+https://i.imgur.com/ooFsuDs.png
+
+https://i.imgur.com/N7gEgz1.png
 
 
 Note that spawnflags are not always in order in hammer, and some entities have gaps between their flags, i.e. the values can skip powers of 2
