@@ -25,11 +25,3 @@ However, the Windows 10 calculator actually has a very useful feature for visual
 2. Click the `≡` dropdown, and select `Programmer`.
 
 <img src="https://i.imgur.com/YPFMZPW.png" height="200">
-
-
-
-
-
-* `spawnflags` - The value of `spawnflags` is a number that represents which flags are enabled. Each entity has a set of **[boolean](https://en.wikipedia.org/wiki/Boolean_data_type)** `spawnflags`, enabling one of the flags increases the value by a unique amount. This is known as a **[bitwise](https://en.wikipedia.org/wiki/Bitwise_operation)** operation. The value each flag is represented by can be found on the **[wiki](https://developer.valvesoftware.com/wiki/Category:Left_4_Dead_2_Entities)** or by setting the desired flags in Hammer.
-
-Bitwise operations are better understood by demonstration, if you want more explaination then see **[this wiki page](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Understanding-Bitwise-Operations)** to understand how it works and how to apply it to spawnflags.
