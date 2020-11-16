@@ -41,7 +41,7 @@ More info on targetname can be found **[here](https://developer.valvesoftware.co
 
 X = East  / West  axis
 Y = North / South axis
-Z = Up    / Down  axis, i.e vertical position
+Z = Up    / Down  axis, i.e. vertical position
 ```
 More info can be found **[here](https://developer.valvesoftware.com/wiki/Coordinates)**.
 
