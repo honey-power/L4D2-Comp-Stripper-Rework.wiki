@@ -71,6 +71,8 @@ https://i.imgur.com/lU011Yl.png
 4096: Debris with trigger interaction.
 8192: Force server-side (Multiplayer only; see sv_pushaway_clientside_size)
 1048576: Gravity gun can ALWAYS pick up. No matter what.
+16 : Break on Touch
+32 : Break on Pressure
 ```
 
 on the class info tab, click the `SmartEdit` button to toggle it off, this will expose the value of spawnflags
