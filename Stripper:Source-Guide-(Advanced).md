@@ -39,7 +39,7 @@ More info on targetname can be found **[here](https://developer.valvesoftware.co
 ```c#
 "origin" "X Y Z"
 ```
-Where `X` is the `East/West` axis, `Y` is the `North/South` axis, and `Z` is the `Up/Down` axis, or height.\
+Where `X = East/West` axis, `Y` is the `North/South` axis, and `Z` is the `Up/Down` axis, or height.\
 More info can be found **[here](https://developer.valvesoftware.com/wiki/Coordinates)**.
 
 * `angles` - Rotation of the entity about its origin. Angles are separated by a single space in the format:
