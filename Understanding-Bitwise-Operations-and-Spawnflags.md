@@ -36,7 +36,7 @@ However, the Windows 10 calculator actually has a very useful feature for visual
 <img src="https://i.imgur.com/JayE5mX.png">
 
 5. You will now see this display, each `0` represents a `bit`. Starting from the bottom right, click one of the bits to toggle it.
-    * The value under the bits is the power of 2 that bit is on.
+    * The value under each set of bits is the power of 2 that bit represents.
 
 <img src="https://i.imgur.com/2PB7aXJ.png">
 
