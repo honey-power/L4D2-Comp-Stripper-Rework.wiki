@@ -58,7 +58,7 @@ Next, it is useful to know how spawnflags are presented in Hammer, how they are 
 2. Make the entity a `prop_car_alarm` and select the `Flags` tab.
 https://i.imgur.com/lU011Yl.png
 
-```
+```c
 1: Start Asleep.
 2: Don't take physics damage.
 4: Debris - Don't collide with the player or other debris.
