@@ -16,7 +16,7 @@ For example, the `weapon_item_spawn` has 3 possible spawnflags:
 8 : Infinite Items
 ```
 The number represents the value spawnflags is increased by when the flag is enabled.\
-So a `spawnflags` value of `2` would mean the item must exist.
+So a `spawnflags` value of `2` would mean the item must exist.\
 A `spawnflags` value of `9` would mean physics is enabled **AND** there is an infinite amount of the item.
 
 
