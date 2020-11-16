@@ -10,9 +10,11 @@ Spawnflags use a base-2 system, or a binary numeral system. This means that each
 ```
 
 For example, the `weapon_item_spawn` has 3 possible spawnflags:
-* 1 : Enable Physics on spawned item
-* 2 : Spawned Item Must Exist
-* 8 : Infinite Items
+```c#
+1 : Enable Physics on spawned item
+2 : Spawned Item Must Exist
+8 : Infinite Items
+```
 The number represents the value spawnflags is increased by when the flag is enabled.\
 So a `spawnflags` value of `2` would mean the item must exist.
 A `spawnflags` value of `9` would mean physics is enabled **AND** there is an infinite amount of the item.
