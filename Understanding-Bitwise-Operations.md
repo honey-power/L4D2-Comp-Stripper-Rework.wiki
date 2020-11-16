@@ -30,6 +30,15 @@ However, the Windows 10 calculator actually has a very useful feature for visual
 
 <img src="https://i.imgur.com/Be4jg7d.png">
 
+4. Select the `Bit toggling keypad`.
+
+<img src="https://i.imgur.com/JayE5mX.png">
+
+5. You will now see this display, each `0` represents a `bit`. Starting from the bottom right, click one of the bits to toggle it.
+
+<img src="https://i.imgur.com/2PB7aXJ.png">
+
 
 <;img src="https://i.imgur.com/Be4jg7d.png" height="200">
+
 
