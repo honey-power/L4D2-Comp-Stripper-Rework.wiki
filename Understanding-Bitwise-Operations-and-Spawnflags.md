@@ -48,6 +48,8 @@ For example, these bits represent the spawnflags value in our second example:
 
 <img src="https://i.imgur.com/rPQNtxf.png">
 
-Experiment with this to understand bitwise operations.
+Now, you can experiment with this to understand bitwise operations and how to calculate the spawnflags value.
+
+
 
 
