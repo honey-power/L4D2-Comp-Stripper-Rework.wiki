@@ -3,10 +3,10 @@ A bitwise operation operates on a `bit string` at the level of individual bits. 
 
 Spawnflags use a base-2 system, or a binary numeral system. This means that each value, or bit, is a power of 2. Example:
 ```c#
-2¹ = 2   | 2^1 = 2
-2² = 4   | 2^2 = 4
-2³ = 8   | 2^3 = 8
-2⁴ = 16  | 2^4 = 16
+2¹ = 2   |  2^1 = 2
+2² = 4   |  2^2 = 4
+2³ = 8   |  2^3 = 8
+2⁴ = 16  |  2^4 = 16
 etc
 ```
 
