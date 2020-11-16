@@ -36,7 +36,7 @@ More info on targetname can be found **[here](https://developer.valvesoftware.co
 * `hammerid` - Unique ID of each entity. This is selected on creation (when the map is compiled) and cannot be changed or manually selected, and is not exposed directly in-game or in Hammer. It is most often used for selecting entities without a unique targetname. Entities added after map compile time do not have a hammerid.
 
 * `origin` - Cardinal position of the entity on the map. Coordinates are separated by a single space in the format:
-```
+```c
 "origin" "X Y Z"
 
 X = East  / West  axis
@@ -46,7 +46,7 @@ Z = Up    / Down  axis (vertical)
 More info can be found **[here](https://developer.valvesoftware.com/wiki/Coordinates)**.
 
 * `angles` - Rotation of the entity about its origin. Angles are separated by a single space in the format:
-```
+```c
 "angles" "Y Z X"
 // OR
 "angles" "Yaw Roll Pitch"
