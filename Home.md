@@ -30,7 +30,7 @@ More information on general L4D2 mapping can be found on the **[Valve Developer 
 x. **[GitHub Guide](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/GitHub-Guide)**
 
 ### Miscellaneous Guides
-1. **[Understanding Bitwise Operations](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Understanding-Bitwise-Operations)**
+1. **[Understanding Bitwise Operations and Spawnflags](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Understanding-Bitwise-Operations-and-Spawnflags)**
 
 ## Official Map Changes
 
