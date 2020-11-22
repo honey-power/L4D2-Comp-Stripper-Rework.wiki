@@ -18,9 +18,7 @@
 
 <hr>
 
-### Director Modification
-
-### Event Modification
+### Director & Event Modification
 * The survivors must now call the elevator up to them, starting a panic event!
     * Press the glowing elevator call button to start the event.
     * The event lasts about 40 seconds from pressing the button to the doors opening
