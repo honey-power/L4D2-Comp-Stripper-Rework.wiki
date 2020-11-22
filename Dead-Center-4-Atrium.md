@@ -58,5 +58,3 @@
 * Spit does not deal damage in the elevator.
 
 ### Tank Spawn Fix
-
-Non-stripper changes, e.g. config changes, spit block, spawns, tank spawn warps/fixes
