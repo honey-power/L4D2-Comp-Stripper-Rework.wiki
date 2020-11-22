@@ -15,11 +15,9 @@
 
 <hr>
 
-### Director Modification
+### Director & Event Modification
 * A tank is spawned just as the elevator opens.
     * The finale is frozen during this tank, but pouring **1** can or picking up cans **3** times will cause the finale to start.
-
-### Event Modification
 
 ### Saferoom Items
 
