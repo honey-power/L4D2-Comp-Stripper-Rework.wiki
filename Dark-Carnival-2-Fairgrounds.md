@@ -96,7 +96,13 @@
 * Added a hedge by the restrooms after the slide.
 * Added an AC vent on the restrooms roof after the slide.
 * Added a fence cover and vending machine in the area before the carousel.
-> **Developer Note:** This will help with LOSing tank, but also open up some potential spawn options.
+> **Developer Note:** This will help with LOSing tanks after the one way drop, but also open up some potential spawn options.
+* Added a hedge by the stairs leading to the end saferoom.
+* Added an open tent with some concert equipment by the end saferoom.
+* Added some porta potties by the end saferoom.
+* Added a vending machine by the end saferoom.
+* Added some swans in the queueing area by the end saferoom.
+> **Developer Note:** These swans will make survivors have to take a bigger risk to block spawns by further.
 
 ### Ladder Attack Nerf
 
