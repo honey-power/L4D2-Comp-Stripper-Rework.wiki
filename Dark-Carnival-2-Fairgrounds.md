@@ -144,7 +144,7 @@
 
 ### New Area
 * Opened up a new area between the warehouse exit and Kiddyland as a potential area to fight tanks and look for items.
-
+*
 > **Developer Note:** Fun Fact: This area was intented to be part of the scavenge map on Fairgrounds, but many of the maps for the additional on Dark Carnival were not finished before L4D2's release.
 
 <hr>
