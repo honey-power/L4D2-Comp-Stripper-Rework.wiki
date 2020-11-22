@@ -34,7 +34,8 @@
 
 ### Hittables
 * Added an alarm car on the highway before the one way drop.
-[insert image]
+<img src="https://i.imgur.com/cyryyka.jpg" width="400">
+
 > **Developer Note:** This should help make this area a bit more infected sided for tank fights, as well as providing an extra hittable for the motel tank.
 
 ### Exploits Blocked
