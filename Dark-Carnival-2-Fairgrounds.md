@@ -24,20 +24,79 @@
 ### Saferoom Items
 
 ### Map Items
+* Made the weapon spawn in the Kiddyland kitchen always be a shotgun.
+* Added an uzi spawn to the Kiddyland kitchen.
 
 ### Ammo Piles
+* Added an ammo pile after the one way drop after the slide.
 
 ### Hittables
+* Moved a dumpster at the start of the map to a more viable location (was behind the fence), providing a risky hittable option for tanks in the new area.
+* Tweaked the position of the forklift near the start of the map to be easier to hit.
+* Added a hittable dumpster by the slide.
 
 ### Exploits Blocked
+* Blocked survivors from standing on the tents by the start saferoom.
+* Blocked survivors from standing on the hedges by the restrooms at the start of the map.
+* Blocked survivors from climbing up all the generator poles.
+* Blocked survivors from getting on the 2 game buildings at the start of the map.
+* Blocked survivors from standing on the shipping container by the gun table.
+* Blocked survivors from standing on the tents in the peanut gallery area before the warehouse.
+* Blocked survivors from standing on the hotdog stands before the warehouse.
+* Blocked survivors from standing on the electrical box before the warehouse.
+* Blocked survivors from standing on the shutter door outside the warehouse entrance.
+* Blocked survivors from getting on the warehouse roof.
+* Blocked survivors from standing on the hedges after the warehouse.
+* Blocked survivors from standing on the 2 porta potties by the shipping containers.
+* Blocked survivors from standing on the Kiddyland tents by the closed rocket ride.
+* Blocked survivors from standing on the single red Kiddyland tent by the restrooms.
+* Blocked survivors from standing on the hedges in Kiddyland.
+* Blocked survivors from standing on the hotdog stand in Kiddyland.
+* Blocked survivors from standing on the electrical box in Kiddyland.
+* Blocked survivors from standing on the unmarked building in Kiddyland.
+* Blocked survivors from jumping on the awnings by the ice box in Kiddyland.
+* Blocked survivors from jumping on the buggies ride and trains ride tents in Kiddyland.
+* Blocked survivors from standing on the shutter door and AC units before the ladder that can prevent death punches.
+* Blocked survivors from standing on the wooden supports before the slide.
+* Blocked survivors from standing on the hedges by the slide.
+* Blocked survivors from reaching the left-side platform at the one way drop.
+* Blocked survivors from jumping on the light post to common hop back up the one way drop.
+* Blocked survivors from jumping on the ice machine to common hop back up the one way drop.
+* Blocked survivors from standing on the hedges before the carousel.
+* Blocked survivors from standing on the hotdog stand before the carousel.
+* Blocked survivors from standing on the tent before the carousel.
 
 ### Out of Bounds
+* Blocked survivors from getting out of bounds behind the fence by Kiddyland restrooms.
 
 ### Stuck Spots
+* Blocked players from falling behind hedges outside the map and getting stuck.
+* Blocked players from getting stuck in some odd geometry on the roof near the end of the map.
 
 ### Nuisance & Quality of Life Changes
+* Added wrong way signs where an invisible wall cuts through the map at the back of Kiddyland.
+* Allowed infected ghosts to pass through the breakable walls by the one way drop.
 
 ### Props
+* Added a sign on the closed game building by the peanut gallery.
+* Added a hedge next to the gun table by the peanut gallery.
+* Moved the trash bins from the warehouse entrance to behind some tents for spawns and to help with the forklift.
+* Added a small fence cover by the warehouse entrance.
+* Added some extra concrete blocks behind the fence by the warehouse entrance.
+* Added an AC vent on the warehouse roof to reach the upper part and for spawns.
+* Added fences to the Kiddyland train tracks.
+* Added extra trains to the Kiddyland train tracks.
+* Added a yellow tent by the unmarked building in Kiddyland.
+* Added a blue tent by the buggies ride in Kiddyland.
+* Added a small pipe to allow infected to jump from the slanted roof into the room above in Kiddyland. The pipe is only solid for infected.
+* Added fence covers to the fences under the pill room before the one way drop.
+* Added additional fences under the pill room before the one way drop.
+> **Developer Note:** This should make chipping tanks through the fence here more risky.
+* Added extra trains to the slide train tracks.
+* Added a hedge by the restrooms after the slide.
+* Added an AC vent on the restrooms roof after the slide.
+* Added a fence cover and vending machine in the area before the carousel.
+> **Developer Note:** This will help with LOSing tank, but also open up some potential spawn options.
 
 ### Ladder Attack Nerf
 
