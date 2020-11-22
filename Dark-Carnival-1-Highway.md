@@ -19,9 +19,7 @@
 
 <hr>
 
-### Director Modification
-
-### Event Modification
+### Director & Event Modification
 
 ### Saferoom Items
 
