@@ -91,7 +91,7 @@
 * Added a parking lot light on the left by the end saferoom.
 * Added a bus by the end saferoom.
 * Extended a concrete barrier by the end saferoom for spawns.
-<img src="https://i.imgur.com/NxnNbkb.jpeg" width="400">
+[https://i.imgur.com/NxnNbkb.jpeg](<img src="https://i.imgur.com/NxnNbkb.jpeg" width="400">)
 
 * Added some fence covers around the end saferoom.
 
