@@ -63,22 +63,36 @@
 * Added a billboard on the motel roof by the one way drop to show where the skybox cuts through the map, and to block LOS for spawns.
 
 ### Props
-[do images for all of these]
-* Added an extra shrub on the left side of the saferoom.
-* Added 2 shrubs to the right side of the saferoom.
+* Added extra shrubs on both sides of the saferoom.
+<img src="https://i.imgur.com/EihBQgL.jpeg" width="400">
+
 * Added a crashed humvee by the billboard in the saferoom.
-* Added some trees in the corner after the billboard in the saferoom.
-* Added a van behind a truck in the saferoom to assist with jumping over it and spawning.
-* Added a vending machine under the stairs by the one way drop.
-* Added a shrub near the police car by the one way drop.
+<img src="https://i.imgur.com/5pGGNek.jpeg" width="400">
+
+* Added 2 trees in the corner by the saferoom, after the billboard.
+<img src="https://i.imgur.com/oqGjvz0.jpeg" width="400">
+
+* Added a van behind a truck in the saferoom to assist with spawning and jumping onto the truck.
+* Added a shrub by the police car by the one way drop.
+<img src="https://i.imgur.com/0z1rdq8.jpg" width="400">
+
 * Added 2 shrubs and a tree in the grassy area before the one way drop.
+<img src="https://i.imgur.com/GOV3Hyu.jpg" width="400">
+
 * Added an ambulance on the highway before the one way drop.
+* Added a vending machine under the stairs by the one way drop.
 * Added a shrub opposite the stairs before the one way drop.
+<img src="https://i.imgur.com/xXTqWYX.jpg" width="400">
+
 * Added some rocks in the open area before the steep hill.
+<img src="https://i.imgur.com/AxmNqDh.jpeg" width="400">
+
 * Added a tree in the back of the open area before the steep hill.
 * Added a parking lot light on the left by the end saferoom.
 * Added a bus by the end saferoom.
 * Extended a concrete barrier by the end saferoom for spawns.
+<img src="https://i.imgur.com/NxnNbkb.jpeg" width="400">
+
 * Added some fence covers around the end saferoom.
 
 ### Ladder Attack Nerf
