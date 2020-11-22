@@ -41,7 +41,7 @@
 * Blocked survivors from climbing up all the generator poles.
 * Blocked survivors from getting on the 2 game buildings at the start of the map.
 * Blocked survivors from standing on the shipping container by the gun table.
-* Blocked survivors from standing on the tents in the peanut gallery area before the warehouse.
+* Blocked survivors from standing on the tents in the Peanut Gallery area before the warehouse.
 * Blocked survivors from standing on the hotdog stands before the warehouse.
 * Blocked survivors from standing on the electrical box before the warehouse.
 * Blocked survivors from standing on the shutter door outside the warehouse entrance.
@@ -78,8 +78,8 @@
 * Allowed infected ghosts to pass through the breakable walls by the one way drop.
 
 ### Props
-* Added a sign on the closed game building by the peanut gallery.
-* Added a hedge next to the gun table by the peanut gallery.
+* Added a sign on the closed game building by the Peanut Gallery.
+* Added a hedge next to the gun table by the Peanut Gallery.
 * Moved the trash bins from the warehouse entrance to behind some tents for spawns and to help with the forklift.
 * Added a small fence cover by the warehouse entrance.
 * Added some extra concrete blocks behind the fence by the warehouse entrance.
@@ -102,19 +102,33 @@
 * Added some porta potties by the end saferoom.
 * Added a vending machine by the end saferoom.
 * Added some swans in the queueing area by the end saferoom.
-> **Developer Note:** These swans will make survivors have to take a bigger risk to block spawns by further.
+> **Developer Note:** These swans will make survivors have to choose to take a bigger risk for spawn blocking by separating further.
 
 ### Ladder Attack Nerf
+* Extended the roof opposite the ladder to reduce unavoidable or unchippable spawns.
+    * Only Hunters and Jockeys can reach the highest part of the roof.
+> **Developer Note:** The ladder choke was becoming far too strong for infected, especially due to specific boomer spawns on the roof that the survivors had no way of avoiding.
 
 ### Map Sounds
 
 ### Particles and Visual Effects
 
 ### Clips
+* Removed some infected clips added by the Last Stand update: 
+    * Opened up the area behind the closed ride in Kiddyland.
+	* Opened by the area above and behind the end saferoom.
 
 ### Triggers
+* Removed the trigger that prevented survivors from taking fall damage on the slide.
 
 ### Infected Ladders
+* Added an infected ladder on the other side of the wall by the game buildings.
+* Added infected ladders to prevent infected being stuck out of bounds around the Peanut Gallery area.
+* Added infected ladders to the various shelves in the warehouse.
+> **Developer Note:** Since there are no longer any jesus spots in the warehouse, the shelves have been opened up to allow for another potential area to fight the tank. With the addition of these ladders, the infected will have a much easier time reaching the survivors here.
+* Added an infected ladder to climb on the slanted room in Kiddyland.
+* Added infected ladders to the opposite sides of the Kiddyland telephone poles.
+* Added an infected ladder to climb on the group of tents before the alley in Kiddyland.
 
 ### [Map Specific Changes]
 
