@@ -19,9 +19,7 @@
 
 <hr>
 
-### Director Modification
-
-### Event Modification
+### Director & Event Modification
 
 ### Saferoom Items
 
@@ -58,9 +56,3 @@
 ### [Map Specific Changes]
 
 <hr>
-
-### Spit Block
-
-### Tank Spawn Fix
-
-Non-stripper changes, e.g. config changes, spit block, spawns, tank spawn warps/fixes
