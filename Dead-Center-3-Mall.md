@@ -17,10 +17,7 @@
 
 <hr>
 
-### Director Modification
-* The lower escalator near the end saferoom that faces towards the saferoom always spawns.
-
-### Event Modification
+### Director & Event Modification
 * Survivors are forced to take the lower path instead of going through the Just For Kidz store.
 * The Just For Kidz store window has been opened up so tanks do not have to go through the vent next to the store.
 * Modified escalator spawns:
@@ -28,6 +25,7 @@
     * The standard versus escalator for the upper floor at the event always spawns.
     * The lower escalator that faces towards the end saferoom always spawns.
     * The standard versus escalator for the upper floor by the end saferoom always spawns.
+    * The lower escalator near the end saferoom that faces towards the saferoom always spawns.
 * The items on the standard path to the event through the store have been removed. This does not include the items in the Just For Kidz store itself.
 > **Developer Note:** Survivors can choose to shop for ammo, weapons and pills in the store if they need to.
 
