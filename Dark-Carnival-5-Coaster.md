@@ -28,7 +28,7 @@
 ### Map Items
 
 ### Ammo Piles
-Ammo pile on the stage
+Ammo pile by the cloth covered boxes
 ` to help balance out viability of stage holdout`
 
 ### Hittables
