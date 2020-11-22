@@ -130,7 +130,3 @@ Blocked a stuck spot on top of the saferoom photocopier.
 <img src="https://i.imgur.com/Nl5snEq.jpeg" width="400">
 
 <hr>
-
-### Spit Block
-
-### Tank Spawn Fix
