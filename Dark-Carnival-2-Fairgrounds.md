@@ -129,7 +129,18 @@
 * Added an infected ladder to climb on the slanted room in Kiddyland.
 * Added infected ladders to the opposite sides of the Kiddyland telephone poles.
 * Added an infected ladder to climb on the group of tents before the alley in Kiddyland.
+* Added an infected ladder to climb on the hotdog stand by the slide.
+> **Developer Note:** Survivors can jump on the tent and hotdog stand legitimately, so the ladders allow infected to reach the survivors here instead of blocking them.
+* Added an infected ladder to climb over the carousel fence from the inside.
 
-### [Map Specific Changes]
+### Starting Saferoom Rework
+* Added a food cart in front of the saferoom and an infected ladder to climb onto it.
+* Blocked standing on the desk in the back of the saferoom.
+* Raised the saferoom roof up to reduce spawn blocking potential, but also give the survivors more time to react to the spawns.
+* Added a sign and ramp on the saferoom roof.
+* Clipped off the pipes on the saferoom roof so they don't block infected.
+* Added an infected ladder to climb onto the roof from behind the hedge.
+> **Developer Note:** This should make the first hit a little harder to take, and require more interaction from the non-leading players.
+And also reduce the power of running an early tank back to this area to avoid hittables.
 
 <hr>
