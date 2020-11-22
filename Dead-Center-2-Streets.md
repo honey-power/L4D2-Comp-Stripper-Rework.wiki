@@ -15,10 +15,8 @@
 
 <hr>
 
-### Director Modification
+### Director & Event Modification
 * Removed an "ambush" trigger before the walkway to the gun store that caused the director to only spawn chargers.
-
-### Event Modification
 * Moved the cola to a new location outside the store room in the middle of the store.
 <img src="https://i.imgur.com/t8piKWK.jpg" width="400">
 
