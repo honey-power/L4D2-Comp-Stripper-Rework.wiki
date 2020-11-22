@@ -28,6 +28,8 @@
 ### Map Items
 
 ### Ammo Piles
+Ammo pile on the stage
+` to help balance out viability of stage holdout`
 
 ### Hittables
 
