@@ -140,7 +140,11 @@
 * Added a sign and ramp on the saferoom roof.
 * Clipped off the pipes on the saferoom roof so they don't block infected.
 * Added an infected ladder to climb onto the roof from behind the hedge.
-> **Developer Note:** This should make the first hit a little harder to take, and require more interaction from the non-leading players.
-And also reduce the power of running an early tank back to this area to avoid hittables.
+> **Developer Note:** This should make the first hit a little harder to take, and require more interaction from the non-leading players. It will also reduce the power of running back here on an early tank to avoid hittables.
+
+### New Area
+* Opened up a new area between the warehouse exit and Kiddyland as a potential area to fight tanks and look for items.
+
+> **Developer Note:** Fun Fact: This area was intented to be part of the scavenge map on Fairgrounds, but many of the maps for the additional on Dark Carnival were not finished before L4D2's release.
 
 <hr>
