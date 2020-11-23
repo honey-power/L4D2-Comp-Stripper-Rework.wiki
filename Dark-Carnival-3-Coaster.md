@@ -24,20 +24,49 @@
 ### Saferoom Items
 
 ### Map Items
-
-`Static pill spawns from promod may have been preventing pills from spawning anywhere else in the map due to the lower pill limit in later configs`
+* Made the guns on the table by the tunnel of love exit always spawn 1 shotgun and 1 SMG.
+* Added a fireaxe behind the fence at the start of the coaster.
+* Added a potential pill spawn by the ladder in the middle of the coaster.
+* Added a potential pill spawn by the ammo pile after the one way drop on the coaster.
+> **Developer Note:** The way these were spawned in configs previously potentially had unintentional effects on pill spawns across the whole map due to a setting that forced the game to always try to spawn them. Now, they should be spawned naturally without issues.
 
 ### Ammo Piles
+* Added an ammo pile by the 2nd tunnel of love painting, just after the first corner.
+* Made the ammo pile in the pill cabinet room always spawn.
+* Fixed the position of the ammo pile after the one way drop on the coaster as it was too far in the floor.
 
 ### Hittables
 
 ### Exploits Blocked
+* Blocked survivors from standing on the saferoom door.
+* Blocked survivors from standing on the hanging fence in the tunnel of love.
+* Blocked survivors from standing on the water tank in the swan room.
+* Blocked a high tickrate jump onto the metal shelves in the middle of the swan room.
+* Blocked survivors from climbing on the shelves in the room after the swan room.
+* Blocked survivors from standing on all of the shutter doors before the coaster.
+* Blocked survivors from standing on the shipping container closest to the pill room.
+* Blocked survivors from standing on the hedge and infected ladder by the end saferoom.
+#### Coaster Exploits
+* Blocked survivors from getting on the section above the button to start the event until they have reached it through the intended path.
+* Blocked survivors from climbing up the coaster supports to skip starting the event.
+* Blocked survivors from skipping the first ramp by jumping from the fences at the start.
+> **Developer Note:** Replaces Valve's much larger blockers here with smaller ones, allowing much more movement around the fences.
+* Blocked survivors from jumping on the railings at the top of the first ramp.
+* Blocked survivors from climbing on the section to the left of the one way drop.
+* Blocked survivors from climbing on the barrier by the button to stop the event by the one way drop, to block skipping the rest of the event.
+* Blocked survivors from climbing or common hopping up to the final section of the coaster by the button from below.
+* Blocked survivors from jumping on the hedge at the tunnel exit to skip the intended route to the saferoom.
 
 ### Out of Bounds
 
 ### Stuck Spots
+* Blocked a stuck spot before the coaster one way drop, between the hedges and support beams.
+* Blocked a stuck spot by the 2nd Screaming Oak sign before the one way drop.
+* Blocked a stuck spot under the barrier by the button to stop the event.
 
 ### Nuisance & Quality of Life Changes
+* Improved clipping inside all swans so players will no longer fall inside them.
+* Improved clipping aruond various swans 
 
 ### Props
 
