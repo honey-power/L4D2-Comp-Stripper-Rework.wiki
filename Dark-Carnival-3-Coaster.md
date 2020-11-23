@@ -24,7 +24,7 @@
 ### Saferoom Items
 
 ### Map Items
-* Made the guns on the table by the tunnel of love exit always spawn 1 shotgun and 1 SMG.
+* Made the weapons by the tunnel of love exit always spawn a shotgun and SMG.
 * Added a fireaxe behind the fence at the start of the coaster.
 * Added a potential pill spawn by the ladder in the middle of the coaster.
 * Added a potential pill spawn by the ammo pile after the one way drop on the coaster.
