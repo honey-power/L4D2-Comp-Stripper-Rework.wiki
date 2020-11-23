@@ -147,7 +147,7 @@
 * Added a sign to one of the game buildings for spawns.
 * Added an additional vent to the rides building roof.
 * Added a deagle spawn to the tables near the Peanut Gallery.
-* Added a potential pill spawn on one of the game buildings.
+* Added a potential pill spawn to one of the game buildings.
 > **Fun Fact:** This area was intented to be part of the scavenge map on Fairgrounds, but many of the maps for the other gamemodes on Dark Carnival were not finished before L4D2's release.
 
 <hr>
