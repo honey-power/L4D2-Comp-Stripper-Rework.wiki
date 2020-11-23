@@ -16,7 +16,6 @@
 <hr>
 
 ### Director & Event Modification
-* Removed an "ambush" trigger before the walkway to the gun store that caused the director to only spawn chargers.
 * Moved the cola to a new location outside the store room in the middle of the store.
 <img src="https://i.imgur.com/t8piKWK.jpg" width="400">
 
@@ -102,6 +101,7 @@ Blocked a stuck spot on top of the saferoom photocopier.
     * Removed a clip above the end saferoom.
 
 ### Triggers
+* Removed an "ambush" trigger before the walkway to the gun store that caused the director to only spawn chargers.
 
 ### Infected Ladders
 * Added a ladder to prevent infected from getting stuck behind the barricade at the back of the street near the start.
