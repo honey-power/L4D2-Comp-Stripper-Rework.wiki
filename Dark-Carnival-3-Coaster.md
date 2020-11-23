@@ -93,7 +93,7 @@
 
 ### Starting Saferoom Rework
 * 
-> **Developer Note:** Rather than completely removing a potential strategy to fight the tank, this version of the saferoom rework aims to focus less on adding so many SI spawns that it becomes too unreasonable to block them, and more about limiting the potential space to fight the tank and chipping the tank safely harder.
+> **Developer Note:** Rather than completely removing a potential strategy to fight the tank, this version of the saferoom rework aims to focus less on adding so many SI spawns that it becomes too unreasonable to block them, and more about limiting the potential space to fight the tank and make chipping the tank less safe.
 
 
 <hr>
