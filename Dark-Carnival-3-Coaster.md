@@ -92,8 +92,10 @@
 * Added a ladder to prevent players from getting permanently stuck behind a building by the coaster.
 
 ### Starting Saferoom Rework
-* 
+* Added railings and plant pots by the saferoom door.
+* Added a tunnel of love heart near the middle of the room.
+* Added some swans in the back of the room.
+* Added some fences to block the door from the previous map.
 > **Developer Note:** Rather than completely removing a potential strategy to fight the tank, this version of the saferoom rework aims to focus more on limiting the space to fight the tank just enough and make chipping the tank less safe, rather than having no space for movement and adding so many SI spawns that it becomes too unreasonable to block them.
-
 
 <hr>
