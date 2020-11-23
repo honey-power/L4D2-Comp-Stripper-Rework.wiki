@@ -66,22 +66,34 @@
 
 ### Nuisance & Quality of Life Changes
 * Improved clipping inside all swans so players will no longer fall inside them.
-* Improved clipping aruond various swans 
+* Improved clipping around various swans to stop players getting stuck when walking around or over them.
+* Improved clipping on the ramp leading to the end saferoom to stop players from getting stuck.
 
 ### Props
 
 ### Ladder Attack Nerf
 
 ### Map Sounds
+* Event alarm fades out after a few seconds.
+* Sounds from the coaster cars moving are silenced after reaching the top of the first ramp.
+> **Developer Note:** This is done to ensure that all players are aware of the coaster starting from the sound cue.
 
 ### Particles and Visual Effects
 
 ### Clips
 
 ### Triggers
+* Remove collision, damage, and push triggers from the coaster cars.
 
 ### Infected Ladders
+* Fixed an unusable ladder on the building by the 2nd coaster ramp.
+* Added a ladder to get on the shipping container outside the tunnel of love.
+> **Developer Note:** Instead of blocking the container for survivors, infected have been given a way to get up there too. Getting incapped up here could be dangerous since the pallet can be destroyed or moved!
+* Added a ladder to prevent players from getting permanently stuck behind a building by the coaster.
 
-### [Map Specific Changes]
+### Starting Saferoom Rework
+* 
+> **Developer Note:** Rather than completely removing a potential strategy to fight the tank, this version of the saferoom rework aims to focus less on adding so many SI spawns that it becomes too unreasonable to block them, and more about limiting the potential space to fight the tank and chipping the tank safely harder.
+
 
 <hr>
