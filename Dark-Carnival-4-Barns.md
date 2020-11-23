@@ -35,7 +35,7 @@
 ### Hittables
 * Removed one of the dumpsters outside the bumper cars exit.
 * Added a hittable forklift in the area past the hedges after the bumper cars.
-> **Developer Note:** The forklift doubles as a more effective spawn and additional hittable here to add more variety. The other dumpster was removed to compensate and reduce dependence on hittables here, as well as making it easier to spawn behind the other dumpster.
+> **Developer Note:** The forklift doubles as a more effective spawn and additional hittable here to add more variety. The dumpster was removed to compensate and reduce dependence on hittables here, as well as making it easier to spawn behind the other dumpster.
 
 ### Exploits Blocked
 * Blocked survivors from standing on the saferoom roof.
