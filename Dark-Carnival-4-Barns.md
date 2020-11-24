@@ -40,26 +40,66 @@
 ### Exploits Blocked
 * Blocked survivors from standing on the saferoom roof.
 * Blocked survivors from standing on the foodcart and hedges in front of saferoom.
+* Blocked survivors from getting on the tickets building by the saferoom.
+* Blocked survivors from standing on the food carts by the coaster entrance.
+* Blocked survivors from getting over the fence by the Dixieland Diner.
+* Blocked survivors from standing on the hedges by the gazebo.
+* Blocked survivors from standing on the warehouse shelf after the bumper cars.
+* Blocked survivors from standing on the building and group of tents before the barns.
+* Blocked survivors from standing on the hedges by the barns exit.
+* Blocked survivors from standing on the porta potties by the event button.
+* Blocked survivors from standing on the fences at the event.
+* Blocked survivors from standing on the tree at the event.
+* Blocked survivors from standing on the porta potties at the end of the event.
+* Blocked survivors from climbing up the generator pole at the end of the event.
 
 ### Out of Bounds
+* Blocked survivors from getting out of bounds behind the gazebo.
 
 ### Stuck Spots
+* Blocked players from getting stuck on the barn roof overhangs.
+* Blocked players from getting stuck on the roof opposite the barns by the drop.
+* Blocked players from getting stuck on the event button roof.
 
 ### Nuisance & Quality of Life Changes
+* Disabled the Strongman event.
+* Disabled the 'Stache Wacker event.
+* Removed one of the windows on the building before the barn.
+> **Developer Note:** This should open up a bit more spawn potential here and add a bit of variety.
+* Fixed LOS issues on the carnival signs before the barn.
+* Clipped the barn roof to allow infected to take survivors off the edges on the lower sections.
 
 ### Props
+* Added an openable porta potty by the gazebo.
+* Added a stack of tires in the bumper car area.
+* Added some AC vents on the barn roof.
+* Added a vending machine before the stairs at the event.
+* Added some plywood on the CEDA balcony at the event for spawns.
+* Added a tent to the event holdout area.
+* Added 2 additional porta potties at the end of the event.
 
 ### Ladder Attack Nerf
 
 ### Map Sounds
+* Stopped the Moustachio dialogue from playing more than once.
+* Stopped the 'Stache Wacker sounds from continuously playing.
 
 ### Particles and Visual Effects
+* Removed the helicopter event after exiting the bumper cars building.
 
 ### Clips
+* Removed some infected clips added by the Last Stand update: 
+    * Removed a clip behind a fence at the end of the event.
 
 ### Triggers
 
 ### Infected Ladders
+* Added an infected ladder on fence blocking the route at the start.
+* Added an infected ladder on the food cart by the blocked route at the start.
+* Added an infected ladder on the other side of the green fence at the start.
+* Added an infected ladder to climb over the gazebo wall from behind the garbage area.
+* Added an infected ladder on the food cart by the bumper cars.
+> **Developer Note:** Since this spot is no longer a jesus spot, survivors are allowed to stand up there and infected have been given a way to reach them. The porta potty doors are now breakable too.
 
 ### [Map Specific Changes]
 
