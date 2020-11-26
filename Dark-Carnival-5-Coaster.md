@@ -41,6 +41,8 @@ Ammo pile by the cloth covered boxes
 
 ### Props
 
+`props by scaffolding to provide closer spawns if survivors arent carefully spawn blocking or separating`
+
 ### Ladder Attack Nerf
 
 ### Map Sounds
