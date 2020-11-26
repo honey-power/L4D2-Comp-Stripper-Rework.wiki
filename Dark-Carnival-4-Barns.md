@@ -107,12 +107,14 @@
 * Added some boxes and crates in the back corner.
 * Added some fences and a spare coaster car to block the door.
 * Extended the middle railing up to the wall.
-> **Developer Note:** This rework aims to reduce the viability of fighting a tank in the saferoom, but still having it be a valid option in a desperate situation. The movement of the survivors is limited in some key places, while still providing an adequate amount of space to fight the tank. With the addition of the route change at the start and the 2 new bumper cars, running back to the saferoom will be a risky choice regardless.
+> **Developer Note:** This rework aims to reduce the viability of fighting a tank in the saferoom, but still having it be a valid option in a desperate situation. The movement of the survivors is limited in some key places, while still providing an adequate amount of space to fight the tank.\
+With the addition of the route change at the start and the 2 new bumper cars, running back to the saferoom will be a risky choice regardless.
 
 ### Starting Route Change
 * A fence now blocks the direct path through the tents to reach the bumper cars area, survivors must now go around and through the gazebo area.
 * The groups of trash bins that allowed survivors to jump on the tents have been removed.
 * Added 3 new ladders around the fence for infected to get around the blocked route.
-> **Developer Note:** This will limit the survivor's space when fighting a tank here, and make it harder to run back to the saferoom area. The trash bins were also removed so that survivors can't take advantage of the strong position the tents provide, and to stop survivors trying to jump over the fence.
+> **Developer Note:** This will limit the survivor's space when fighting a tank here, and make it harder to run back to the saferoom area.\
+The trash bins were also removed so that survivors can't take advantage of the strong position the tents provide, and to stop survivors trying to jump over the fence.
 
 <hr>
