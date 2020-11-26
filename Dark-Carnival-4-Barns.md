@@ -65,7 +65,7 @@
 * Disabled the Strongman event.
 * Disabled the 'Stache Wacker event.
 * Removed one of the windows on the building before the barn.
-> **Developer Note:** This should open up a bit more spawn potential here and add a bit of variety.
+> **Developer Note:** This should allow for more potential spawns here and add a bit of variety.
 * Fixed LOS issues on the carnival signs before the barn.
 * Clipped the barn roof to allow infected to take survivors off the edges on the lower sections.
 
