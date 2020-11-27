@@ -25,8 +25,8 @@
 ### Ammo Piles
 * Made the ammo pile by the humvee always spawn.
 * Replaced the hunting rifle on the bridge with an ammo pile.
-* Ammo pile always spawns on the patch of dry land opposite the one way drop.
-* Ammo pile always spawns by the outhouse after the one way drop.
+* Added an ammo pile on the patch of dry land opposite the one way drop.
+* Added an ammo pile by the outhouse after the one way drop.
     * The item spawns on and after the drop will not spawn extra ammo piles.
 
 ### Hittables
