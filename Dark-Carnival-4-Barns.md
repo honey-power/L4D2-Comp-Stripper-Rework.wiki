@@ -41,9 +41,12 @@
 * Blocked survivors from standing on the saferoom roof.
 * Blocked survivors from standing on the foodcart and hedges in front of saferoom.
 * Blocked survivors from getting on the tickets building by the saferoom.
-* Blocked survivors from standing on the food carts by the coaster entrance.
+* Blocked survivors from standing on the 2 food carts by the coaster entrance.
 * Blocked survivors from getting over the fence by the Dixieland Diner.
-* Blocked survivors from standing on the hedges by the gazebo.
+* Blocked survivors from standing on the tents by the bumper cars.
+* Blocked survivors from going over or standing on the hedges by the gazebo.
+* Blocked survivors from standing on the porta potties by the bumper cars.
+* Blocked survivors from standing on the food cart by the bumper cars.
 * Blocked survivors from standing on the warehouse shelf after the bumper cars.
 * Blocked survivors from standing on the building and group of tents before the barns.
 * Blocked survivors from standing on the hedges by the barns exit.
@@ -64,6 +67,7 @@
 ### Nuisance & Quality of Life Changes
 * Disabled the Strongman event.
 * Disabled the 'Stache Wacker event.
+* Porta potty doors can now be broken before the door has been opened.
 * Removed one of the windows on the building before the barn.
 > **Developer Note:** This should allow for more potential spawns here and add a bit of variety.
 * Fixed LOS issues on the carnival signs before the barn.
@@ -99,7 +103,6 @@
 * Added an infected ladder on the other side of the green fence at the start.
 * Added an infected ladder to climb over the gazebo wall from behind the garbage area.
 * Added an infected ladder on the food cart by the bumper cars.
-> **Developer Note:** Since this spot is no longer a jesus spot, survivors are allowed to stand up there and infected have been given a way to reach them. The porta potty doors are now breakable too.
 
 ### Starting Saferoom Rework
 * Added a table by the guns.
