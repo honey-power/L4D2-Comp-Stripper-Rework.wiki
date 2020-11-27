@@ -28,6 +28,7 @@
     * The lower escalator near the end saferoom that faces towards the saferoom always spawns.
 * The items on the standard path to the event through the store have been removed. This does not include the items in the Just For Kidz store itself.
 > **Developer Note:** Survivors can choose to shop for ammo, weapons and pills in the store if they need to.
+* Fixed the first half of the map behaving like a gauntlet event, causing horde waves to be spawned as survivors moved progressed the map.
 
 ### Saferoom Items
 
