@@ -102,6 +102,7 @@
 * Removed the clip on the motel roof by the drop from the Last Stand update.
 
 ### Triggers
+* Removed a trigger before the one way drop that sets some director spawn limits.
 
 ### Infected Ladders
 * Fixed a ladder on a van near the start of the map so players don't get stuck at the top.
