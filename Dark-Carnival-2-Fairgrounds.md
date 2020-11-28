@@ -78,7 +78,7 @@
 * Added a hedge next to the gun table by the Peanut Gallery.
 * Moved the trash bins from the warehouse entrance to behind some tents for spawns and to help with the forklift.
 * Added a small fence cover by the warehouse entrance.
-* Added some extra concrete blocks behind the fence by the warehouse entrance.
+* Added a concrete block behind the fence by the warehouse entrance to spawn behind and get over the fence with.
 * Added an AC vent on the warehouse roof to reach the upper part and for spawns.
 * Added fences to the Kiddyland train tracks.
 * Added extra trains to the Kiddyland train tracks.
