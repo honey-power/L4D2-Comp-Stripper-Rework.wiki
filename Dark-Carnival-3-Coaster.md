@@ -1,16 +1,14 @@
-`> **Developer Note:**`
-
-`<img src="image" width="400">`
-
 ### Distance Points
-**Vanilla:**  
-**Zonemod 1.9.9:**  
-**Rework:**  
+**Vanilla:** 600  
+**Zonemod 1.9.9:** 600  
+**Rework:** 600  
 
 ### Tank Ban Range
-**Vanilla:**  
-**Zonemod 1.9.9:**  
-**Rework:**  
+**Vanilla:** N/A  
+**Zonemod 1.9.9:** 56% - 100%  
+**Rework:** 58% - 100%  
+* Ban range starts just after going under the first section of the coaster, and lasts for the rest of the map.
+> **Developer Note:** This should help add a little bit more variety to the tank spawns on this map.
 
 ### Event Horde Limit
 **Vanilla:**  
