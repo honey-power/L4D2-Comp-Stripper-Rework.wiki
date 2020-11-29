@@ -15,6 +15,11 @@
 5. [Concert](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dark-Carnival-5-Concert)
 ### Swamp Fever
 ### Hard Rain
+1. Milltown
+2. Sugar Mill
+3. Mill Escape
+4. Return To Town
+5. Town Escape
 ### The Parish
 ### The Passing
 ### The Sacrifice
