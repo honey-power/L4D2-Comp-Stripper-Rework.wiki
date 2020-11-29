@@ -143,7 +143,7 @@ Single pickup weapons can be added using the classnames found **[here](https://d
 * `weapon_melee_spawn` - Adds new melee weapons to the map, same as weapon_spawn except `melee_weapon` determines the types of weapons it can spawn, the values of which can be found **[here](https://developer.valvesoftware.com/wiki/Weapon_melee_spawn)**.
 
 * `weapon_item_spawn` - Adds new item spawns to the map. `spawnflags` value of `2` means the item will always spawn, `8` means the item is infinite. The `itemX` paramerers determine which types of item could potentially spawn:
-```
+```c
 item1 = Ammo Pile
 item2 = First Aid Kit
 item3 = Molotov
