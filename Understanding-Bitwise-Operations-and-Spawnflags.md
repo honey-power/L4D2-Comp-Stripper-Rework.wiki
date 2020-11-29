@@ -84,5 +84,4 @@ Next, it is useful to know how spawnflags are presented in Hammer, how they are 
 
 <img src="https://i.imgur.com/l92BkwT.png">
 
-<img src="
-https://i.imgur.com/N7gEgz1.png">
+<img src="https://i.imgur.com/N7gEgz1.png">
