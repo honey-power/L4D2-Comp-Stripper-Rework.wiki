@@ -118,3 +118,14 @@ add:
 ```
 
 ## Useful Entities
+Generally only a handful of entity types are used when making changes for Stripper configs. You can find the set of standard entities and parameters used in this rework **[here](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/blob/master/_Templates/entity_template.cfg)**, and you can find more entities on the **[Valve Developer Wiki](https://developer.valvesoftware.com/wiki/Category:Left_4_Dead_2_Entities)**.
+
+* `env_physics_blocker` - Blocks player movement using a VPhysics box, completely replacing `env_player_blocker`. The `mins` and `maxs` parameters determine the negative and positive dimensions of the box from the origin. The `BlockType` parameter determines which types of players or entities to block:
+```c
+0 = Everyone (Players)
+1 = Survivors
+2 = Infected (Players)
+3 = Infected (Players & AI)
+4 = Everyone & Physics Objects
+```
+Physics blockers can also be rotated like any prop by specifying the `angles` paramater. This requires 2 additional parameters to be added: `boxmins` and `boxmaxs`, their values should be the same as mins and maxs.
