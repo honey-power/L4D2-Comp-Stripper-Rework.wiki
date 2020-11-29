@@ -137,3 +137,23 @@ Instructions on how to view physics blockers can be in-game can be found **[here
 
 * `weapon_spawn` - Adds new weapon spawns to the map. The `weapon_selection` parameter is used to determine the types of weapons it can spawn, the values of which can be found **[here](https://developer.valvesoftware.com/wiki/Weapon_spawn)**. Setting `spawnflags` to `2` and `spawn_without_director` to `1` ensures that the weapon always spawns.<br>
 Single pickup weapons can be added using the classnames found **[here](https://developer.valvesoftware.com/wiki/List_of_L4D2_Entities#Unlisted)**.
+
+* `weapon_melee_spawn` - Adds new melee weapons to the map, same as weapon_spawn except `melee_weapon` determines the types of weapons it can spawn, the values of which can be found **[here](https://developer.valvesoftware.com/wiki/Weapon_melee_spawn)**.
+
+* `weapon_item_spawn` - Adds new item spawns to the map. `spawnflags` value of `2` means the item will always spawn, `8` means the item is infinite. The `itemX` values determine which types of item could potentially spawn:
+```c
+1 = Ammo Pile
+2 = First Aid Kit
+3 = Molotov
+4 = Pills
+5 = Pipebomb
+6 = Oxygen Tank
+7 = Propane Tank
+8 = Gas Can
+11 = Adrenaline
+12 = Defib
+13 = Bile
+16 = Chainsaw
+17 = Grenade Launcher
+18 = M60
+```
