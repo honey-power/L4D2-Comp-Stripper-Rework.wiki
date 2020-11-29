@@ -27,7 +27,7 @@
 
 ### Ammo Piles
 * Added an ammo pile on a table after the bumper cars.
-<img src="https://i.imgur.com/R5hLNpX.jpeg" width="400">
+<img src="https://i.imgur.com/TdYzJlP.jpeg" width="400">
 
 ### Hittables
 * Removed one of the dumpsters outside the bumper cars exit.
