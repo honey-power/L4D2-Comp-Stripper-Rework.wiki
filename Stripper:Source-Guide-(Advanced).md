@@ -133,6 +133,8 @@ Instructions on how to view physics blockers can be in-game can be found **[here
 
 * `prop_dynamic` - Adds new props to the map. The `model` parameter determines the model of the entity. Dynamic props do not behave *exactly* the same as static props, but they are the best entity available for adding new props.
 
+* `prop_physics` - Adds new physics props to the map, primarily used for adding hittables. Does not require any different parameters from dynamic props to function correctly.
+
 * `weapon_ammo_spawn` - Adds new ammo piles to the map. Setting the `spawnflags` parameter to `2` ensures that the ammo pile always spawns.
 
 * `weapon_spawn` - Adds new weapon spawns to the map. The `weapon_selection` parameter is used to determine the types of weapons it can spawn, the values of which can be found **[here](https://developer.valvesoftware.com/wiki/Weapon_spawn)**. Setting `spawnflags` to `2` and `spawn_without_director` to `1` ensures that the weapon always spawns.<br>
@@ -141,7 +143,7 @@ Single pickup weapons can be added using the classnames found **[here](https://d
 * `weapon_melee_spawn` - Adds new melee weapons to the map, same as weapon_spawn except `melee_weapon` determines the types of weapons it can spawn, the values of which can be found **[here](https://developer.valvesoftware.com/wiki/Weapon_melee_spawn)**.
 
 * `weapon_item_spawn` - Adds new item spawns to the map. `spawnflags` value of `2` means the item will always spawn, `8` means the item is infinite. The `itemX` paramerers determine which types of item could potentially spawn:
-```c
+```
 item1 = Ammo Pile
 item2 = First Aid Kit
 item3 = Molotov
@@ -159,4 +161,8 @@ item18 = M60
 ```
 Alternatively, `weapon_pain_pills_spawn` can be used to just add pill spawns.
 
-* `func_simpleladder` - Creates a new ladder entity on the map, however the ladder must be "cloned" from an existing ladder to function correctly. More information can be found **[here](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Ladder-Modification)**. 
+* `func_simpleladder` - Creates a new ladder entity on the map, however the ladder must be "cloned" from an existing ladder to function correctly. More information can be found **[here](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Ladder-Modification)**.
+
+* `logic_auto`
+
+* `func_brush`
