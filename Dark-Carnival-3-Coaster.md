@@ -11,9 +11,9 @@
 > **Developer Note:** This should help add a bit more variety to the tank spawns on this map.
 
 ### Event Horde Limit
-**Vanilla:**  
-**Zonemod 1.9.9:**  
-**Rework:**  
+**Vanilla:** Infinite  
+**Zonemod 1.9.9:** 300  
+**Rework:** Infinite  
 
 <hr>
 
@@ -44,6 +44,8 @@
 * Blocked survivors from standing on all of the shutter doors before the coaster.
 * Blocked survivors from standing on the shipping container by the tunnel of love exit.
 * Blocked survivors from standing on the shipping container by to the pill room.
+* Blocked survivors from jumping onto some of the roof trimming before the coaster.
+* Blocked survivors from standing on a shrub by the end saferoom.
 * Blocked survivors from standing on the hedge and infected ladder by the end saferoom.
 #### Coaster Exploits
 * Blocked survivors from getting on the section above the button to start the event until they have reached it through the intended path.
