@@ -38,7 +38,6 @@ More info on targetname can be found **[here](https://developer.valvesoftware.co
 * `origin` - Cardinal position of the entity on the map. Coordinates are separated by a single space in the format:
 ```c
 "origin" "X Y Z"
-
 X = East  / West  axis
 Y = North / South axis
 Z = Up    / Down  axis, i.e. vertical position
@@ -50,7 +49,6 @@ More info can be found **[here](https://developer.valvesoftware.com/wiki/Coordin
 "angles" "Y Z X"
 // OR
 "angles" "Pitch Yaw Roll"
-
 Y / Pitch = +Down  / -Up    / Y-axis rotation
 Z / Yaw   = +Left  / -Right / Z-axis rotation
 X / Roll  = +Right / -Left  / X-axis rotation
