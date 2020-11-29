@@ -27,10 +27,15 @@
 
 ### Ammo Piles
 * Added an ammo pile on a table after the bumper cars.
+<img src="https://i.imgur.com/R5hLNpX.jpeg" width="400">
 
 ### Hittables
 * Removed one of the dumpsters outside the bumper cars exit.
+<img src="https://i.imgur.com/JSqlE37.jpeg" width="400">
+
 * Added a hittable forklift in the area past the hedges after the bumper cars.
+<img src="https://i.imgur.com/qS3GbOP.jpeg" width="400">
+
 > **Developer Note:** The forklift doubles as a more effective spawn and additional hittable here to add more variety. The dumpster was removed to compensate and reduce dependence on hittables here, as well as making it easier to spawn behind the other nearby dumpster.
 
 ### Exploits Blocked
@@ -67,17 +72,25 @@
 * Disabled the 'Stache Wacker event.
 * Porta potty doors can now be broken before the door has been opened.
 * Removed one of the windows on the building before the barn.
+<img src="https://i.imgur.com/xnDSDkS.jpeg" width="400">
+
 > **Developer Note:** This should allow for more potential spawns here and add a bit of variety.
 * Fixed LOS issues on the carnival signs before the barn.
 * Clipped the barn roof to allow infected to take survivors off the edges on the lower sections.
 
 ### Props
 * Added an openable porta potty by the gazebo.
+<img src="https://i.imgur.com/Eudr9uT.jpeg" width="400">
+
 * Added a stack of tires in the bumper car area.
+<img src="https://i.imgur.com/xdjEQ40.jpeg" width="400">
+
 * Added some AC vents on the barn roof.
 * Added a vending machine before the stairs at the event.
 * Added some plywood on the CEDA balcony at the event for spawns.
 * Added a tent to the event holdout area.
+<img src="https://i.imgur.com/PpMNSLA.jpeg" width="400">
+
 * Added 2 additional porta potties at the end of the event.
 
 ### Ladder Attack Nerf
@@ -100,6 +113,8 @@
 * Added an infected ladder on the food cart by the blocked route at the start.
 * Added an infected ladder on the other side of the green fence at the start.
 * Added an infected ladder to climb over the gazebo wall from behind the garbage area.
+<img src="https://i.imgur.com/pIW2bRT.jpeg" width="400">
+
 * Added an infected ladder on the food cart by the bumper cars.
 
 ### Starting Saferoom Rework
@@ -108,12 +123,17 @@
 * Added some boxes, crates and fences in the back corner.
 * Added some fences to block the door.
 * Extended the middle railing up to the wall.
+<img src="https://i.imgur.com/mPuVko6.jpeg" width="400">
+<img src="https://i.imgur.com/UiOlzoN.jpeg" width="400">
+
 > **Developer Note:** This rework aims to reduce the viability of fighting a tank in the saferoom, but still having it be a valid option in a desperate situation. The movement of the survivors is limited in some key places, while still providing an adequate amount of space to fight the tank.\
 With the addition of the route change at the start and the 2 new bumper cars, running back to the saferoom will be a risky choice regardless.
 
 ### Starting Route Change
 * A fence now blocks the direct path through the tents to reach the bumper cars area, survivors must now go around and through the gazebo area.
 * Added 3 new ladders around the fence for infected to get around the blocked route.
+<img src="https://i.imgur.com/QO7ThDZ.jpeg" width="400">
+
 > **Developer Note:** This will limit the survivor's space when fighting a tank here, and make it harder to run back to the saferoom area.
 
 <hr>
