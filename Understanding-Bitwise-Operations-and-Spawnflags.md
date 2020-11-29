@@ -56,7 +56,8 @@ Next, it is useful to know how spawnflags are presented in Hammer, how they are 
 1. Open Hammer Editor and create an entity.
     * See the **[basic Hammer guide](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hammer-Editor-Guide-(Basics))** if you don't know how to do this.
 2. Make the entity a `prop_car_alarm` and select the `Flags` tab.
-https://i.imgur.com/lU011Yl.png
+
+<img src="https://i.imgur.com/lU011Yl.png">
 
 ```c
 1 : Start Asleep.
