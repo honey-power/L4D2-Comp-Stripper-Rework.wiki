@@ -103,8 +103,8 @@
 ### Starting Saferoom Rework
 * Added a table by the guns.
 * Added a garbage pile and garbage can by the door.
-* Added some boxes and crates in the back corner.
-* Added some fences and a spare coaster car to block the door.
+* Added some boxes, crates and fences in the back corner.
+* Added some fences to block the door.
 * Extended the middle railing up to the wall.
 > **Developer Note:** This rework aims to reduce the viability of fighting a tank in the saferoom, but still having it be a valid option in a desperate situation. The movement of the survivors is limited in some key places, while still providing an adequate amount of space to fight the tank.\
 With the addition of the route change at the start and the 2 new bumper cars, running back to the saferoom will be a risky choice regardless.
