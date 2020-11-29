@@ -40,6 +40,8 @@
 * Blocked survivors from standing on the 2 food carts by the coaster entrance.
 * Blocked survivors from getting over the fence by the Dixieland Diner.
 * Blocked survivors from standing on the tents by the bumper cars.
+* The groups of trash bins that allowed survivors to jump on the tents have been removed.
+> **Developer Note:** Getting on these tents gives the survivors too much of an advantage against tanks here, and allows survivors to potentially jump over the fence blocking the route.
 * Blocked survivors from going over or standing on the hedges by the gazebo.
 * Blocked survivors from standing on the porta potties by the bumper cars.
 * Blocked survivors from standing on the food cart by the bumper cars.
@@ -111,9 +113,7 @@ With the addition of the route change at the start and the 2 new bumper cars, ru
 
 ### Starting Route Change
 * A fence now blocks the direct path through the tents to reach the bumper cars area, survivors must now go around and through the gazebo area.
-* The groups of trash bins that allowed survivors to jump on the tents have been removed.
 * Added 3 new ladders around the fence for infected to get around the blocked route.
-> **Developer Note:** This will limit the survivor's space when fighting a tank here, and make it harder to run back to the saferoom area.\
-The trash bins were also removed so that survivors can't take advantage of the strong position the tents provide, and to stop survivors trying to jump over the fence.
+> **Developer Note:** This will limit the survivor's space when fighting a tank here, and make it harder to run back to the saferoom area.
 
 <hr>
