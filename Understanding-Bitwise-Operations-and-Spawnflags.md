@@ -78,7 +78,7 @@ Next, it is useful to know how spawnflags are presented in Hammer, how they are 
 // Not listed on wiki
 32768 : Enable +use glow effect
 ```
-**NOTE:** Spawnflags are not always in order of value in Hammer, and some entities have gaps between values in their flags (skipping powers of 2).
+**NOTE:** Spawnflags are not always in order of value in Hammer, and some entities have gaps between values in their flags (skipping powers of 2), and some flags have no effect in L4D2.
 
 3. Select the `Class Info` tab, and click the `SmartEdit` button. This will expose the spawnflags parameter. You can now change the flags to the desired values and copy the value of the spawnflags property.
 
