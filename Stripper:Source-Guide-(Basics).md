@@ -93,7 +93,7 @@ The `add` function allows for the creation of new entities, the type of entity c
 
 Properties of the entity can be specified and will be set upon entity creation, as long as that property is valid for the type of entity.
 
-The `classname` property **MUST** be specified, otherwise the game will crash with the message:\
+The `classname` property **MUST** be specified, otherwise the game will crash with the message:<br>
 `Engine Error: classname missing from entity!`.
 
 Since we cannot interact with entities compiled into the map, a `prop_static` cannot be created with `add`.
@@ -167,8 +167,8 @@ Modify has four sub-blocks:
 * **delete** - Removes a property from an entity, resetting it to its default value
 * **insert** - Adds a new property to an entity
 
-The order these sub-blocks are specified in does not matter, they always run in the same order:\
-`match -> replace -> delete -> insert`.\
+The order these sub-blocks are specified in does not matter, they always run in the same order:<br>
+`match -> replace -> delete -> insert`.<br>
 The `match` function is always required, the other functions are optional.
 
 Like with the other functions, the `modify` token does not need to be specified for each modify block as long as it is not interrupted by another token.
