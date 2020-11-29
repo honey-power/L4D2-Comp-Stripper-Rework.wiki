@@ -28,8 +28,10 @@
 
 ### Hittables
 * Moved a dumpster at the start of the map to a more viable location (was behind the fence), providing a risky hittable option for tanks in the new area.
+https://i.imgur.com/rg4EBcm.jpeg
 * Tweaked the position of the forklift near the start of the map to be easier to hit.
 * Added a hittable dumpster by the slide.
+https://i.imgur.com/jDUce4u.jpeg
 
 ### Exploits Blocked
 * Blocked survivors from standing on the tents by the start saferoom.
@@ -76,33 +78,46 @@
 
 ### Props
 * Added a sign on the closed game building by the Peanut Gallery.
+https://i.imgur.com/2Rq4RlN.jpeg
 * Added a hedge next to the gun table by the Peanut Gallery.
+https://i.imgur.com/ZhLfOuR.jpeg
 * Moved the trash bins from the warehouse entrance to behind some tents for spawns and to help with the forklift.
 * Added a small fence cover by the warehouse entrance.
 * Added a concrete block behind the fence by the warehouse entrance to spawn behind and get over the fence with.
+https://i.imgur.com/UN20Slv.jpeg
 * Added an AC vent on the warehouse roof to reach the upper part and for spawns.
 * Added fences to the Kiddyland train tracks.
 * Added extra trains to the Kiddyland train tracks.
 * Added a blue tent by the buggies ride in Kiddyland.
+https://i.imgur.com/S5eEfRT.jpeg
 * Added a small pipe to allow infected to jump from the slanted roof into the room above in Kiddyland. The pipe is only solid for infected.
 * Added fence covers to the fences under the pill room before the one way drop.
 * Added additional fences under the pill room before the one way drop.
+https://i.imgur.com/zd48HtX.jpeg
 > **Developer Note:** This should make chipping tanks through the fence here more risky.
 * Added extra trains to the slide train tracks.
 * Added a hedge by the restrooms after the slide.
 * Added an AC vent on the restrooms roof after the slide.
 * Added a fence cover and vending machine in the area before the carousel.
+https://i.imgur.com/WrzBfic.jpeg
+https://i.imgur.com/PDkNtZv.jpeg
 > **Developer Note:** This will help with LOSing tanks after the one way drop, but also open up some potential spawn options.
 * Added a hedge by the stairs leading to the end saferoom.
 * Added an open tent with some concert equipment by the end saferoom.
+https://i.imgur.com/JJ6jAdu.jpeg
 * Added some porta potties by the end saferoom.
 * Added a vending machine by the end saferoom.
+https://i.imgur.com/b0n1eg2.jpeg
 * Added some swans in the queueing area by the end saferoom.
+https://i.imgur.com/AizQT5x.jpeg
 > **Developer Note:** These swans will make survivors have to choose to take a bigger risk for spawn blocking by separating further.
 
 ### Ladder Attack Nerf
 * Extended the roof opposite the ladder to reduce unavoidable or unchippable spawns.
     * Only Hunters and Jockeys can reach the highest part of the roof.
+https://i.imgur.com/pW7LUaB.jpeg
+https://i.imgur.com/v4hfUw8.jpeg
+https://i.imgur.com/QQoET96.jpeg
 > **Developer Note:** The ladder choke was becoming far too strong for infected, especially due to specific boomer spawns on the roof that the survivors had no way of avoiding.
 
 ### Map Sounds
@@ -136,6 +151,9 @@
 * Added a sign and ramp on the saferoom roof.
 * Clipped off the pipes on the saferoom roof so they don't block infected.
 * Added an infected ladder to climb onto the roof from behind the hedge.
+https://i.imgur.com/exxBrZq.jpeg
+https://i.imgur.com/F43N4gK.jpeg
+https://i.imgur.com/ZL94t4r.jpeg
 > **Developer Note:** This should make the first hit a little harder to take, and require more interaction from the non-leading players. It will also reduce the power of running back here on an early tank to avoid hittables.
 
 ### New Area
@@ -144,6 +162,8 @@
 * Added an additional vent to the rides building roof.
 * Added a deagle spawn to the tables near the Peanut Gallery.
 * Added a potential pill spawn to one of the game buildings.
+https://i.imgur.com/se5OP5U.jpeg
+https://i.imgur.com/Eh00nIa.jpeg
 > **Fun Fact:** This area was intented to be part of the scavenge map on Fairgrounds, but many of the maps for the other gamemodes on Dark Carnival were not finished before L4D2's release.
 
 <hr>
