@@ -9,7 +9,6 @@
 **Rework:** 64% - 68%  
 <img src="https://i.imgur.com/18AVNtZ.jpeg" width="400">
 <img src="https://i.imgur.com/3xDzDBf.jpg" width="400">
-
 * Ban range starts just before the event doors, and end at the top of the escalators.
 
 ### Event Horde Limit
