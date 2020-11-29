@@ -56,7 +56,7 @@ Z / Yaw   = +Left  / -Right / Z-axis rotation
 X / Roll  = +Right / -Left  / X-axis rotation
 ```
 Confusingly, none of these align with the coordinates in the origin and are listed as `Y Z X` in Hammer, as such it may require some experimentation to get the exact angles desired. However, copying the angle directly from the entity properties in Hammer **WILL** be correct.
-A rotation in the 2D views in Hammer will change the angle along the axis of the plane that is not represented in that 2D view (e.g. X/Y view rotates the Z-axis).
+A rotation in the 2D views in Hammer will change the angle along the axis of the plane that is not represented in that 2D view (e.g. X/Y view rotates the Z-axis).\
 More info can be found **[here](https://developer.valvesoftware.com/wiki/QAngle)**, and useful diagrams **[here](https://en.wikipedia.org/wiki/Aircraft_principal_axes)**.
 
 * `spawnflags` - The value of `spawnflags` is a number that represents which flags are enabled, flags set an entity's properties on creation. Each entity has a set of **[boolean](https://en.wikipedia.org/wiki/Boolean_data_type)** spawnflags, enabling one of the flags increases the value of the spawnflags property by a unique amount. This is known as a **[bitwise](https://en.wikipedia.org/wiki/Bitwise_operation)** operation. The value each flag is represented by can be found on the **[wiki](https://developer.valvesoftware.com/wiki/Category:Left_4_Dead_2_Entities)** or by setting the desired flags in Hammer and comparing the values.
