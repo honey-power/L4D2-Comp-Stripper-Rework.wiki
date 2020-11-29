@@ -15,3 +15,9 @@
 3. [Coaster](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dark-Carnival-3-Coaster)
 4. [Barns](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dark-Carnival-4-Barns)
 5. [Concert](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dark-Carnival-5-Concert)
+### Hard Rain
+1. [Milltown](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain-1-Milltown)
+2. [Sugar Mill](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain-2-Sugar-Mill)
+3. [Mill Escape](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain-3-Mill-Escape)
+4. [Return To Town](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain-4-Return-To-Town)
+5. [Town Escape](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain-5-Town-Escape)
