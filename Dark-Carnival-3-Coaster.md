@@ -30,6 +30,7 @@
 
 ### Ammo Piles
 * Added an ammo pile by the 2nd tunnel of love painting, just after the first corner.
+https://i.imgur.com/dsD8mUp.jpeg
 * Made the ammo pile in the pill cabinet room always spawn.
 * Fixed the position of the ammo pile after the one way drop on the coaster as it was too far in the floor.
 
@@ -72,6 +73,7 @@
 
 ### Props
 * Added 2 physics prop bins outside the starting saferoom for an extra, but preventable, spawn.
+https://i.imgur.com/qasNrAz.jpeg
 
 ### Ladder Attack Nerf
 
@@ -97,6 +99,8 @@
 * Added a tunnel of love heart near the middle of the room.
 * Added some swans in the back of the room.
 * Added some fences to block the door from the previous map.
+https://i.imgur.com/vVZlM9s.jpeg
+https://i.imgur.com/R5hLNpX.jpeg
 > **Developer Note:** Rather than completely removing a potential strategy to fight the tank, this version of the saferoom rework aims to focus more on limiting the space to fight the tank just enough and make chipping the tank less safe, rather than having no space for movement and adding so many SI spawns that it becomes too unreasonable to block them.
 
 <hr>
