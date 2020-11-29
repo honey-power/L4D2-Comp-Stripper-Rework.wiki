@@ -62,9 +62,10 @@ More info can be found **[here](https://developer.valvesoftware.com/wiki/QAngle)
 Bitwise operations are better understood by demonstration, if you want more explaination then see **[this wiki page](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Understanding-Bitwise-Operations-and-Spawnflags)** to understand how it works and how to apply it to spawnflags.
 
 * `model` - Model has two distinctly different values. One is the file path of a model, used to select the model for a `prop_` entity. The second is a precached `brush model` for brush entities (e.g. `trigger_once`), this is an `*` followed by a number (e.g. `*51`)
-* `solid`
-* `StartDisabled`
-* `disableshadows`
+* `solid` - Sets the collision type of props, `6` for VPhysics collision (default), `2` for bounding box collsion (it is never recommended to use this), and `0` for no collision.
+* `StartDisabled` - Determines if the entity exists in the map when it loads, can be used for props that only need to exist after a sequence is triggered.
+* `disableshadows` - Controls visibility of shadows on props. Shadows on dynamic props look very bad and stand out very clearly, so they should be disabled.
+* `rendercolor` - Sets the RGB color value for props.
 
 
 ## Entity Inputs & Outputs
