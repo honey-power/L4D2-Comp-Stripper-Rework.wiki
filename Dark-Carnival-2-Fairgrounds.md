@@ -28,10 +28,11 @@
 
 ### Hittables
 * Moved a dumpster at the start of the map to a more viable location (was behind the fence), providing a risky hittable option for tanks in the new area.
-https://i.imgur.com/rg4EBcm.jpeg
+<img src="https://i.imgur.com/rg4EBcm.jpeg" width="400">
+
 * Tweaked the position of the forklift near the start of the map to be easier to hit.
 * Added a hittable dumpster by the slide.
-https://i.imgur.com/jDUce4u.jpeg
+<img src="https://i.imgur.com/jDUce4u.jpeg" width="400">
 
 ### Exploits Blocked
 * Blocked survivors from standing on the tents by the start saferoom.
@@ -78,13 +79,16 @@ https://i.imgur.com/jDUce4u.jpeg
 
 ### Props
 * Added a sign on the closed game building by the Peanut Gallery.
-https://i.imgur.com/2Rq4RlN.jpeg
+<img src="https://i.imgur.com/2Rq4RlN.jpeg" width="400">
+
 * Added a hedge next to the gun table by the Peanut Gallery.
-https://i.imgur.com/ZhLfOuR.jpeg
+<img src="https://i.imgur.com/ZhLfOuR.jpeg" width="400">
+
 * Moved the trash bins from the warehouse entrance to behind some tents for spawns and to help with the forklift.
 * Added a small fence cover by the warehouse entrance.
 * Added a concrete block behind the fence by the warehouse entrance to spawn behind and get over the fence with.
-https://i.imgur.com/UN20Slv.jpeg
+<img src="https://i.imgur.com/UN20Slv.jpeg" width="400">
+
 * Added an AC vent on the warehouse roof to reach the upper part and for spawns.
 * Added fences to the Kiddyland train tracks.
 * Added extra trains to the Kiddyland train tracks.
