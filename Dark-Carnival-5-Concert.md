@@ -75,7 +75,7 @@
 ### Infected Ladders
 * Added infected ladders to climb up the left and right sides of the stage.
 * Added an infected ladder to get into the room next to the stage.
-* Added an infected ladder on the opposite side of the truck by the forklift.
+* Added an infected ladder on the opposite side of the truck by the new dumpster.
 * Added an infected ladder into the room under the seating area.
 
 <hr>
