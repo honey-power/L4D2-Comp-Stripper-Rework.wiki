@@ -42,7 +42,8 @@
 * Blocked a high tickrate jump onto the metal shelves in the middle of the swan room.
 * Blocked survivors from climbing on the shelves in the room after the swan room.
 * Blocked survivors from standing on all of the shutter doors before the coaster.
-* Blocked survivors from standing on the shipping container closest to the pill room.
+* Blocked survivors from standing on the shipping container by the tunnel of love exit.
+* Blocked survivors from standing on the shipping container by to the pill room.
 * Blocked survivors from standing on the hedge and infected ladder by the end saferoom.
 #### Coaster Exploits
 * Blocked survivors from getting on the section above the button to start the event until they have reached it through the intended path.
@@ -68,6 +69,7 @@
 * Improved clipping on the ramp leading to the end saferoom to stop players from getting stuck.
 
 ### Props
+* Added 2 physics prop bins outside the starting saferoom for an extra, but preventable, spawn.
 
 ### Ladder Attack Nerf
 
@@ -85,9 +87,8 @@
 
 ### Infected Ladders
 * Fixed an unusable ladder on the building by the 2nd coaster ramp.
-* Added a ladder to get on the shipping container outside the tunnel of love.
-> **Developer Note:** Instead of blocking the container for survivors, infected have been given a way to get up there too. Getting incapped up here could be dangerous since the pallet can be destroyed or moved!
-* Added a ladder to prevent players from getting permanently stuck behind a building by the coaster.
+* Added an infected ladder to get on the shipping container outside the tunnel of love.
+* Added an infected ladder to prevent players from getting permanently stuck behind a building by the coaster.
 
 ### Starting Saferoom Rework
 * Added railings and plant pots by the saferoom door.
