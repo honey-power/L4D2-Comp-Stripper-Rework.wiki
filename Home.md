@@ -31,6 +31,7 @@ x. **[GitHub Guide](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/G
 
 ### Miscellaneous Guides
 1. **[Understanding Bitwise Operations and Spawnflags](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Understanding-Bitwise-Operations-and-Spawnflags)**
+2. **[Ladder Modification](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Ladder-Modification)**
 
 ## Official Map Changes
 
