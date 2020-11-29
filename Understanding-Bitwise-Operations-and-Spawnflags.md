@@ -55,9 +55,10 @@ Next, it is useful to know how spawnflags are presented in Hammer, how they are 
 
 1. Open Hammer Editor and create an entity.
     * See the **[basic Hammer guide](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hammer-Editor-Guide-(Basics))** if you don't know how to do this.
-2. Make the entity a `prop_car_alarm` and select the `Flags` tab.
+2. Make the entity a `prop_car_alarm` and select the `Flags` tab. These are all of the spawnflags that can be changed on this type of entity.
 
 <img src="https://i.imgur.com/lU011Yl.png">
+
 
 ```c
 1 : Start Asleep.
@@ -77,13 +78,11 @@ Next, it is useful to know how spawnflags are presented in Hammer, how they are 
 // Not listed on wiki
 32768 : Enable +use glow effect
 ```
+**NOTE:** Spawnflags are not always in order of value in Hammer, and some entities have gaps between values in their flags (skipping powers of 2).
 
-on the class info tab, click the `SmartEdit` button to toggle it off, this will expose the value of spawnflags
-https://i.imgur.com/l92BkwT.png
+3. Select the `Class Info` tab, and click the `SmartEdit` button. This will expose the spawnflags parameter. You can now change the flags to the desired values and copy the value of the spawnflags property.
 
-https://i.imgur.com/N7gEgz1.png
+<img src="https://i.imgur.com/l92BkwT.png">
 
-
-Note that spawnflags are not always in order in hammer, and some entities have gaps between their flags, i.e. the values can skip powers of 2
-
-
+<img src="
+https://i.imgur.com/N7gEgz1.png">
