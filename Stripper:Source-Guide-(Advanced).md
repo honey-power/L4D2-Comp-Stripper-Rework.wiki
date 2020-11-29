@@ -128,5 +128,11 @@ Generally only a handful of entity types are used when making changes for Stripp
 3 = Infected (Players & AI)
 4 = Everyone & Physics Objects
 ```
-* Physics blockers can also be rotated like any prop by specifying the `angles` paramater. This requires 2 additional parameters to be added: `boxmins` and `boxmaxs`, their values should be the same as mins and maxs.<br>
+Physics blockers can also be rotated like any prop by specifying the `angles` paramater. This requires 2 additional parameters to be added: `boxmins` and `boxmaxs`, their values should be the same as mins and maxs.<br>
 Instructions on how to view physics blockers can be in-game can be found **[here](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework#official-map-updates)**.
+
+* `prop_dynamic` - Adds new props to the map. The `model` parameter determines the model of the entity. Dynamic props do not behave *exactly* the same as static props, but they are the best entity available for adding new props.
+
+* `weapon_ammo_spawn` - Adds new ammo piles to the map. Setting the `spawnflags` parameter to `2` ensures that the ammo pile always spawns.
+
+* `weapon_spawn` - Adds new weapon spawns to the map. The `weapon_selection` parameter is used to determine the types of weapons it can spawn, the values of which can be found **[here](https://developer.valvesoftware.com/wiki/Weapon_spawn)**. Setting `spawnflags` to `2` and `spawn_without_director` to `1` ensures that the weapon always spawns.
