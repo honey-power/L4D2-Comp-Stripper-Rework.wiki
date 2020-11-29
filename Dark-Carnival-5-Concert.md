@@ -64,9 +64,8 @@
 <img src="https://i.imgur.com/mnea3tA.jpeg" width="400">
 
 * Added some anvil cases on the smaller seating area scaffolding.
-<img src="https://i.imgur.com/LPV6LeT.jpeg" width="400">
-
 * Added some leaning plywood by the larger seating area scaffolding.
+<img src="https://i.imgur.com/LPV6LeT.jpeg" width="400">
 <img src="https://i.imgur.com/KGrN9B4.jpeg" width="400">
 
 > **Developer Note:** These props by the scaffolding provide slightly closer spawns for the infected if survivors aren't carefully positioned to block spawns.
