@@ -12,3 +12,6 @@
 
 #### Design & Contribution Guides
 [GitHub Guide](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/GitHub-Guide) |
+
+#### Miscellaneous Guides
+[Understanding Bitwise Operations and Spawnflags](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Understanding-Bitwise-Operations-and-Spawnflags) |
