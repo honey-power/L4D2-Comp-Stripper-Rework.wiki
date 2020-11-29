@@ -165,4 +165,6 @@ Alternatively, `weapon_pain_pills_spawn` can be used to just add pill spawns.
 
 * `logic_auto`
 
+* `logic_relay`
+
 * `func_brush`
