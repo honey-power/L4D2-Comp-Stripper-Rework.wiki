@@ -26,7 +26,7 @@
 * Added a fireaxe behind the fence at the start of the coaster.
 * Added a potential pill spawn by the ladder in the middle of the coaster.
 * Added a potential pill spawn by the ammo pile after the one way drop on the coaster.
-> **Developer Note:** The way these were spawned in configs previously potentially had unintentional effects on pill spawns across the whole map due to a setting that forced the game to always try to spawn them. Now, they should be spawned naturally without issues.
+> **Developer Note:** The way these were spawned in configs previously may have been causing more pills to spawn than intended. Now, they should be spawned naturally by the director.
 
 ### Ammo Piles
 * Added an ammo pile by the 2nd tunnel of love painting, just after the first corner.
