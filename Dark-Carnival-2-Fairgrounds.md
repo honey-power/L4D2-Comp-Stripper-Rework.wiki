@@ -24,7 +24,7 @@
 * Added an uzi spawn to the Kiddyland kitchen.
 
 ### Ammo Piles
-* Added an ammo pile after the one way drop after the slide.
+* Added an ammo pile after the one way drop by the event.
 
 ### Hittables
 * Moved a dumpster at the start of the map to a more viable location (was behind the fence), providing a risky hittable option for tanks in the new area.
