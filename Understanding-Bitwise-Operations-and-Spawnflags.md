@@ -16,8 +16,8 @@ For example, the `weapon_item_spawn` entity has 3 possible spawnflags:
 2 : Spawned Item Must Exist
 8 : Infinite Items
 ```
-The number represents the value spawnflags is increased by when the flag is enabled.\
-So a `spawnflags` value of `2` would mean: the item must exist.\
+The number represents the value spawnflags is increased by when the flag is enabled.<br>
+So a `spawnflags` value of `2` would mean: the item must exist.<br>
 A `spawnflags` value of `9` would mean: physics is enabled **AND** there is an infinite amount of the item.
 
 
