@@ -82,6 +82,6 @@ Next, it is useful to know how spawnflags are presented in Hammer, how they are 
 
 3. Select the `Class Info` tab, and click the `SmartEdit` button. This will expose the spawnflags parameter. You can now change the flags to the desired values and copy the value of the spawnflags property.
 
-<img src="https://i.imgur.com/l92BkwT.png">
+<img src="https://i.imgur.com/l92BkwT.png">\
 
 <img src="https://i.imgur.com/N7gEgz1.png">
