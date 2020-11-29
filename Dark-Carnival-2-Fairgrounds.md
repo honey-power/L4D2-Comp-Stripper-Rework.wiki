@@ -52,6 +52,7 @@
 * Blocked survivors from standing on the unmarked building in Kiddyland.
 * Blocked survivors from jumping on the awnings by the ice box in Kiddyland.
 * Blocked survivors from jumping on the buggies ride and trains ride tents in Kiddyland.
+* Blocked survivors from standing on the group of tents by the generators in Kiddyland.
 * Blocked survivors from standing on the shutter door and AC units before the ladder that can prevent death punches.
 * Blocked survivors from standing on the wooden supports before the slide.
 * Blocked survivors from standing on the hedges by the slide.
@@ -125,7 +126,7 @@
 * Added infected ladders to the opposite sides of the Kiddyland telephone poles.
 * Added an infected ladder to climb on the group of tents before the alley in Kiddyland.
 * Added an infected ladder to climb on the hotdog stand by the slide.
-> **Developer Note:** Survivors can jump on the tent and hotdog stand legitimately, so the ladders allow infected to reach the survivors here instead of blocking them.
+> **Developer Note:** Survivors can jump on hotdog stand legitimately, so the ladder allow infected to reach the survivors here instead of blocking it.
 * Added an infected ladder to climb over the carousel fence from the inside.
 
 ### Starting Saferoom Rework
