@@ -128,6 +128,5 @@ Generally only a handful of entity types are used when making changes for Stripp
 3 = Infected (Players & AI)
 4 = Everyone & Physics Objects
 ```
-
-    * Physics blockers can also be rotated like any prop by specifying the `angles` paramater. This requires 2 additional parameters to be added: `boxmins` and `boxmaxs`, their values should be the same as mins and maxs.<br>
+* Physics blockers can also be rotated like any prop by specifying the `angles` paramater. This requires 2 additional parameters to be added: `boxmins` and `boxmaxs`, their values should be the same as mins and maxs.<br>
 Instructions on how to view physics blockers can be in-game can be found **[here](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework#official-map-updates)**.
