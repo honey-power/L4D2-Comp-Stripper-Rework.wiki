@@ -135,4 +135,5 @@ Instructions on how to view physics blockers can be in-game can be found **[here
 
 * `weapon_ammo_spawn` - Adds new ammo piles to the map. Setting the `spawnflags` parameter to `2` ensures that the ammo pile always spawns.
 
-* `weapon_spawn` - Adds new weapon spawns to the map. The `weapon_selection` parameter is used to determine the types of weapons it can spawn, the values of which can be found **[here](https://developer.valvesoftware.com/wiki/Weapon_spawn)**. Setting `spawnflags` to `2` and `spawn_without_director` to `1` ensures that the weapon always spawns.
+* `weapon_spawn` - Adds new weapon spawns to the map. The `weapon_selection` parameter is used to determine the types of weapons it can spawn, the values of which can be found **[here](https://developer.valvesoftware.com/wiki/Weapon_spawn)**. Setting `spawnflags` to `2` and `spawn_without_director` to `1` ensures that the weapon always spawns.<br>
+Single pickup weapons can be added using the classnames found **[here](https://developer.valvesoftware.com/wiki/List_of_L4D2_Entities#Unlisted)**.
