@@ -7,7 +7,9 @@
 **Vanilla:** N/A  
 **Zonemod 1.9.9:** 64% - 68%  
 **Rework:** 64% - 68%  
-<img src="https://i.imgur.com/18AVNtZ.jpeg" width="400"> <img src="https://i.imgur.com/3xDzDBf.jpg" width="400">
+<img src="https://i.imgur.com/18AVNtZ.jpeg" width="400">
+<img src="https://i.imgur.com/3xDzDBf.jpg" width="400">
+
 * Ban range starts just before the event doors, and end at the top of the escalators.
 
 ### Event Horde Limit
@@ -55,10 +57,12 @@
 ### Props
 * Added covers to various fences around the map.
 * Added props to divide the area before the drop where survivors usually run back for tank.
-[insert image]
+<img src="https://i.imgur.com/7aq50bu.jpeg" width="400">
+<img src="https://i.imgur.com/cBmOS2s.jpeg" width="400">
+
 * Added a vending machine to help survivors return back over the drop.
-* Added some props near the end saferoom.
-[insert images]
+* Added kiosks by the escalator leading to the end saferoom.
+* Added some boxes and plywood by the end saferoom.
 
 ### Ladder Attack Nerf
 
@@ -76,6 +80,8 @@
 
 ### End Saferoom Route Reword
 * The path survivors must take to reach the end saferoom has been extended, forcing them to loop around the middle floor to reach the escalator.
-* The small gap in the fences to the left has been blocked.
+* The small gap in the fences to the at the start has been blocked.
+* Added a kiosk along the new route for spawns.
+<img src="https://i.imgur.com/hLlRig1.jpeg" width="400">
 
 <hr>
