@@ -126,7 +126,7 @@
 <img src="https://i.imgur.com/mPuVko6.jpeg" width="400">
 <img src="https://i.imgur.com/UiOlzoN.jpeg" width="400">
 
-> **Developer Note:** This rework aims to reduce the viability of fighting a tank in the saferoom, but still having it be a valid option in a desperate situation. The movement of the survivors is limited in some key places, while still providing an adequate amount of space to fight the tank.\
+> **Developer Note:** This rework aims to reduce the viability of fighting a tank in the saferoom, but still having it be a valid option in a desperate situation. The movement of the survivors is limited in some key places, while still providing an adequate amount of space to fight the tank.<br>
 With the addition of the route change at the start and the 2 new bumper cars, running back to the saferoom will be a risky choice regardless.
 
 ### Starting Route Change
