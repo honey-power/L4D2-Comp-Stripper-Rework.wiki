@@ -16,7 +16,7 @@
 **Vanilla:** Infinite  
 **Zonemod 1.9.9:** 300  
 **Rework:** Infinite  
-> **Developer Note:** Survivors being able to hold this event out allowed them to dictate the flow of the map and pressure the infected to attack too much, resulting in infected being at a significant disadvantage in places where they really shouldn't be, often on the final chokepoint if survivors moved through the map slowly enough.<br>
+> **Developer Note:** Survivors being able to hold this event out allowed them to dictate the flow of the map and pressure the infected into attacking too much, resulting in infected being at a significant disadvantage in places where they really shouldn't be, often on the final chokepoint if survivors moved through the map slowly enough.<br>
 Additionally, coaster tanks are now blocked which removes much of the purpose of holding out such a long event.
 
 <hr>
