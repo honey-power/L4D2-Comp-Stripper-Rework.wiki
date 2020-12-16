@@ -55,7 +55,7 @@
 
 ### Props
 * Added covers to various fences around the map.
-* Added props to divide the area before the drop where survivors usually run back for tank.
+* Added props to divide the area before the drop where survivors frequently fight tanks.
 <img src="https://i.imgur.com/7aq50bu.jpeg" width="400">
 <img src="https://i.imgur.com/cBmOS2s.jpeg" width="400">
 
