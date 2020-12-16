@@ -79,7 +79,7 @@
 
 ### End Saferoom Route Reword
 * The path survivors must take to reach the end saferoom has been extended, forcing them to loop around the middle floor to reach the escalator.
-* The small gap in the fences to the at the start has been blocked.
+* The small gap in the fences where survivors enter the room has been blocked.
 * Added kiosks along the new route for spawns.
 <img src="https://i.imgur.com/NAh9NCi.jpeg" width="400">
 
