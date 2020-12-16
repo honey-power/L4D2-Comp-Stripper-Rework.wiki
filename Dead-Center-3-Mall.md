@@ -56,8 +56,8 @@
 ### Props
 * Added covers to various fences around the map.
 * Added props to divide the area before the drop where survivors frequently fight tanks.
-<img src="https://i.imgur.com/7aq50bu.jpeg" width="400">
-<img src="https://i.imgur.com/cBmOS2s.jpeg" width="400">
+<img src="https://i.imgur.com/9EDJixQ.jpeg" width="400">
+<img src="https://i.imgur.com/83c5Tkw.jpeg" width="400">
 
 * Added a vending machine to help survivors return back over the drop.
 * Added kiosks by the escalator leading to the end saferoom.
@@ -80,7 +80,7 @@
 ### End Saferoom Route Reword
 * The path survivors must take to reach the end saferoom has been extended, forcing them to loop around the middle floor to reach the escalator.
 * The small gap in the fences to the at the start has been blocked.
-* Added a kiosk along the new route for spawns.
-<img src="https://i.imgur.com/hLlRig1.jpeg" width="400">
+* Added kiosks along the new route for spawns.
+<img src="https://i.imgur.com/NAh9NCi.jpeg" width="400">
 
 <hr>
