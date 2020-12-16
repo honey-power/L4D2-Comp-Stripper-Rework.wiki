@@ -51,7 +51,7 @@
 
 ### Nuisance & Quality of Life Changes
 * Removed a glass panel that was inside another glass panel.
-> **Developer Note:** This appears to be left over content from when the map had a different, more dark aesthetic.
+> **Fun Fact:** This appears to be left over/cut content from when the map had a different, more dark aesthetic.
 
 ### Props
 * Added covers to various fences around the map.
