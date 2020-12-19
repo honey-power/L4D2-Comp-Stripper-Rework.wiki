@@ -1,3 +1,6 @@
+[<- (Previous) GitHub Guide](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/GitHub-Guide) |
+ [Ladder Modification (Next) ->](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Ladder-Modification)
+
 ## Bitwise Operations and Spawnflags
 A bitwise operation operates on a `bit string` at the level of individual bits. The `spawnflags` property of an entity uses a bit string value to determine which flags are on and off. Each `flag` has a unique value that when enabled increases the spawnflags value by a set amount. An understanding of how binary and bits work is helpful for understanding this concept, however it can be shown by example.
 
