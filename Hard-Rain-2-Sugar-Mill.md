@@ -91,6 +91,7 @@
 ### Particles and Visual Effects
 
 ### Clips
+* Removed Valve's clips in the grinder area that prevented players from jumping in some places.
 
 ### Triggers
 
