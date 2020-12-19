@@ -73,19 +73,30 @@
 
 ### Props
 * Added a tree near the collapsed fence by the burger tank.
+<img src="https://i.imgur.com/IqeFKJH.jpg" width="400">
+
 * Added hedges by the boat near the playground.
 * Extended the garage shack next to the ladder for spawns.
+<img src="https://i.imgur.com/zZq293z.jpeg" width="400">
+
 * Added a fence to the house by the playground, near the alarm cars.
 * Added some plywood, boxes, and breakable planks to the upper floor of the burned building by the playground.
+<img src="https://i.imgur.com/FwzUfTC.jpeg" width="400">
+
 * Added some additional fences behind the treehouse.
+<img src="https://i.imgur.com/kaRcidY.jpeg" width="400">
+
 > **Developer Note:** Players that jump over the fence from the treehouse still have to go around to the usual area instead safely making it to the open.
 * Extended the green fence by the garage sale.
+<img src="https://i.imgur.com/L3c51K5.jpeg" width="400">
+
 > **Developer Note:** This adds some additonal spawns and prevents survivors from sticking too closely to the fence to avoid the more dangerous hits here.
 * Added a chimney on the garage sale house.
 * Added a log pile by the blue SUV.
 * Extended the white fence by the blue SUV.
 * Added a pickup truck by the sugarmill saferoom.
 * Added some boxes in the boat garage by the sugarmill saferoom.
+<img src="https://i.imgur.com/mYbU8e5.jpeg" width="400">
 
 ### Ladder Attack Nerf
 
@@ -104,13 +115,22 @@
 * Added an infected ladder to get on the awning by the playground saferoom.
 * Added an infected ladder to get on the playground saferoom by the crashed cars.
 * Added an infected ladder to get on the back of the boat garage building, by the sugarmill saferoom.
+<img src="https://i.imgur.com/4kiLBi8.jpeg" width="400">
+
 * Replaced the ladders on the green dumpster with more reliable ones.
 
 ### Playground Route Rework
 * Added hedges by the alarm car side, preventing players from quickly cutting through the playground.
+<img src="https://i.imgur.com/OrmLX6j.jpeg" width="400">
+
 * Blocked going through the front door into the tall house by the playground.
+<img src="https://i.imgur.com/a4Bm48C.jpg" width="400">
+
 * Added fences to block both of the paths around the tall house.
 * Added an SUV to jump over the new fence closest to the playground.
+<img src="https://i.imgur.com/0D3cZtn.jpg" width="400">
+<img src="https://i.imgur.com/bFRrxH4.jpg" width="400">
+
 > **Developer Note:** This is **not** a one way drop, survivors can jump over the SUV, then go into the house and up the stairs to get to the balcony and back to the playground.
 * Added an SMG spawn in the tall house, by the blocked door.
 * Removed the 2 doors by the balcony in the tall house that can get in the way when trying to drop.
