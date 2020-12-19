@@ -1,1 +1,2 @@
-A
+[<- (Previous) Contribution Style Guide](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Contribution-Style-Guide) |
+ [GitHud Guide (Next) ->](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/GitHub-Guide)
