@@ -234,7 +234,8 @@ The brushes created with this technique are not actually "cloned", they are new 
 This method is useful as it allows brushes with a visible texture or any special requirements (e.g. ladder entities) to be created, the brushes can be rotated, and the brushes can be unique shapes that cannot be created with only cubes. The limitation is that the desired brush shape must exist somewhere on the map, its shape and appearance cannot be modified, and some brush entities cannot be used as a clone source.
 
 Cloned ladders have some additional complications, methods for cloning ladders will be covered **[here](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Ladder-Modification)**.
-* First, the brush entity you want to clone must be located, either in-game or in Hammer, then you must find the entity in the stripper dump for that map. The property you need from the entity is the `model`, for example:
+
+First, the brush entity you want to clone must be located, either in-game or in Hammer, then you must find the entity in the stripper dump for that map. The property you need from the entity is the `model`, for example:
 ```c#
 {
 "model" "*3"
@@ -243,7 +244,8 @@ Cloned ladders have some additional complications, methods for cloning ladders w
 "hammerid" "5384"
 }
 ```
-* This `model` property is the `brush model` for that entity, which is created as a pre-cached model when the map is compiled. We can use this in an entity we create like this:
+
+This `model` property is the `brush model` for that entity, which is created as a pre-cached model when the map is compiled. We can use this in an entity we create like this:
 ```c#
 add:
 {
