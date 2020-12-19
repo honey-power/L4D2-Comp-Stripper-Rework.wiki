@@ -89,7 +89,7 @@
 > **Developer Note:** These fire triggers did far more damage than any other fire on this map. The damage was changed to reduce the chance of incapping a survivor here resulting a guarrenteed kill, but still keeping it dangerous.
 * Infected will no longer be killed by going near the glass above the end saferoom area.
 
-### Infected Ladders
+### Ladders
 
 <hr>
 
