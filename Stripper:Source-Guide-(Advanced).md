@@ -206,8 +206,9 @@ More information can be found **[here](https://developer.valvesoftware.com/wiki/
 Stripper can be applied as a solution to many of the issues that L4D2's maps create for competitive play. While many small fixes and improvements are simple; using a env_physics_blocker to block an exploit, or changing a single property of an entity for example, there are more complicated problems that require some less obvious methods to solve them.
 
 ### Creating Custom Brushes
-    * It is possible to create brand new brushes, such as trigger volumes and func_brush entities. Though this technique is not without its limitations: not all created brush entity types work, brushes cannot be rotated, textures cannot be added, and collision with solid brushes causes noticable "screen lag`.
-    * To create a custom brush, a `logic_auto` entity along with the desired brush entity must be created with the following properties:
+It is possible to create brand new brushes, such as trigger volumes and func_brush entities. Though this technique is not without its limitations: not all created brush entity types work, brushes cannot be rotated, textures cannot be added, and collision with solid brushes causes noticable "screen lag`.
+
+To create a custom brush, a `logic_auto` entity along with the desired brush entity must be created with the following properties:
 ```c#
 add:
 {
@@ -222,9 +223,10 @@ add:
 	"targetname" "[brush name]"
 }
 ```
-* The `logic_auto` will fire the `AddOutput` outputs when the map loads, by specifying the `mins` and `maxs` in exactly the same way we do for `env_physics_blocker` entities, we can create a box of the desired size for brush entity. The `solid` property is required for the brush to function, as it defines the collision checking method used (2 = **[bounding box collsion](https://developer.valvesoftware.com/wiki/Bounding_box)**).
-    * From here, any additional properties the entity uses can be specified, for example `trigger_teleport` could specify a teleport destination and an input for teleporting players that touch it.
-    * If the brush is not behaving as expected, make sure to specify the `spawnflags` property, as not all brushes have sensible defaults. If certain properties are not functioning at all, they may need to be specified through an `AddOutput` method.
+The `logic_auto` will fire the `AddOutput` outputs when the map loads, by specifying the `mins` and `maxs` in exactly the same way we do for `env_physics_blocker` entities, we can create a box of the desired size for brush entity. The `solid` property is required for the brush to function, as it defines the collision checking method used (2 = **[bounding box collsion](https://developer.valvesoftware.com/wiki/Bounding_box)**).
+
+From here, any additional properties the entity uses can be specified, for example `trigger_teleport` could specify a teleport destination and an input for teleporting players that touch it.
+If the brush is not behaving as expected, make sure to specify the `spawnflags` property, as not all brushes have sensible defaults. If certain properties are not functioning at all, they may need to be specified through an `AddOutput` method.
 
 ### Cloning Brush Entities
 The brushes created with this technique are not actually "cloned", they are new entities that use the **brush model** of an existing brush entity, which can give the appearance of cloning. This technique is most commonly used for creating new ladders, as the custom brush method above does not work for ladders.
@@ -256,8 +258,10 @@ add:
 }
 ```
 Here we've create a new trigger of a different type, in the position specified by the origin, using the brush model from the other entity. The other properties are an example of how this brush could be used (this example is a trigger to remove a blocker on the coaster).
-* It's important to note that the `origin` is **NOT** always the center point of the actual brush model, the origin of some brush entities is a separately defined property, some brushes will be offset from the origin. For our cloned brushes, we cannot modify this offset, the model will be the same distance away from the origin we specify as the original brush was from its origin. The origin is represented as a blue sphere when the brush is selected in Hammer.
-* Brushes cloned from entities with the trigger texture should be viewable by using the command `showtriggers_toggle`.
+
+It's important to note that the `origin` is **NOT** always the center point of the actual brush model, the origin of some brush entities is a separately defined property, some brushes will be offset from the origin. For our cloned brushes, we cannot modify this offset, the model will be the same distance away from the origin we specify as the original brush was from its origin. The origin is represented as a blue sphere when the brush is selected in Hammer.
+
+Brushes cloned from entities with the trigger texture should be viewable by using the command `showtriggers_toggle`.
 
 ### Rendermode Property
 The rendermode property of `prop_` entities can be used to change how the model is rendered. Most notably, props can be made invisible, which was a previous method of blocking line of sight.
