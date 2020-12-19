@@ -110,7 +110,7 @@
 * Blocked going through the front door into the tall house by the playground.
 * Added fences to block both of the paths around the tall house.
 * Added an SUV to jump over the new fence closest to the playground.
-> **Developer Note:** This is **not** a one way drop, survivors can jump over the SUV then go into the house and up the stairs to get back to the playground.
+> **Developer Note:** This is **not** a one way drop, survivors can jump over the SUV, then go into the house and up the stairs to get back to the playground.
 * Added an SMG spawn in the tall house, by the blocked door.
 * Removed the 2 doors by the balcony in the tall house that can get in the way when trying to drop.
 * Added infected ladders to the new hedges and fences.
