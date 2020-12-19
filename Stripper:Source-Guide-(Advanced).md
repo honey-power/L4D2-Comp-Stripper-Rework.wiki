@@ -198,3 +198,33 @@ add:
 * The `logic_auto` will fire the `AddOutput` outputs when the map loads, by specifying the `mins` and `maxs` in exactly the same way we do for `env_physics_blocker` entities, we can create a box of the desired size for brush entity. The `solid` property is required for the brush to function, as it defines the collision checking method used (2 = **[bounding box collsion](https://developer.valvesoftware.com/wiki/Bounding_box)**).
     * From here, any additional properties the entity uses can be specified, for example `trigger_teleport` could specify a teleport destination and an input for teleporting players that touch it.
     * If the brush is not behaving as expected, make sure to specify the `spawnflags` property, as not all brushes have sensible defaults. If certain properties are not functioning at all, they may need to be specified through an `AddOutput` method.
+
+* Cloning brush entities
+    * The brushes created with this technique are not actually "cloned", they are new entities that use the **brush model** of an existing brush entity, which can give the appearance of cloning. This technique is most commonly used for creating new ladders, as the custom brush method above does not work for ladders.
+    * This method is useful as it allows brushes with a visible texture or any special requirements (e.g. ladder entities) to be created, the brushes can be rotated, and the brushes can be unique shapes that cannot be created with only cubes. The limitation is that the desired brush shape must exist somewhere on the map, its shape and appearance cannot be modified, and some brush entities cannot be used as a clone source.
+    * Cloned ladders have some additional complications, methods for cloning ladders will be covered **[here](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Ladder-Modification)**.
+* First, the brush entity you want to clone must be located, either in-game or in Hammer, then you must find the entity in the stripper dump for that map. The property you need from the entity is the `model`, for example:
+```c#
+{
+"model" "*3"
+"origin" "-4064 7114.5 352.75"
+"classname" "trigger_multiple"
+"hammerid" "5384"
+}
+```
+* This `model` property is the `brush model` for that entity, which is created as a pre-cached model when the map is compiled. We can use this in an entity we create like this:
+```c#
+add:
+{
+	"classname" "trigger_once"
+	"origin" "-2974 1708 385"
+	"model" "*3"
+	"StartDisabled" "0"
+	"spawnflags" "1"
+	"filtername" "survivor_filter"
+	"targetname" "coaster_button_block_trigger"
+	"OnStartTouch" "coaster_button_block,Kill,,0,-1"
+}
+```
+* Here we've create a new trigger of a different type, in the position specified by the origin, using the brush model from the other entity. The other properties are an example of how this brush could be used (this example is a trigger to remove a blocker on the coaster).
+    * It's important to note that the `origin` is **NOT** always the center point of the actual brush model, the origin of some brush entities is a separately defined property, some brushes will be offset from the origin. For our cloned brushes, we cannot modify this offset, the model will be the same distance away from the origin we specify as the original brush was from its origin. The origin is represented as a blue sphere when the brush is selected in Hammer.
