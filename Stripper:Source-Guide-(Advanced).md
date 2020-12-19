@@ -29,14 +29,18 @@ It can also be useful to look in Stripper dumps for the properties of specific e
 ### classname
 Type of entity that the object is, examples include: `func_brush`, `prop_dynamic`, `env_physics_blocker`
 
-* `targetname` - Name of the entity, it is not required for the entity to exist, but must be present for the entity to be used in the Input/Output system. targetname does not have to be unique, and can be shared by other entities.\
+### targetname
+Name of the entity, it is not required for the entity to exist, but must be present for the entity to be used in the Input/Output system. targetname does not have to be unique, and can be shared by other entities.\
 More info on targetname can be found **[here](https://developer.valvesoftware.com/wiki/Targetname)**.
 
-* `parentname` - Name of the entity's **[parent](https://developer.valvesoftware.com/wiki/Entity_Hierarchy_(parenting))**. The `parentname` should be the `targetname` of the desired parent entity. A `parented` object is called a `child`. The entity is attached to the parent entity and moves with it relative to its origin. If the parent is `killed` (removed from the game), the child entity is killed too.
+### parentname
+Name of the entity's **[parent](https://developer.valvesoftware.com/wiki/Entity_Hierarchy_(parenting))**. The `parentname` should be the `targetname` of the desired parent entity. A `parented` object is called a `child`. The entity is attached to the parent entity and moves with it relative to its origin. If the parent is `killed` (removed from the game), the child entity is killed too.
 
-* `hammerid` - Unique ID of each entity. This is selected on creation (when the map is compiled) and cannot be changed or manually selected, and is not exposed directly in-game or in Hammer. It is most often used for selecting entities without a unique targetname. Entities added after map compile time do not have a hammerid.
+### hammerid
+Unique ID of each entity. This is selected on creation (when the map is compiled) and cannot be changed or manually selected, and is not exposed directly in-game or in Hammer. It is most often used for selecting entities without a unique targetname. Entities added after map compile time do not have a hammerid.
 
-* `origin` - Cardinal position of the entity on the map. Coordinates are separated by a single space in the format:
+### origin
+Cardinal position of the entity on the map. Coordinates are separated by a single space in the format:
 ```c
 "origin" "X Y Z"
 // X = East  / West  axis
@@ -45,7 +49,8 @@ More info on targetname can be found **[here](https://developer.valvesoftware.co
 ```
 More info can be found **[here](https://developer.valvesoftware.com/wiki/Coordinates)**.
 
-* `angles` - Rotation of the entity about its origin. Angles are separated by a single space in the format:
+### angles
+Rotation of the entity about its origin. Angles are separated by a single space in the format:
 ```c
 "angles" "Y Z X"
 // OR
@@ -62,15 +67,25 @@ Confusingly, none of these align with the coordinates in the origin and are list
 A rotation in the 2D views in Hammer will change the angle along the axis of the plane that is not represented in that 2D view (e.g. X/Y view rotates the Z-axis).\
 More info can be found **[here](https://developer.valvesoftware.com/wiki/QAngle)**, and useful diagrams **[here](https://en.wikipedia.org/wiki/Aircraft_principal_axes)**.
 
-* `spawnflags` - The value of `spawnflags` is a number that represents which flags are enabled, flags set an entity's properties on creation. Each entity has a set of **[boolean](https://en.wikipedia.org/wiki/Boolean_data_type)** spawnflags, enabling one of the flags increases the value of the spawnflags property by a unique amount. This is known as a **[bitwise](https://en.wikipedia.org/wiki/Bitwise_operation)** operation. The value each flag is represented by can be found on the **[wiki](https://developer.valvesoftware.com/wiki/Category:Left_4_Dead_2_Entities)** or by setting the desired flags in Hammer and comparing the values.
+### spawnflags
+The value of `spawnflags` is a number that represents which flags are enabled, flags set an entity's properties on creation. Each entity has a set of **[boolean](https://en.wikipedia.org/wiki/Boolean_data_type)** spawnflags, enabling one of the flags increases the value of the spawnflags property by a unique amount. This is known as a **[bitwise](https://en.wikipedia.org/wiki/Bitwise_operation)** operation. The value each flag is represented by can be found on the **[wiki](https://developer.valvesoftware.com/wiki/Category:Left_4_Dead_2_Entities)** or by setting the desired flags in Hammer and comparing the values.
 
 Bitwise operations are better understood by demonstration, if you want more explaination then see **[this wiki page](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Understanding-Bitwise-Operations-and-Spawnflags)** to understand how it works and how to apply it to spawnflags.
 
-* `model` - Model has two distinctly different values. One is the file path of a model, used to select the model for a `prop_` entity. The second is a precached `brush model` for brush entities (e.g. `trigger_once`), this is an `*` followed by a number (e.g. `*51`)
-* `solid` - Sets the collision type of props, `6` for VPhysics collision (default), `2` for bounding box collsion (it is never recommended to use this), and `0` for no collision.
-* `StartDisabled` - Determines if the entity exists in the map when it loads, can be used for props that only need to exist after a sequence is triggered.
-* `disableshadows` - Controls visibility of shadows on props. Shadows on dynamic props look very bad and stand out very clearly, so they should be disabled.
-* `rendercolor` - Sets the RGB color value for props.
+### model
+Model has two distinctly different values. One is the file path of a model, used to select the model for a `prop_` entity. The second is a precached `brush model` for brush entities (e.g. `trigger_once`), this is an `*` followed by a number (e.g. `*51`)
+
+### solid
+Sets the collision type of props, `6` for VPhysics collision (default), `2` for bounding box collsion (it is never recommended to use this), and `0` for no collision.
+
+### StartDisabled
+Determines if the entity exists in the map when it loads, can be used for props that only need to exist after a sequence is triggered.
+
+### disableshadows
+Controls visibility of shadows on props. Shadows on dynamic props look very bad and stand out very clearly, so they should be disabled.
+
+### rendercolor
+Sets the RGB color value for props.
 
 
 ## Entity Inputs & Outputs
@@ -125,7 +140,8 @@ add:
 ## Useful Entities
 Generally only a handful of entity types are used when making changes for Stripper configs. You can find the set of standard entities and parameters used in this rework **[here](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/blob/master/_Templates/entity_template.cfg)**, and you can find more entities on the **[Valve Developer Wiki](https://developer.valvesoftware.com/wiki/Category:Left_4_Dead_2_Entities)**.
 
-* `env_physics_blocker` - Blocks player movement using a VPhysics box, completely replacing `env_player_blocker`. The `mins` and `maxs` parameters determine the negative and positive dimensions of the box from the origin. The `BlockType` parameter determines which types of players or entities to block:
+### env_physics_blocker
+Blocks player movement using a VPhysics box, completely replacing `env_player_blocker`. The `mins` and `maxs` parameters determine the negative and positive dimensions of the box from the origin. The `BlockType` parameter determines which types of players or entities to block:
 ```c
 0 = Everyone (Players)
 1 = Survivors
@@ -136,18 +152,23 @@ Generally only a handful of entity types are used when making changes for Stripp
 Physics blockers can also be rotated like any prop by specifying the `angles` paramater. This requires 2 additional parameters to be added: `boxmins` and `boxmaxs`, their values should be the same as mins and maxs.<br>
 Instructions on how to view physics blockers can be in-game can be found **[here](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework#official-map-updates)**.
 
-* `prop_dynamic` - Adds new props to the map. The `model` parameter determines the model of the entity. Dynamic props do not behave *exactly* the same as static props, but they are the best entity available for adding new props.
+### prop_dynamic` - Adds new props to the map. The `model` parameter determines the model of the entity. Dynamic props do not behave *exactly* the same as static props, but they are the best entity available for adding new props.
 
-* `prop_physics` - Adds new physics props to the map, primarily used for adding hittables. Does not require any different parameters from dynamic props to function correctly.
+### prop_physics
+Adds new physics props to the map, primarily used for adding hittables. Does not require any different parameters from dynamic props to function correctly.
 
-* `weapon_ammo_spawn` - Adds new ammo piles to the map. Setting the `spawnflags` parameter to `2` ensures that the ammo pile always spawns.
+### weapon_ammo_spawn
+Adds new ammo piles to the map. Setting the `spawnflags` parameter to `2` ensures that the ammo pile always spawns.
 
-* `weapon_spawn` - Adds new weapon spawns to the map. The `weapon_selection` parameter is used to determine the types of weapons it can spawn, the values of which can be found **[here](https://developer.valvesoftware.com/wiki/Weapon_spawn)**. Setting `spawnflags` to `2` and `spawn_without_director` to `1` ensures that the weapon always spawns.<br>
+### weapon_spawn
+Adds new weapon spawns to the map. The `weapon_selection` parameter is used to determine the types of weapons it can spawn, the values of which can be found **[here](https://developer.valvesoftware.com/wiki/Weapon_spawn)**. Setting `spawnflags` to `2` and `spawn_without_director` to `1` ensures that the weapon always spawns.<br>
 Single pickup weapons can be added using the classnames found **[here](https://developer.valvesoftware.com/wiki/List_of_L4D2_Entities#Unlisted)**.
 
-* `weapon_melee_spawn` - Adds new melee weapons to the map, same as weapon_spawn except `melee_weapon` determines the types of weapons it can spawn, the values of which can be found **[here](https://developer.valvesoftware.com/wiki/Weapon_melee_spawn)**.
+### weapon_melee_spawn
+Adds new melee weapons to the map, same as weapon_spawn except `melee_weapon` determines the types of weapons it can spawn, the values of which can be found **[here](https://developer.valvesoftware.com/wiki/Weapon_melee_spawn)**.
 
-* `weapon_item_spawn` - Adds new item spawns to the map. `spawnflags` value of `2` means the item will always spawn, `8` means the item is infinite. The `itemX` paramerers determine which types of item could potentially spawn:
+### weapon_item_spawn
+Adds new item spawns to the map. `spawnflags` value of `2` means the item will always spawn, `8` means the item is infinite. The `itemX` paramerers determine which types of item could potentially spawn:
 ```c
 item1 = Ammo Pile
 item2 = First Aid Kit
@@ -166,20 +187,24 @@ item18 = M60
 ```
 Alternatively, `weapon_pain_pills_spawn` can be used to just add pill spawns.
 
-* `func_simpleladder` - Creates a new ladder entity on the map, however the ladder must be "cloned" from an existing ladder to function correctly. More information can be found **[here](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Ladder-Modification)**.
+### func_simpleladder
+Creates a new ladder entity on the map, however the ladder must be "cloned" from an existing ladder to function correctly. More information can be found **[here](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Ladder-Modification)**.
 
-* `logic_auto` - Fires outputs when a map loads, instead of waiting for inputs like other entities.
+### logic_auto
+Fires outputs when a map loads, instead of waiting for inputs like other entities.
 
-* `logic_relay` - Used to fire many outputs from just one input, useful to organize more complicated events or fire outputs for entities with many instances in the map.
+### logic_relay
+Used to fire many outputs from just one input, useful to organize more complicated events or fire outputs for entities with many instances in the map.
 
-* `func_brush` - A generic brush entity with various features. While new func_brush entities can be created, textures cannot be added to created brushes. However cloned brushes will retain their textures. func_brush entities can have different solidity per team, can be moved, broken, enabled or disabled. They also can be used to invisibily block line of sight and allow non-solid entities to be solid.<br>
+### func_brush
+A generic brush entity with various features. While new func_brush entities can be created, textures cannot be added to created brushes. However cloned brushes will retain their textures. func_brush entities can have different solidity per team, can be moved, broken, enabled or disabled. They also can be used to invisibily block line of sight and allow non-solid entities to be solid.<br>
 More information can be found **[here](https://developer.valvesoftware.com/wiki/Func_brush)**.
 
 
 ## Useful Methods
 Stripper can be applied as a solution to many of the issues that L4D2's maps create for competitive play. While many small fixes and improvements are simple; using a env_physics_blocker to block an exploit, or changing a single property of an entity for example, there are more complicated problems that require some less obvious methods to solve them.
 
-### Creating custom brushes
+### Creating Custom Brushes
     * It is possible to create brand new brushes, such as trigger volumes and func_brush entities. Though this technique is not without its limitations: not all created brush entity types work, brushes cannot be rotated, textures cannot be added, and collision with solid brushes causes noticable "screen lag`.
     * To create a custom brush, a `logic_auto` entity along with the desired brush entity must be created with the following properties:
 ```c#
@@ -200,10 +225,12 @@ add:
     * From here, any additional properties the entity uses can be specified, for example `trigger_teleport` could specify a teleport destination and an input for teleporting players that touch it.
     * If the brush is not behaving as expected, make sure to specify the `spawnflags` property, as not all brushes have sensible defaults. If certain properties are not functioning at all, they may need to be specified through an `AddOutput` method.
 
-### Cloning brush entities
-    * The brushes created with this technique are not actually "cloned", they are new entities that use the **brush model** of an existing brush entity, which can give the appearance of cloning. This technique is most commonly used for creating new ladders, as the custom brush method above does not work for ladders.
-    * This method is useful as it allows brushes with a visible texture or any special requirements (e.g. ladder entities) to be created, the brushes can be rotated, and the brushes can be unique shapes that cannot be created with only cubes. The limitation is that the desired brush shape must exist somewhere on the map, its shape and appearance cannot be modified, and some brush entities cannot be used as a clone source.
-    * Cloned ladders have some additional complications, methods for cloning ladders will be covered **[here](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Ladder-Modification)**.
+### Cloning Brush Entities
+The brushes created with this technique are not actually "cloned", they are new entities that use the **brush model** of an existing brush entity, which can give the appearance of cloning. This technique is most commonly used for creating new ladders, as the custom brush method above does not work for ladders.
+
+This method is useful as it allows brushes with a visible texture or any special requirements (e.g. ladder entities) to be created, the brushes can be rotated, and the brushes can be unique shapes that cannot be created with only cubes. The limitation is that the desired brush shape must exist somewhere on the map, its shape and appearance cannot be modified, and some brush entities cannot be used as a clone source.
+
+Cloned ladders have some additional complications, methods for cloning ladders will be covered **[here](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Ladder-Modification)**.
 * First, the brush entity you want to clone must be located, either in-game or in Hammer, then you must find the entity in the stripper dump for that map. The property you need from the entity is the `model`, for example:
 ```c#
 {
@@ -227,6 +254,11 @@ add:
 	"OnStartTouch" "coaster_button_block,Kill,,0,-1"
 }
 ```
-* Here we've create a new trigger of a different type, in the position specified by the origin, using the brush model from the other entity. The other properties are an example of how this brush could be used (this example is a trigger to remove a blocker on the coaster).
-    * It's important to note that the `origin` is **NOT** always the center point of the actual brush model, the origin of some brush entities is a separately defined property, some brushes will be offset from the origin. For our cloned brushes, we cannot modify this offset, the model will be the same distance away from the origin we specify as the original brush was from its origin. The origin is represented as a blue sphere when the brush is selected in Hammer.
-    * Brushes cloned from entities with the trigger texture should be viewable by using the command `showtriggers_toggle`.
+Here we've create a new trigger of a different type, in the position specified by the origin, using the brush model from the other entity. The other properties are an example of how this brush could be used (this example is a trigger to remove a blocker on the coaster).
+* It's important to note that the `origin` is **NOT** always the center point of the actual brush model, the origin of some brush entities is a separately defined property, some brushes will be offset from the origin. For our cloned brushes, we cannot modify this offset, the model will be the same distance away from the origin we specify as the original brush was from its origin. The origin is represented as a blue sphere when the brush is selected in Hammer.
+* Brushes cloned from entities with the trigger texture should be viewable by using the command `showtriggers_toggle`.
+
+### Rendermode Property
+The rendermode property of `prop_` entities can be used to change how the model is rendered. Most notably, props can be made invisible, which was a previous method of blocking line of sight.
+
+### Model Glows / Outline
