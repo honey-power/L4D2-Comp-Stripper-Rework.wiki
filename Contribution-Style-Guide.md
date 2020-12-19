@@ -1,1 +1,2 @@
-A
+[<- (Previous) Additional Tools Guide](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Additional-Tools-Guide/) |
+ [Design Principles & Goals (Next) ->](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Design-Principles-&-Goals)
