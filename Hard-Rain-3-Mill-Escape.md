@@ -93,6 +93,7 @@
 ### Particles and Visual Effects
 
 ### Clips
+* Blocked some exploits from map 2 that Valve neglected to block on map 3.
 
 ### Triggers
 
