@@ -1,7 +1,5 @@
 > **Developer Note:** There are no longer any inconsistencies between changes made to the daytime maps and the return maps, no more magically appearing fences, or exploits blocked in one version but not the other.
 
-`<img src="image" width="400">`
-
 ### Distance Points
 **Vanilla:** 500  
 **Zonemod 1.9.9:** 500  
