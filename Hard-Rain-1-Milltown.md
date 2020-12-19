@@ -110,6 +110,8 @@
 ### Ladders
 * Added an infected ladder to prevent players getting perma-stuck in the green dumpster by the burger tank.
 * Added an infected ladder to get on the taller building by the burger tank from behind the fences near the docks.
+<img src="https://i.imgur.com/ddJaIKj.jpeg" width="400">
+
 * Added an infected ladder to get on the awning by the playground saferoom.
 * Added an infected ladder to get on the playground saferoom by the crashed cars.
 * Added an infected ladder to get on the back of the boat garage building, by the sugarmill saferoom.
