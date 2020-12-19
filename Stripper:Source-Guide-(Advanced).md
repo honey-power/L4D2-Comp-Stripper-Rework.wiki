@@ -53,8 +53,8 @@ Y / Pitch = +Down  / -Up    (Y-axis rotation)
 Z / Yaw   = +Left  / -Right (Z-axis rotation)
 X / Roll  = +Right / -Left  (X-axis rotation)
 ```
-![](https://i.imgur.com/qAdkFs5.gif)
 ![](https://i.imgur.com/Ws5haSd.gif)
+![](https://i.imgur.com/qAdkFs5.gif)
 ![](https://i.imgur.com/A1I7Qgs.gif)
 
 Confusingly, none of these align with the coordinates in the origin and are listed as `Y Z X` in Hammer, as such it may require some experimentation to get the exact angles desired. However, copying the angle directly from the entity properties in Hammer **WILL** be correct.\
