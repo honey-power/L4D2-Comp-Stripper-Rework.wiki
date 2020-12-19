@@ -9,7 +9,10 @@
 **Vanilla:** N/A  
 **Zonemod 1.9.9:** 20% - 35%  
 **Rework:** 30% - 36%  
-* Ban range starts as survivors approach the platform by the elevator, and ends shortly after leaving the elevator.
+<img src="https://i.imgur.com/xIlV5s0.jpeg" width="400">
+<img src="https://i.imgur.com/niUQzDl.jpeg" width="400">
+
+* Ban range starts as survivors approach the elevator, and ends shortly after exiting the elevator.
     * Zonemod's ban range caused tanks to never spawn before the elevator due to never allowing tanks before 20%.
 
 ### Event Horde Limit
