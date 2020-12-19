@@ -21,7 +21,9 @@
 
 ### Director & Event Modification
 * A pre-event tank now spawns once the survivors reach the collapsed fence (before dropping).
-    * The tank spawns by the docks.
+    * The tank is spawned by the docks, giving the survivors some time to prepare but not allowing them to rush to burger tank.
+<img src="https://i.imgur.com/1Y9hekg.jpeg" width="400">
+
 * Every alarm car is active.
 
 ### Saferoom Items
@@ -50,6 +52,7 @@
 
 ### Props
 * Added a tree near the collapsed fence by the burger tank.
+<img src="https://i.imgur.com/fH9L9AB.jpeg" width="400">
 
 ### Ladder Attack Nerf
 
@@ -66,4 +69,6 @@
 ### Ladders
 * Added an infected ladder to prevent players getting perma-stuck in the green dumpster by the burger tank.
 * Added an infected ladder to get on the taller building by the burger tank from behind the fences near the docks.
+<img src="https://i.imgur.com/LBMmaHX.jpg" width="400">
+
 * Added an infected ladder to get on the awning by the playground saferoom.
