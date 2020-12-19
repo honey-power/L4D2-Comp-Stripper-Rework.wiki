@@ -94,7 +94,7 @@ Additionally, coaster tanks are now blocked which removes much of the purpose of
 ### Triggers
 * Remove collision, damage, and push triggers from the coaster cars.
 
-### Infected Ladders
+### Ladders
 * Fixed an unusable ladder on the building by the 2nd coaster ramp.
 * Added an infected ladder to get on the shipping container outside the tunnel of love.
 * Added an infected ladder to prevent players from getting permanently stuck behind a building by the coaster.
