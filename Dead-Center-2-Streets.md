@@ -103,7 +103,7 @@ Blocked a stuck spot on top of the saferoom photocopier.
 ### Triggers
 * Removed an "ambush" trigger before the walkway to the gun store that caused the director to only spawn chargers.
 
-### Infected Ladders
+### Ladders
 * Added a ladder to prevent infected from getting stuck behind the barricade at the back of the street near the start.
 * Added a ladder to get over the hedges from the side at the bottom of the ramp near the start.
 <img src="https://i.imgur.com/5xXXcta.jpeg" width="400">
