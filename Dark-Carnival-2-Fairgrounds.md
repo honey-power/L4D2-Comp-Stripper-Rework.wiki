@@ -143,7 +143,7 @@
 ### Triggers
 * Removed the trigger that prevented survivors from taking fall damage on the slide.
 
-### Infected Ladders
+### Ladders
 * Added an infected ladder on the other side of the wall by the game buildings.
 * Added infected ladders to prevent infected being stuck out of bounds around the Peanut Gallery area.
 * Added infected ladders to the various shelves in the warehouse.
