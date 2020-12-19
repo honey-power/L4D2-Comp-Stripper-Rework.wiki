@@ -82,6 +82,7 @@
 * Extended the green fence by the garage sale.
 > **Developer Note:** This adds some additonal spawns and prevents survivors from sticking too closely to the fence to avoid the more dangerous hits here.
 * Added a chimney on the garage sale house.
+* Added a log pile by the blue SUV.
 * Extended the white fence by the blue SUV.
 * Added a pickup truck by the sugarmill saferoom.
 * Added some boxes in the boat garage by the sugarmill saferoom.
