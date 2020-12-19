@@ -228,3 +228,4 @@ add:
 ```
 * Here we've create a new trigger of a different type, in the position specified by the origin, using the brush model from the other entity. The other properties are an example of how this brush could be used (this example is a trigger to remove a blocker on the coaster).
     * It's important to note that the `origin` is **NOT** always the center point of the actual brush model, the origin of some brush entities is a separately defined property, some brushes will be offset from the origin. For our cloned brushes, we cannot modify this offset, the model will be the same distance away from the origin we specify as the original brush was from its origin. The origin is represented as a blue sphere when the brush is selected in Hammer.
+    * Brushes cloned from entities with the trigger texture should be viewable by using the command `showtriggers_toggle`.
