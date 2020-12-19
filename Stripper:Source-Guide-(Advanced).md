@@ -171,5 +171,28 @@ Alternatively, `weapon_pain_pills_spawn` can be used to just add pill spawns.
 
 * `logic_relay` - Used to fire many outputs from just one input, useful to organize more complicated events or fire outputs for entities with many instances in the map.
 
-* `func_brush` - A generic brush entity with various features. While new func_brush entities can be created, textures cannot be added to created brushes. However cloned brushes will retain their textures. func_brush entities can have different solidity per team, can be moved, broken, enabled or disabled.<br>
+* `func_brush` - A generic brush entity with various features. While new func_brush entities can be created, textures cannot be added to created brushes. However cloned brushes will retain their textures. func_brush entities can have different solidity per team, can be moved, broken, enabled or disabled. They also can be used to invisibily block line of sight and allow non-solid entities to be solid.<br>
 More information can be found **[here](https://developer.valvesoftware.com/wiki/Func_brush)**.
+
+
+## Useful Methods
+Stripper can be applied as a solution to many of the issues that L4D2's maps create for competitive play. While many small fixes and improvements are simple; using a env_physics_blocker to block an exploit, or changing a single property of an entity for example, there are more complicated problems that require some less obvious methods to solve them.
+
+* Creating custom brushes
+    * It is possible to create brand new brushes, such as trigger volumes and func_brush entities. Though this technique is not without its limitations: not all created brush entity types work, brushes cannot be rotated, textures cannot be added, and collision with solid brushes causes noticable "screen lag`.
+    * To create a custom brush, a `logic_auto` entity along with the desired brush entity must be created with the following properties:
+```c#
+add:
+{
+	"classname" "logic_auto"
+	"OnMapSpawn" "[brush name],AddOutput,mins [-x -y -z],0,-1"
+	"OnMapSpawn" "[brush name],AddOutput,maxs [x y z],0,-1"
+	"OnMapSpawn" "[brush name],AddOutput,solid 2,0,-1"
+}
+{
+	"classname" "[brush type]"
+	"origin" "[x y z]"
+	"targetname" "[brush name]"
+}
+```
+* The `logic_auto` will fire the `AddOutput` outputs when the map loads, by specifying the `mins` and `maxs` in exactly the same way we do for `env_physics_blocker` entities, we can create a box of the desired size for brush entity. The `solid` property is required for the brush to function, as it defines the collision checking method used (2 = **[bounding box collsion](https://developer.valvesoftware.com/wiki/Bounding_box)**).
