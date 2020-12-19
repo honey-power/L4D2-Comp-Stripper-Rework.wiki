@@ -163,8 +163,9 @@ Alternatively, `weapon_pain_pills_spawn` can be used to just add pill spawns.
 
 * `func_simpleladder` - Creates a new ladder entity on the map, however the ladder must be "cloned" from an existing ladder to function correctly. More information can be found **[here](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Ladder-Modification)**.
 
-* `logic_auto`
+* `logic_auto` - Fires outputs when a map loads, instead of waiting for inputs like other entities.
 
-* `logic_relay`
+* `logic_relay` - Used to fire many outputs from just one input, useful to organize more complicated events or fire outputs for entities with many instances in the map.
 
-* `func_brush`
+* `func_brush` - A generic brush entity with various features. While new func_brush entities can be created, textures cannot be added to created brushes. However cloned brushes will retain their textures. func_brush entities can have different solidity per team, can be moved, broken, enabled or disabled.
+More information can be found **[here](https://developer.valvesoftware.com/wiki/Func_brush)**.
