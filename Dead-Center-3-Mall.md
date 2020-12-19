@@ -74,7 +74,7 @@
 
 ### Triggers
 
-### Infected Ladders
+### Ladders
 * Added ladders to climb over some of the added in props.
 
 ### End Saferoom Route Reword
