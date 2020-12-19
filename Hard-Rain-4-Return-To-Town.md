@@ -82,6 +82,7 @@
 ### Map Sounds
 
 ### Particles and Visual Effects
+* Removed the storm effect from the map, which also prevents a glitch where the storm becomes permanently active.
 
 ### Clips
 * Removed the clip on the white fence by the garage sale from the Last Stand update, replaced it with a more precise clip.
@@ -89,19 +90,16 @@
 ### Triggers
 
 ### Infected Ladders
-* Added an infected ladder to prevent players getting perma-stuck in the green dumpster by the burger tank.
-* Added an infected ladder to get on the taller building by the burger tank from behind the fences near the docks.
-* Added an infected ladder to get on the awning by the playground saferoom.
 * Added an infected ladder to get on the playground saferoom by the crashed cars.
 * Added an infected ladder to get on the back of the boat garage building, by the sugarmill saferoom.
 * Replaced the ladders on the green dumpster with more reliable ones.
 
 ### Playground Route Rework
 * Added hedges by the alarm car side, preventing players from quickly cutting through the playground.
-* Blocked going through the front door into the tall house by the playground.
+* Blocked going through the front door out of the tall house by the playground, players need to go up the stairs and drop from the balcony.
+> **Developer Note:** This is **not** a one way drop, survivors can jump over the SUV, then go into the house and up the stairs to get to the balcony and back to the playground.
 * Added fences to block both of the paths around the tall house.
 * Added an SUV to jump over the new fence closest to the playground.
-> **Developer Note:** This is **not** a one way drop, survivors can jump over the SUV, then go into the house and up the stairs to get to the balcony and back to the playground.
 * Added an SMG spawn in the tall house, by the blocked door.
 * Removed the 2 doors by the balcony in the tall house that can get in the way when trying to drop.
 * Added infected ladders to the new hedges and fences.
