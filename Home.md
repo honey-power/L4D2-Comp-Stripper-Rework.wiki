@@ -58,6 +58,11 @@ x. **[GitHub Guide](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/G
 4. [Return To Town](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain-4-Return-To-Town)
 5. [Town Escape](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain-5-Town-Escape)
 ### The Parish
+1. [Waterfront](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/The-Parish-1-Waterfront)
+2. [Park](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/The-Parish-2-Park)
+3. [Cemetery](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/The-Parish-3-Cemetery)
+4. [Quarter](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/The-Parish-4-Quarter)
+5. [Bridge](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/The-Parish-5-Bridge)
 ### The Passing
 ### The Sacrifice
 ### No Mercy
