@@ -89,7 +89,7 @@
 
 ### Triggers
 
-### Infected Ladders
+### Ladders
 * Added an infected ladder to get on the playground saferoom by the crashed cars.
 * Added an infected ladder to get on the back of the boat garage building, by the sugarmill saferoom.
 * Replaced the ladders on the green dumpster with more reliable ones.
