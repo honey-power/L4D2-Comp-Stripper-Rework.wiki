@@ -108,7 +108,7 @@
 
 ### Triggers
 
-### Infected Ladders
+### Ladders
 * Added an infected ladder on fence blocking the route at the start.
 * Added an infected ladder on the food cart by the blocked route at the start.
 * Added an infected ladder on the other side of the green fence at the start.
