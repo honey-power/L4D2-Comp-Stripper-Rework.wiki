@@ -49,7 +49,7 @@
 
 ### Triggers
 
-### Infected Ladders
+### Ladders
 
 ### [Map Specific Changes]
 
