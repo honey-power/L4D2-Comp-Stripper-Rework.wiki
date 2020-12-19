@@ -1,4 +1,4 @@
-`> **Developer Note:**`
+> **Developer Note:** No more inconsistencies between changes made to the daytime maps and the return maps, no more magically appearing fences, or exploits blocked in one version but not the other.
 
 `<img src="image" width="400">`
 
