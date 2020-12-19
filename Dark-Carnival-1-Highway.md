@@ -104,7 +104,7 @@
 ### Triggers
 * Removed a trigger before the one way drop that sets some director spawn limits.
 
-### Infected Ladders
+### Ladders
 * Fixed a ladder on a van near the start of the map so players don't get stuck at the top.
 * Added an infected ladder to climb to the motel stairs before the one way drop.
     * Speed climbing as a ghost allows SI to reach the motel roof, but the tank and spawned infected cannot.
