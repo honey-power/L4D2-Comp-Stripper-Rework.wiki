@@ -93,6 +93,7 @@
 ### Particles and Visual Effects
 
 ### Clips
+* Removed Valve's clips in the grinder area that prevented players from jumping in some places.
 * Blocked some exploits from map 2 that Valve neglected to block on map 3.
 
 ### Triggers
