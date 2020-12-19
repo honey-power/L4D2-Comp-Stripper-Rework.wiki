@@ -67,6 +67,8 @@
 * Improved clipping in grinder area, removed Valve's clipping that prevented survivors from jumping in some places.
 * Added additional wire spools by the 2 silos, to indicate a badly placed clip brush that could block players.
 > **Developer Note:** These wire spools **can** be pounced off since they are inside a clip brush.
+<img src="https://i.imgur.com/KarlQEi.jpeg" width="400">
+
 * Added a pipe between a truck and silo to indicate that the gap is too small to fit through.
 * Added clipping on the platform by the elevator so that players don't need to jump to get on it in certain places.
 * Added plywood behind a TLS infected ladder on the gas station roof for visibility.
@@ -74,7 +76,12 @@
 
 ### Props
 * Added a generator and additional porta potty to the construction site.
+<img src="https://i.imgur.com/zN6BbRZ.jpg" width="400">
+<img src="https://i.imgur.com/mnBnTnX.jpg" width="400">
+
 * Added 2 AC units to the warehouse roof by the 2 silos for spawns.
+<img src="https://i.imgur.com/Xs1rB4h.jpg" width="400">
+
 * Added some metal plates on the elevator shaft to block infected scratching players from behind.
 
 ### Ladder Attack Nerf
@@ -89,8 +96,11 @@
 
 ### Ladders
 * Added an infected ladder to climb on to the pipe at the ramp drop return point.
+<img src="https://i.imgur.com/7u1k2xt.jpeg" width="400">
 * Added an infected ladder to get on the gas station roof without jumping over some props.
 * Added a survivor ladder at the back of the gas station.
+<img src="https://i.imgur.com/K8b5CfQ.jpeg" width="400">
+
 > **Developer Note:** With pre-elevator tanks on map 3 enabled again, this gives survivors a new way to fight the tank. This should help when dealing with rock tanks, as survivors now have the option to take the high ground not completely corner themselves in the area behind the gas station.<br>
 The placement of the ladder means that survivors have to commit to running through the alley to make use of it however, and getting taken off the roof can cause massive separation as there is no way back up from the front.
 
