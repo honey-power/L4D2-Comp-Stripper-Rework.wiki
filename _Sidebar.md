@@ -21,3 +21,9 @@
 3. [Mill Escape](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain-3-Mill-Escape)
 4. [Return To Town](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain-4-Return-To-Town)
 5. [Town Escape](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain-5-Town-Escape)
+### The Parish
+1. [Waterfront](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain-1-Milltown)
+2. [Park](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain-2-Sugar-Mill)
+3. [Cemetery](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain-3-Mill-Escape)
+4. [Quarter](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain-4-Return-To-Town)
+5. [Bridge](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain-5-Town-Escape)
