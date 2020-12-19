@@ -9,6 +9,8 @@
 **Vanilla:** N/A  
 **Zonemod 1.9.9:** 80% - 100%  
 **Rework:** 80% - 100%  
+<img src="https://i.imgur.com/E7OOE1v.jpeg" width="400">
+
 * Ban range starts at the top of the stairs leading to the elevator, and lasts for the rest of the map.
 
 ### Event Horde Limit
