@@ -26,7 +26,8 @@ The **[Valve Developer Wiki](https://developer.valvesoftware.com/wiki/Main_Page)
 It can also be useful to look in Stripper dumps for the properties of specific entities, to see exactly what they use in-game.
 
 #### Standard Properties
-* `classname` - Type of entity that the object is, examples include: `func_brush`, `prop_dynamic`, `env_physics_blocker`
+### classname
+Type of entity that the object is, examples include: `func_brush`, `prop_dynamic`, `env_physics_blocker`
 
 * `targetname` - Name of the entity, it is not required for the entity to exist, but must be present for the entity to be used in the Input/Output system. targetname does not have to be unique, and can be shared by other entities.\
 More info on targetname can be found **[here](https://developer.valvesoftware.com/wiki/Targetname)**.
