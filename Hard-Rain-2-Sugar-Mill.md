@@ -75,7 +75,7 @@
 ### Props
 * Added a generator and additional porta potty to the construction site.
 * Added 2 AC units to the warehouse roof by the 2 silos for spawns.
-* Added some metal plates by the elevator to block infected scratching players from behind.
+* Added some metal plates on the elevator shaft to block infected scratching players from behind.
 
 ### Ladder Attack Nerf
 
