@@ -1,5 +1,5 @@
 [<- (Previous) Hammer Editor Guide - Advanced](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hammer-Editor-Guide-(Advanced)) |
- [... (Next) ->]()
+ [Contribution Style Guide (Next) ->](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Contribution-Style-Guide/)
 
 TLS update tools
 vscript
