@@ -196,3 +196,5 @@ add:
 }
 ```
 * The `logic_auto` will fire the `AddOutput` outputs when the map loads, by specifying the `mins` and `maxs` in exactly the same way we do for `env_physics_blocker` entities, we can create a box of the desired size for brush entity. The `solid` property is required for the brush to function, as it defines the collision checking method used (2 = **[bounding box collsion](https://developer.valvesoftware.com/wiki/Bounding_box)**).
+    * From here, any additional properties the entity uses can be specified, for example `trigger_teleport` could specify a teleport destination and an input for teleporting players that touch it.
+    * If the brush is not behaving as expected, make sure to specify the `spawnflags` property, as not all brushes have sensible defaults. If certain properties are not functioning at all, they may need to be specified through an `AddOutput` method.
