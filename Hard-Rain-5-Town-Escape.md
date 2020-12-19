@@ -1,1 +1,69 @@
-E
+`> **Developer Note:**`
+
+`<img src="image" width="400">`
+
+### Distance Points
+**Vanilla:** 800  
+**Zonemod 1.9.9:** 400  
+**Rework:** 700  
+
+### Tank Ban Range
+**Vanilla:** N/A  
+**Zonemod 1.9.9:** N/A  
+**Rework:** N/A  
+
+### Event Horde Limit
+**Vanilla:** N/A  
+**Zonemod 1.9.9:** N/A  
+**Rework:** N/A  
+
+<hr>
+
+### Director & Event Modification
+* A pre-event tank now spawns once the survivors reach the collapsed fence (before dropping).
+    * The tank spawns by the docks.
+* Every alarm car is active.
+
+### Saferoom Items
+* Added a single pickup magnum outside the burger tank.
+* The guns in the burger tank are always a chrome shotgun and silenced uzi.
+
+### Map Items
+* Removed health cabinets from the map.
+
+### Ammo Piles
+
+### Hittables
+
+### Exploits Blocked
+* Blocked survivors from getting on the taller building by the burger tank.
+
+### Out of Bounds
+
+### Stuck Spots
+
+### Nuisance & Quality of Life Changes
+* Added clipping to make the jump from the pickup truck to the awning by the burger tank possible on all tickrates.
+* Added clipping to the tree by the burger tank that is floating and could cause players to get stuck.
+* Added plywood by the ladder on the collapsed fence to fix visibility issues at certain angles.
+* Added windows to all vehicles without any windows.
+
+### Props
+* Added a tree near the collapsed fence by the burger tank.
+
+### Ladder Attack Nerf
+
+### Map Sounds
+
+### Particles and Visual Effects
+* Removed the storm effect from the map, which also prevents a glitch where the storm becomes permanently active.
+
+### Clips
+* Removed the clip on the white fence by the garage sale from the Last Stand update, replaced it with a more precise clip.
+
+### Triggers
+
+### Infected Ladders
+* Added an infected ladder to prevent players getting perma-stuck in the green dumpster by the burger tank.
+* Added an infected ladder to get on the taller building by the burger tank from behind the fences near the docks.
+* Added an infected ladder to get on the awning by the playground saferoom.
