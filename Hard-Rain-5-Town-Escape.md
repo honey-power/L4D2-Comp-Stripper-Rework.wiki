@@ -63,7 +63,7 @@
 
 ### Triggers
 
-### Infected Ladders
+### Ladders
 * Added an infected ladder to prevent players getting perma-stuck in the green dumpster by the burger tank.
 * Added an infected ladder to get on the taller building by the burger tank from behind the fences near the docks.
 * Added an infected ladder to get on the awning by the playground saferoom.
