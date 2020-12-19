@@ -27,7 +27,9 @@ More information on general L4D2 mapping can be found on the **[Valve Developer 
 
 
 ### Design & Contribution Guides
-x. **[GitHub Guide](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/GitHub-Guide)**
+1. **[Contribution Style Guide]()**
+2. **[Design Principles & Goals]()**
+3. **[GitHub Guide](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/GitHub-Guide)**
 
 ### Miscellaneous Guides
 1. **[Understanding Bitwise Operations and Spawnflags](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Understanding-Bitwise-Operations-and-Spawnflags)**
