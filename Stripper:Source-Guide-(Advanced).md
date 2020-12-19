@@ -178,7 +178,7 @@ More information can be found **[here](https://developer.valvesoftware.com/wiki/
 ## Useful Methods
 Stripper can be applied as a solution to many of the issues that L4D2's maps create for competitive play. While many small fixes and improvements are simple; using a env_physics_blocker to block an exploit, or changing a single property of an entity for example, there are more complicated problems that require some less obvious methods to solve them.
 
-* Creating custom brushes
+### Creating custom brushes
     * It is possible to create brand new brushes, such as trigger volumes and func_brush entities. Though this technique is not without its limitations: not all created brush entity types work, brushes cannot be rotated, textures cannot be added, and collision with solid brushes causes noticable "screen lag`.
     * To create a custom brush, a `logic_auto` entity along with the desired brush entity must be created with the following properties:
 ```c#
@@ -199,7 +199,7 @@ add:
     * From here, any additional properties the entity uses can be specified, for example `trigger_teleport` could specify a teleport destination and an input for teleporting players that touch it.
     * If the brush is not behaving as expected, make sure to specify the `spawnflags` property, as not all brushes have sensible defaults. If certain properties are not functioning at all, they may need to be specified through an `AddOutput` method.
 
-* Cloning brush entities
+### Cloning brush entities
     * The brushes created with this technique are not actually "cloned", they are new entities that use the **brush model** of an existing brush entity, which can give the appearance of cloning. This technique is most commonly used for creating new ladders, as the custom brush method above does not work for ladders.
     * This method is useful as it allows brushes with a visible texture or any special requirements (e.g. ladder entities) to be created, the brushes can be rotated, and the brushes can be unique shapes that cannot be created with only cubes. The limitation is that the desired brush shape must exist somewhere on the map, its shape and appearance cannot be modified, and some brush entities cannot be used as a clone source.
     * Cloned ladders have some additional complications, methods for cloning ladders will be covered **[here](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Ladder-Modification)**.
