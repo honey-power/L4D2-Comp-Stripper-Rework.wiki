@@ -1,1 +1,2 @@
-How to use github
+[<- (Previous) Design Principles & Goals](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Design-Principles-&-Goals) |
+ [Understanding Bitwise Operations and Spawnflags (Next) ->](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Understanding-Bitwise-Operations-and-Spawnflags)
