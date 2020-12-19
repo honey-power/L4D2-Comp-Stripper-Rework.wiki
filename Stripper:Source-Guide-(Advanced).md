@@ -152,7 +152,8 @@ Blocks player movement using a VPhysics box, completely replacing `env_player_bl
 Physics blockers can also be rotated like any prop by specifying the `angles` paramater. This requires 2 additional parameters to be added: `boxmins` and `boxmaxs`, their values should be the same as mins and maxs.<br>
 Instructions on how to view physics blockers can be in-game can be found **[here](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework#official-map-updates)**.
 
-### prop_dynamic` - Adds new props to the map. The `model` parameter determines the model of the entity. Dynamic props do not behave *exactly* the same as static props, but they are the best entity available for adding new props.
+### prop_dynamic
+Adds new props to the map. The `model` parameter determines the model of the entity. Dynamic props do not behave *exactly* the same as static props, but they are the best entity available for adding new props.
 
 ### prop_physics
 Adds new physics props to the map, primarily used for adding hittables. Does not require any different parameters from dynamic props to function correctly.
