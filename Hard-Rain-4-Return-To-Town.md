@@ -1,4 +1,5 @@
-`> **Developer Note:**`
+> **Developer Note:** No more inconsistencies between changes made to the daytime maps and the return maps, no more magically appearing fences, or exploits blocked in one version but not the other.<br>
+Also of note on map 4, the issue of being unable to pounce by the shrubs near the saferoom in older configs has been fixed.
 
 `<img src="image" width="400">`
 
