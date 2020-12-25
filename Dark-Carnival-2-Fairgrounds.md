@@ -120,7 +120,7 @@
 * Added some swans in the queueing area by the end saferoom.
 <img src="https://i.imgur.com/AizQT5x.jpeg" width="400">
 
-> **Developer Note:** These swans will make survivors have to choose to take a bigger risk for spawn blocking by separating further.
+> **Developer Note:** Survivors now have to take a bigger risk to block spawns here by separating further.
 
 ### Ladder Attack Nerf
 * Extended the roof opposite the ladder to reduce unavoidable or unchippable spawns.
