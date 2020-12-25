@@ -152,7 +152,7 @@
 * Added infected ladders to the opposite sides of the Kiddyland telephone poles.
 * Added an infected ladder to climb on the group of tents before the alley in Kiddyland.
 * Added an infected ladder to climb on the hotdog stand by the slide.
-> **Developer Note:** Survivors can jump on hotdog stand legitimately, so the ladder allow infected to reach the survivors here instead of blocking it.
+> **Developer Note:** Survivors can jump on the hotdog stand legitimately, so the ladder allow infected to reach the survivors here instead of blocking it.
 * Added an infected ladder to climb over the carousel fence from the inside.
 
 ### Starting Saferoom Rework
