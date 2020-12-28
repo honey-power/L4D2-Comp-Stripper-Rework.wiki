@@ -17,7 +17,6 @@ There are 5 main goals that changes should be designed to meet:
 ### Gameplay balance
 * Avoid blocking or removing established strategies entirely, instead try to balance for both teams with careful consideration.
     * Unless the strategy is particularly subversive and unavoidably unfair, it should still be possible to attempt it.
-
 * Avoid changes that create a subversive strategy or tactic that is definitively worse for balance and enjoyment than it was before.
 * Changes designed to address a very specific or arbitrary problem that could be resolved by fixing the original cause of the problem should be avoided.
     * For example: a balance change was recently made to the config that particularly affects specific areas of specific maps. While the map could be changed, the config is at fault and should be reviewed first, rather than changing the maps around the configs.
