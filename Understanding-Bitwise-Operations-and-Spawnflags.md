@@ -1,4 +1,4 @@
-[<- (Previous) GitHub Guide](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/GitHub-Guide) |
+[<- (Previous) Viewing Changes In Game](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Viewing-Changes-In-Game) |
  [Ladder Modification (Next) ->](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Ladder-Modification)
 
 ## Bitwise Operations and Spawnflags
