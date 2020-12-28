@@ -1,2 +1,2 @@
-[<- (Previous) Ladder Modification](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Ladder-Modification) |
- [... (Next) ->]()
+[<- (Previous) GitHub Guide](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/GitHub-Guide) |
+ [Understanding Bitwise Operations and Spawnflags (Next) ->](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Understanding-Bitwise-Operations-and-Spawnflags)
