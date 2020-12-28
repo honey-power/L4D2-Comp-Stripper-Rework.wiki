@@ -14,8 +14,8 @@ That being said, exceptions can be made if a change is overall beneficial to the
     * Players should not be _consistently_ surprised by something that is due to a change in the map.
 * Changes that deviate too far from how any official map functions should be avoided.
     * Excpetions can be made if the change is implemented in a very clear, polished, and well designed way.
-    * Avoid adding new types of interactions, complicated new events, or pathing that is not instantly clear to the player and clearly telegraphed with visual / audio additions.
-    * Changes that deviate from this principle can negatively affect player **and** viewer perception of competitive configs, and also be offputting for new players.
+    * Avoid adding new types of interactions, complicated new events, or pathing that is not instantly clear to the player or clearly telegraphed with visual / audio additions.
+    * Changes that deviate from this principle can negatively affect player **and** viewer perception of competitive configs, and also be off putting for new players.
 * Avoid blocking or removing established strategies entirely, instead try to balance for both teams with careful consideration.
     * Unless the strategy is particularly subversive and unavoidably unfair, it should still be possible to attempt it.
 * Avoid changes that create a subversive strategy or tactic that is definitively worse for balance and enjoyment than it was before.
