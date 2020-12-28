@@ -13,6 +13,7 @@ The map changes from the Last Stand update can be viewed in-game by doing the fo
     * Additional changes may also be printed to the console but not highlighted.
 4. Type `script HideUpdate()` to stop highlighting the changes.
 
+
 Thanks to this new functionality, it is now possible to easily view Stripper additions in-game:
 1. Find the entities you want to view.
 2. Insert a `targetname` parameter.
