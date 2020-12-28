@@ -24,7 +24,7 @@ That being said, exceptions can be made if a change is overall beneficial to the
 * Changes should not create a significantly unfair situations for one or both teams.
     * For example: creating an unreachable or unpathable spot for survivors.
 * Exploits that are known and actively being abused that provide a definitively unfair advantage for one team should be blocked.
-    * **However**, not all "exploits" are neccessarily problematic or provide an actual advantage with no drawbacks or risks. As such, judgement should be used on if blocking an exploit is appropriate.
+    * **However**, not all "exploits" are neccessarily problematic or provide an actual advantage with no drawbacks or risks. As such, judgement should be used on if blocking an exploit is appropriate, or if it is a skillful use of map knowledge.
 * Changes should not unpredictably block player movement and cause frustration.
 * Changes should visually fit into maps wherever possible.
     * Avoid using props that do not visually fit in the map, e.g. swamp trees in city environments.
