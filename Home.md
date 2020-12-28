@@ -32,8 +32,9 @@ More information on general L4D2 mapping can be found on the **[Valve Developer 
 3. **[GitHub Guide](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/GitHub-Guide)**
 
 ### Miscellaneous Guides
-1. **[Understanding Bitwise Operations and Spawnflags](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Understanding-Bitwise-Operations-and-Spawnflags)**
-2. **[Ladder Modification](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Ladder-Modification)**
+1. **[Viewing Changes In Game](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Viewing-Changes-In-Game)**
+2. **[Understanding Bitwise Operations and Spawnflags](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Understanding-Bitwise-Operations-and-Spawnflags)**
+3. **[Ladder Modification](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Ladder-Modification)**
 
 ## Official Map Changes
 
