@@ -8,7 +8,7 @@ This page sets out the overall design goals of the project which dictate the cha
 
 That being said, exceptions can be made if a change is overall beneficial to the quality of gameplay, or it is worth experimenting with to change the fundamental gameplay of a map, or is to simply encourage play on almost never played maps.
 
-There are 5 main goals that changes should be designed to meet:
+There are **5** main goals that changes should be designed to meet:
 1. Gameplay balance
 2. Exploitation and fairness
 3. Player understanding and perception
