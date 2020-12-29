@@ -75,3 +75,11 @@ There are **5** main goals that changes should be designed to meet:
 * Performance considerations should be made when there are a significant number of additions to maps.
     * Large numbers of props could affect performance on weaker PCs, by default dynamic props are always rendered regardless of range or **[visleaf](https://developer.valvesoftware.com/wiki/Visleaf)**.
     * Source engine maps have **[limits](https://developer.valvesoftware.com/wiki/Entity_limit)** to the number of entities they can contain, going over these limtis can cause instability. Some official maps are already dangerously close to these limits.
+
+
+## Custom Campaigns
+Custom campaigns have some additional principles that should be followed due to how infrequently they are played and the additional map knowledge required to play them.
+
+* Keep changes to a minimum.
+    * Glitch fixes and exploit blocks are perfectly fine.
+* Avoid adding too many new spawns unless an area is particularly bad for the infected.
