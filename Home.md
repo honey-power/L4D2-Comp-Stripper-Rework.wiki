@@ -1,12 +1,12 @@
 ## Welcome to the L4D2 Competitive Stripper Rework wiki!
 
+# [Map Changes](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki#official-map-changes)
+
 On this wiki you will find comprehensive documentation on everything relating to the stripper rework project, including complete changelogs, contribution guides, and design guidelines.
 
 The sidebar has links to the complete changelogs for every map, you can also find per-version changelogs in the **[releases](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/releases)** section, and in the **[changelog file](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/blob/master/CHANGELOG.md)**.
 
 Click the `Pages` dropdown above the sidebar to access any page on the wiki.
-
-# [Map Changes](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki#official-map-changes)
 
 If you notice any problems with the documentation raise an **[issue](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/issues)**.
 
