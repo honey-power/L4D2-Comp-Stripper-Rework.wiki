@@ -20,12 +20,23 @@ There are 5 main goals that changes should be designed to meet:
 * Avoid changes that create a subversive strategy or tactic that is definitively worse for balance and enjoyment than it was before.
 * Changes designed to address a very specific or arbitrary problem that could be resolved by fixing the original cause of the problem should be avoided.
     * For example: a balance change was recently made to the config that particularly affects specific areas of specific maps. While the map could be changed, the config is at fault and should be reviewed first, rather than changing the maps around the configs.
+* Weapon and ammo placements are important for dictating how survivors can maintain their position in certain areas.
+    * Avoid making ammo or weapon pickups **too** readily available in key locations, consider creating situations that put pressure on survivors to consider their ammo to balance a strategy or holdout spot.
+* New infected ladders should not be overused or give too easy access to unnecessarily powerful spawns, to the point where there is no downside to not using the new spawns over any other spawn.
+    * Special consideration should be made for common tank fight areas, especially where rock tanks are already prevalent.
+* New props can benefit both survivors and infected, but particular consideration should be made when adding props to key tank fight areas to be balanced for both sides.
+    * Props should avoid significantly reducing the strength of hittables (unless that is the explicit goal), if they do they should at least provide a benefit for infected.
+    * Props should not make an area completely unviable for survivors to use.
 
 ### Exploitation and fairness
 * Exploits that are known and actively being abused that provide a definitively unfair advantage for one team should be blocked.
     * **However**, not all "exploits" are neccessarily problematic or provide an actual advantage with no drawbacks or risks. As such, judgement should be used on if blocking an exploit is appropriate, or if it is a skillful use of map knowledge.
 * Changes should not create a significantly unfair situations for one or both teams.
     * For example: creating an unreachable or unpathable spot for survivors.
+* Rather than blocking "unfair" spots where infected cannot reach survivors easily, consider adding infected counterplay for those spots.
+    * Now that new infected ladders can be added that allow infected to reach any part of a map, blocking these spots is less necessary.
+* Variety and create use of player map knowledge should always be encouraged.
+    * In particular, try to prevent tank play from becoming stale or power creeping an area for infected through too many changes.
 
 ### Player understanding and perception
 * Players should immediately understand what to do in the map.
@@ -37,11 +48,28 @@ There are 5 main goals that changes should be designed to meet:
     * Excpetions can be made if the change is implemented in a very clear, polished, and well designed way.
     * Avoid adding new types of interactions, complicated new events, or pathing that is not instantly clear to the player or clearly telegraphed with visual / audio additions.
     * Changes that deviate from this principle can negatively affect player **and** viewer perception of competitive configs, and also be off putting for new players.
+* Avoid removing "official" changes or designs where possible.
+    * Time should be allowed for meta to develop around changes from official updates before deciding that they are bad and should be removed.
+    * Changes should be considered critically and objectively, and not based solely on player demands and complaints.
+    * Consistency and existing knowledge is important, especially for newer players.
+    * Removing map elements that are restrictive is acceptable, e.g. invisible walls.
+* Avoid adding too many new infected ladders while players are still getting used to the new official ladders.
+    * Quality of life or stuck spot prevention ladders are fine, as well as ladders that are part of major area reworks.
+* "Prop ladders" are fine **as long as** they are intuitive for players.
+    * They should never go against lessons players have been taught about what is or isn't possible, such as props that are usually not solid or not climbable being used as ladders.
+    * Prop ladders to access areas that can already be accessed in a faster / easier way can be unneccessary when new infected ladders are an option, it should always be considered why a prop is being used instead of an infected ladder.
+    * Prop ladders should make sense thematically.
 
 ### Quality of life improvements
+* Survivors should never run out of ammo through normal gameplay, excluding tank fights or holdouts.
+* Survivors should often have a choice over which gun to take, rather than be forced to take the only available option.
 
 ### Quality control
 * Changes should visually fit into maps wherever possible.
     * Avoid using props that do not visually fit in the map, e.g. swamp trees in city environments.
+    * Effort should be made to make the additions belivable parts of the campaign, compare for example a randomly placed vehicle in the middle of a street vs. a car crashed into a barricade with smoke coming from the engine.
+* Avoid adding in hittable types that do not appear in the map or campaign.
 * Changes should not unpredictably block player movement and cause frustration.
-
+* Performance considerations should be made when there are a significant number of additions to maps.
+    * Large numbers of props could affect performance on weaker PCs, by default dynamic props are always rendered regardless of range or **[visleaf](https://developer.valvesoftware.com/wiki/Visleaf)**.
+    * Source engine maps have **[limits](https://developer.valvesoftware.com/wiki/Entity_limit)** to the number of entities they can contain, going over these limtis can cause instability. Some official maps are already dangerously close to these limits.
