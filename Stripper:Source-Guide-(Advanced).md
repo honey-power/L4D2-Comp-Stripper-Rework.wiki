@@ -265,7 +265,7 @@ It's important to note that the `origin` is **NOT** always the center point of t
 
 Brushes cloned from entities with the trigger texture should be viewable by using the command `showtriggers_toggle`.
 
+### Model Glows / Outline
+
 ### Rendermode Property
 The rendermode property of `prop_` entities can be used to change how the model is rendered. Most notably, props can be made invisible, which was a previous method of blocking line of sight.
-
-### Model Glows / Outline
