@@ -54,7 +54,7 @@
 > **Fun Fact:** This appears to be left over/cut content from when the map had a different, more dark aesthetic.
 
 ### Props
-* Added covers to various fences around the map.
+* Added covers and props to various fences around the map.
 * Added props to divide the area before the drop where survivors frequently fight tanks.
 <img src="https://i.imgur.com/9EDJixQ.jpeg" width="400">
 <img src="https://i.imgur.com/83c5Tkw.jpeg" width="400">
