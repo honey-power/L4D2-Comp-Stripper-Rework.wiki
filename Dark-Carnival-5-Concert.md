@@ -73,6 +73,7 @@
 * Removed the rescue helicopter sounds.
 
 ### Particles and Visual Effects
+* Fireworks during the 2nd tank only fire once before stopping.
 
 ### Clips
 * Removed some infected clips added by the Last Stand update:
