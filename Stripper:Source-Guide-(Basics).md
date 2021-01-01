@@ -217,6 +217,8 @@ Delete removes a property from the entity, providing that both the `key` and the
 
 This will reset that property to its default value. In cases where there is no "default value", such as entity I/O logic, it will simply remove the  property from the entity data.
 
+Matches **MUST** be exact, this includes using the correct line break character when removing I/O logic from entities.
+
 Wildcard searches can be used with this function.
 
 Example of using `delete` function:
