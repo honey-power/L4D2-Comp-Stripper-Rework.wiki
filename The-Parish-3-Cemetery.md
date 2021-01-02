@@ -73,7 +73,7 @@
 * Added a highway sign and barrel to the bridge near the start by the open area.
 * Added a tree behind the fence near the start.
 * Added some additional foliage to the open area near the start.
-* Added a chimney on the roof to the left of the trailer drop to access a higher section of roof.
+* Added a chimney on the roof to the left of the trailer drop fpr spawns and to access a higher section of roof.
 * Extended the green fence after the trailer drop.
 * Added plywood to the first burned down building by the trailer drop.
 * Added a fridge to the second burned down building by the trailer drop.
