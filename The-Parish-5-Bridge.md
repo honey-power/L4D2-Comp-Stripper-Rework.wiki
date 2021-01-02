@@ -26,7 +26,7 @@
 <img src="https://i.imgur.com/tT8iJJN.jpeg" width="400">
 
 * The path on the right is blocked off, survivors must take the longer left path to reach the helicopter.
-    * This prevents survivors from **too easily** rushing past the tank or surrounding the tank from both sides to bait a rush.
+    * This prevents survivors from rushing past the tank **too easily**, or surrounding the tank from both sides to bait a rush.
 <img src="https://i.imgur.com/aOxFGxL.jpg" width="400">
 
 * Added additional fence covers near the helicopter to give the tank more cover.
