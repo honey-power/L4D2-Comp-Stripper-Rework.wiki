@@ -119,7 +119,7 @@
 * Added an infected ladder to get over the wall in the far back corner before the alley.
 * Added an infected ladder to get over the fence to the right after exiting the CEDA trailer.
 * Added infected ladders to get on the porta potties at the event.
-* Added an infected ladder to get on the platform on the bus station roof by the L-shaped AC unit / bus station sign.
+* Added infected ladders to get on the platform on the bus station roof by the L-shaped AC unit / bus station sign.
 * Added an infected ladder to get on the bridge above the alley at the end of the map.
 
 ### Park Route Rework
