@@ -71,7 +71,7 @@
 * Removed the barrel on the top of the stack by the shed.
 
 ### Props
-* Added a highway sign and barrel to the bridge near the start by the open area.
+* Added a highway sign and barrel to the bridge above the open area near the start.
 <img src="https://i.imgur.com/YAkq0Ta.jpeg" width="400">
 
 * Added a tree behind the fence near the start.
