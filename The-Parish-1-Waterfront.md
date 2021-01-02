@@ -95,6 +95,6 @@
 <img src="https://i.imgur.com/uzd6ven.jpg" width="400">
 
 * Added an infected ladder to get on the pink building before the alley.
-<img src="https://i.imgur.com/uzd6ven.jpg" width="400">
+<img src="https://i.imgur.com/uYh0WzL.jpg" width="400">
 
 * Added an infected ladder to prevent players from getting perma-stuck behind a fence next to the end saferoom.
