@@ -8,7 +8,7 @@
 **Zonemod 1.9.9:** 50% - 70%  
 **Rework:** 54% - 70%  
 <img src="https://i.imgur.com/jQQfBy3.jpg" width="400">
-<img src="https://i.imgur.com/P0aUbWk.jpeg" width="400">
+<img src="https://i.imgur.com/ve9vB4Z.jpg" width="400">
 
 * Ban range starts in the hallway of the house before the sewer, and ends at the final alarm car in the parking lot.
 > **Developer Note:** Ban range was reduced slightly to help with tank variety.
@@ -65,42 +65,43 @@
 * Added a prop for a ladder by the sewer drop.
 * Clipping on the stairs leading to the bridge after the parking lot to stop players getting stuck on the corners.
 * Made inactive alarm cars a different color to help players tell them apart.
-<img src="https://i.imgur.com/E8l49Xu.jpeg" width="400">
+<img src="https://i.imgur.com/raHVUOC.jpg" width="400">
 
 * Removed a fallen over barrel by the shed.
 * Removed the barrel on the top of the stack by the shed.
 
 ### Props
 * Added a highway sign and barrel to the bridge above the open area near the start.
-<img src="https://i.imgur.com/YAkq0Ta.jpeg" width="400">
+<img src="https://i.imgur.com/qYMYSKt.jpg" width="400">
 
 * Added a tree behind the fence near the start.
-<img src="https://i.imgur.com/S59MZpV.jpg" width="400">
+<img src="https://i.imgur.com/tbd9oFg.jpeg" width="400">
 
 * Added some additional foliage to the open area near the start.
 * Added a chimney on the roof to the left of the trailer drop for spawns and to access a higher section of roof.
-<img src="https://i.imgur.com/abmd466.jpg" width="400">
+<img src="https://i.imgur.com/rPFlWdp.jpg" width="400">
 
 * Extended the green fence after the trailer drop.
-<img src="https://i.imgur.com/cCF6UZL.jpg" width="400">
+<img src="https://i.imgur.com/Z6Gu8SR.jpg" width="400">
 
 * Added plywood to the first burned down building by the trailer drop.
+<img src="https://i.imgur.com/NAACSIl.jpeg" width="400">
+
 * Added a fridge to the second burned down building by the trailer drop.
-<img src="https://i.imgur.com/nL3uKE9.jpeg" width="400">
-<img src="https://i.imgur.com/S5SNsq6.jpeg" width="400">
+<img src="https://i.imgur.com/E0f6s9M.jpg" width="400">
 
 * Added a fence cover at the end of the street after the trailer drop.
-<img src="https://i.imgur.com/fuxGqYp.jpg" width="400">
+<img src="https://i.imgur.com/5wUieyU.jpeg" width="400">
 
 * Added a leaning manhole cover at the sewer drop.
-<img src="https://i.imgur.com/vOAhyqb.jpeg" width="400">
+<img src="https://i.imgur.com/bzkxuHV.jpg" width="400">
 
 * Extended a concrete block behind a fence at the sewer drop.
-<img src="https://i.imgur.com/xh4j7Xk.jpeg" width="400">
+<img src="https://i.imgur.com/C0xK30S.jpg" width="400">
 
 ### Ladder Attack Nerf
 * Added guard railings at the top of the sewer exit ladder.
-<img src="https://i.imgur.com/Y4wmz6c.jpg" width="400">
+<img src="https://i.imgur.com/T266YHI.jpg" width="400">
 
 ### Map Sounds
 * Prevented survivors from saying the same annoying lines every single round:
@@ -122,22 +123,22 @@
 * Adjusted the ladder at the sewer exit to help prevent players from falling off near the top as it ended too low down.
 * Added an infected ladder to get on the bridge support columns near the saferoom.
     * Fast climbing as a ghost will allow players to reach the bridge.
-<img src="https://i.imgur.com/CXhcdXW.jpg" width="400">
+<img src="https://i.imgur.com/q86JSkX.jpg" width="400">
 
 * Added an infected ladder to get back over a fence in the open area near the start.
-<img src="https://i.imgur.com/pyRT4m4.jpeg" width="400">
+<img src="https://i.imgur.com/phERTnN.jpg" width="400">
 
 * Added infected ladders to get over the fences around the sewer drop.
-<img src="https://i.imgur.com/t80O0Lt.jpeg" width="400">
-<img src="https://i.imgur.com/xMrTyr6.jpeg" width="400">
+<img src="https://i.imgur.com/Vy8GlPT.jpg" width="400">
+<img src="https://i.imgur.com/nv4Tbza.jpeg" width="400">
 
 
 ### Cemetery Pathing
 * Blocked the alternative path at the start, forcing players to take the earliest corner.
-<img src="https://i.imgur.com/cHcgePx.jpg" width="400">
+<img src="https://i.imgur.com/0Er4eJN.jpg" width="400">
 
 * Blocked the path directly ahead of the first corner, forcing players to take the left path.
-<img src="https://i.imgur.com/d9a5zVE.jpg" width="400">
+<img src="https://i.imgur.com/S0Ai11M.jpg" width="400">
 
 <hr>
 
