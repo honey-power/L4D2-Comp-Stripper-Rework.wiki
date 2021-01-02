@@ -63,7 +63,7 @@
 * Added fence cover to the fence outside the saferoom on the left.
 * Added various props to the restaurant, after the kitchen.
 * Added a gate to block the doorways exiting the restaurant, forcing players to use the windows.
-> **Developer Note:** This should help with attacking here and prevent survivors from rushing through this area too quickly.
+> **Developer Note:** This should prevent survivors from rushing through this area too quickly and enable more attack opportunities on an already very short map.
 * Added a plywood board to help players get on the end saferoom roof and be consistent with the next map.
 
 ### Ladder Attack Nerf
