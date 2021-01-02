@@ -1,7 +1,3 @@
-`> **Developer Note:**`
-
-`<img src="image" width="400">`
-
 ### Distance Points
 **Vanilla:** 400  
 **Zonemod 1.9.9:** 300  
@@ -63,6 +59,9 @@
 * Added fence cover to the fence outside the saferoom on the left.
 * Added various props to the restaurant, after the kitchen.
 * Added a gate to block the doorways exiting the restaurant, forcing players to use the windows.
+<img src="https://i.imgur.com/2FDBvP0.jpg" width="400">
+<img src="https://i.imgur.com/ximhd66.jpeg" width="400">
+
 > **Developer Note:** This should prevent survivors from rushing through this area too quickly and enable more attack opportunities on an already very short map.
 * Added a plywood board to help players get on the end saferoom roof and be consistent with the next map.
 
@@ -83,9 +82,19 @@
 ### Ladders
 * Adjusted the position of a ladder outside of saferoom on the right, to prevent getting stuck on the garage door as players climbed.
 * Added an infected ladder to get on the roof to the right of the waterfront market sign outside saferoom.
+<img src="https://i.imgur.com/R9GnJsV.jpeg" width="400">
+
 * Added infected ladders to get on the roof of the bar building.
+<img src="https://i.imgur.com/e9xC5ni.jpg" width="400">
+
 * Added an infected ladder to get on the roof with the fire escape in the corner to stop players from getting perma-stuck.
 * Added infected ladders to get on the buildings above the corner near the bar.
+<img src="https://i.imgur.com/lHi3dhc.jpg" width="400">
+
 * Added an infected ladder to get back over the short wall before the alley.
+<img src="https://i.imgur.com/uzd6ven.jpg" width="400">
+
 * Added an infected ladder to get on the pink building before the alley.
+<img src="https://i.imgur.com/uzd6ven.jpg" width="400">
+
 * Added an infected ladder to prevent players from getting perma-stuck behind a fence next to the end saferoom.
