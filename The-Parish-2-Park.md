@@ -19,7 +19,7 @@
 **Vanilla:** N/A  
 **Zonemod 1.9.9:** 240  
 **Rework:** N/A  
-**Developer Note:** Holding out this entire event is not fun, balanced or interesting for anyone and massively changes the dynamic for late tank fights turning them into either completely free wipes or very survivor-sided depending on survivor health going into the event.
+> **Developer Note:** Holding out this entire event is not fun, balanced or interesting for anyone and massively changes the dynamic for late tank fights turning them into either completely free wipes or very survivor-sided depending on survivor health going into the event.
 
 <hr>
 
