@@ -55,6 +55,8 @@ Survivors have to drop to spawn the tank as the offramp area would be too easy t
 ### Hittables
 * Removed all but one of the hittable cars by the bridge tank.
     * Kept in one of the futher back cars that past configs removed, to make it slightly risker to stay far back on this tank.
+<img src="https://i.imgur.com/s8ufRf7.jpg" width="400">
+
 > **Developer Note:** This is now a hatchback that starts in a slightly easier to use spot.
 
 ### Exploits Blocked
