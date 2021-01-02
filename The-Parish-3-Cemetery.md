@@ -57,6 +57,7 @@
 ### Stuck Spots
 
 ### Nuisance & Quality of Life Changes
+* Removed 2 fallen barrels by the starting saferoom.
 * Added missing glass to vehicles.
 * Clipped the draped bodies by the shack.
 * Clipped the draped bodies by the stairs leading to the trailer drop.
