@@ -1,5 +1,3 @@
-<img src="image" width="400">
-
 ### Distance Points
 **Vanilla:** 700  
 **Zonemod 1.9.9:** 700  
