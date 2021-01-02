@@ -123,7 +123,7 @@
 * Adjusted the ladder at the sewer exit to help prevent players from falling off near the top as it ended too low down.
 * Added an infected ladder to get on the bridge support columns near the saferoom.
     * Fast climbing as a ghost will allow players to reach the bridge.
-<img src="https://i.imgur.com/bILihf7.jpeg" width="400">
+<img src="https://i.imgur.com/CXhcdXW.jpg" width="400">
 
 * Added an infected ladder to get back over a fence in the open area near the start.
 <img src="https://i.imgur.com/pyRT4m4.jpeg" width="400">
