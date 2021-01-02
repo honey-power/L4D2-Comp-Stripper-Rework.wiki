@@ -96,9 +96,12 @@ Survivors have to drop to spawn the tank as the offramp area would be too easy t
 
 ### Ladders
 * Added infected ladders to climb over the barricade above the saferoom.
+<img src="https://i.imgur.com/s4HkwVc.jpeg" width="400">
+<img src="https://i.imgur.com/A0Vcp7B.jpg" width="400">
 
 ### Bridge Railings
 * Added bridge railings all the way along most of the bridge, preventing easy death charges.
     * The only notable gap in the railings can be found on the second destroyed section of the bridge by the 2 semi trucks.
 <img src="https://i.imgur.com/yoixAO9.jpg" width="400">
+
 > **Developer Note:** These railings are the same as in previous configs.
