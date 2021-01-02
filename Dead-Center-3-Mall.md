@@ -59,6 +59,9 @@
 <img src="https://i.imgur.com/9EDJixQ.jpeg" width="400">
 <img src="https://i.imgur.com/83c5Tkw.jpeg" width="400">
 
+* Added a desk to block survivors from standing in a safe spot on the drop leading to the event.
+<img src="https://i.imgur.com/RtXJkhM.jpg" width="400">
+
 * Added a vending machine to help survivors return back over the drop.
 * Added kiosks by the escalator leading to the end saferoom.
 * Added some boxes and plywood by the end saferoom.
