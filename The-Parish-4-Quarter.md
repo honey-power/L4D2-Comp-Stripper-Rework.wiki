@@ -88,3 +88,4 @@
 
 * Added infected ladders to get over the fence by the end saferoom.
 <img src="https://i.imgur.com/k5eQzbT.jpg" width="400">
+<img src="https://i.imgur.com/sSsbzh9.jpeg" width="400">
