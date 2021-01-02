@@ -12,6 +12,7 @@
 **Zonemod 1.9.9:** 49% - 54%  
 **Rework:** 49% - 54%  
 * Ban range starts just before the CEDA trailer, and ends just after the CEDA trailer near the first corner.
+
 **Developer Note:** This is to prevent unfair situations where one team needs to start the event to spawn tank and the other team doesn't.
 
 ### Event Horde Limit
