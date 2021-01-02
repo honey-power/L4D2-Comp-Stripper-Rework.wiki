@@ -27,6 +27,7 @@
 ### Saferoom Items
 
 ### Map Items
+* Made the weapon spawns in the house before the sewer always be a shotgun and SMG.
 * Removed some forced item spawns in the trailer drop house that could override item limits.
 * Removed extra pill spawns on the table in the trailer drop house.
     * Now only 1 pill can spawn on the table.
