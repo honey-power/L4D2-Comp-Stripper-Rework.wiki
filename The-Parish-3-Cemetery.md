@@ -78,7 +78,7 @@
 <img src="https://i.imgur.com/S59MZpV.jpg" width="400">
 
 * Added some additional foliage to the open area near the start.
-* Added a chimney on the roof to the left of the trailer drop fpr spawns and to access a higher section of roof.
+* Added a chimney on the roof to the left of the trailer drop for spawns and to access a higher section of roof.
 <img src="https://i.imgur.com/abmd466.jpg" width="400">
 
 * Extended the green fence after the trailer drop.
