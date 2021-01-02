@@ -75,7 +75,7 @@
 
 ### Particles and Visual Effects
 * Removed all of the F18 bombing run events, explosions, and sounds.
-> **Developer Note:** On top of being loud and annoying to hear every single round, even good PCs will struggle with performance in areas where these events happen.
+> **Developer Note:** On top of being loud and annoying to hear every single round, even good PCs struggled with performance in areas where these events happen.
 
 ### Clips
 
