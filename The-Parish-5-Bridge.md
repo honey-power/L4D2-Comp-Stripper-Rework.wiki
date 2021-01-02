@@ -76,6 +76,8 @@ Survivors have to drop to spawn the tank as the offramp area would be too easy t
 
 ### Props
 * Added a bus by the van where the bridge tank is fought.
+<img src="https://i.imgur.com/mjCmuc0.jpg" width="400">
+
 > **Developer Note:** This helps makes up for a lack spawns due to the removed cars and makes the van position slightly weaker.
 
 ### Ladder Attack Nerf
