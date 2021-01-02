@@ -1,6 +1,4 @@
-`> **Developer Note:**`
-
-`<img src="image" width="400">`
+<img src="image" width="400">
 
 ### Distance Points
 **Vanilla:** 800  
@@ -25,11 +23,20 @@
     * The tank spawns inside the helicopter.
     * Once survivors reach the truck on the offramp the gauntlet event stops (same as vanilla).
     * The standard tank on the bridge still spawns.
+<img src="https://i.imgur.com/tT8iJJN.jpeg" width="400">
+
 * The path on the right is blocked off, survivors must take the longer left path to reach the helicopter.
     * This prevents survivors from **too easily** rushing past the tank or surrounding the tank from both sides to bait a rush.
+<img src="https://i.imgur.com/aOxFGxL.jpg" width="400">
+
 * Added additional fence covers near the helicopter to give the tank more cover.
-* Added infected ladders to get over the barricade on the right path.
 * Added an infected ladder to get over the fence by the helicopter.
+<img src="https://i.imgur.com/iigTwGb.jpg" width="400">
+
+* Added infected ladders to get over the barricade on the right path.
+<img src="https://i.imgur.com/09vsbRy.jpg" width="400">
+<img src="https://i.imgur.com/L6Qbusb.jpeg" width="400">
+
 > **Developer Note:** Rather than having a tank right at the start of the map in a small area that can easily cause survivors to bleed through the entire event, an additional tank at the end challenges survivors to take the rest of the map well.<br>
 The area after the drop is fairly open and more interesting to fight a tank in, and also has the potential for survivors take risks to chip the tank or rush past it.<br>
 Survivors have to drop to spawn the tank as the offramp area would be too easy to kill a tank, but it is possible to send only 1 survivor down to spawn the tank.
