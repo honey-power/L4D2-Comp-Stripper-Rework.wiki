@@ -22,7 +22,6 @@
 * The survivors must now call the elevator up to them, starting a panic event!
     * Press the glowing elevator call button to start the event.
     * The event lasts about 40 seconds from pressing the button to the doors opening
-* The elevator doors will open automatically 20 seconds after reaching the ground floor.
 
 ### Saferoom Items
 * Added a single pickup Chrome Shotgun and Silenced SMG to the saferoom.
@@ -31,6 +30,8 @@
 * Added a single pickup magnum on the cleaning cart just outside the saferoom.
 * Added a single pickup Pump Shotgun and Unsilenced SMG on the cleaning cart on the corner of the first hallway
 > **Developer Note:** This is to make the beginning section of this map more balanced and enjoyable. The guns will encouraging players to leave the saferoom for the early tank, forcing them to let infected spawn in the saferoom in exchange for everyone having a gun.
+* The melee weapon in the map room is now guaranteed to spawn.
+* Added a melee weapon to the room by the elevator.
 
 ### Ammo Piles
 * Added an ammo pile on the table in the map / conference room right of the saferoom.
