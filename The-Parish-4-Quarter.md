@@ -1,6 +1,4 @@
-`> **Developer Note:**`
-
-`<img src="image" width="400">`
+<img src="image" width="400">
 
 ### Distance Points
 **Vanilla:** 700  
@@ -11,7 +9,7 @@
 **Vanilla:** N/A  
 **Zonemod 1.9.9:** 80% - 100%  
 **Rework:** 82% - 100%  
-<img src="image" width="400">
+<img src="https://i.imgur.com/5VQw4M8.jpg" width="400">
 
 * Ban range starts in the entrance of final house on the street, and lasts for the rest of the map.
 > **Developer Note:** Ban range was reduced slightly to help with tank variety.
@@ -61,10 +59,14 @@
 * Ghost SI can now access the breakable rooms by the event drop at all times.
 * Clipped a plant pot under a ladder at the event to make it easier to climb on.
 * Added a railing on a balcony after the event to indicate an invisible clip there.
+<img src="https://i.imgur.com/NM0v67O.jpg" width="400">
+
 * Blocked players from entering the upper floor of the end saferoom.
 
 ### Props
 * Added an additional upturned pool table to the pool room.
+<img src="https://i.imgur.com/6lJnXQE.jpg" width="400">
+
 > **Developer Note:** This will help tanks potentially get more corners here and make survivor escapes less free, and require survivors to consider their positions to block spawns.
 
 ### Ladder Attack Nerf
@@ -82,4 +84,7 @@
 
 ### Ladders
 * Added an infected ladder to climb up to the event drop balcony on the side where survivors usually drop.
+<img src="https://i.imgur.com/khgkbnt.jpg" width="400">
+
 * Added infected ladders to get over the fence by the end saferoom.
+<img src="https://i.imgur.com/k5eQzbT.jpg" width="400">
