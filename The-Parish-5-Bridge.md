@@ -29,7 +29,8 @@
 * Added infected ladders to get over the barricade on the right path.
 * Added an infected ladder to get over the fence by the helicopter.
 > **Developer Note:** Rather than having a tank right at the start of the map in a small area that can easily cause survivors to bleed through the entire event, an additional tank at the end challenges survivors to take the rest of the map well.<br>
-Survivors have to drop to spawn the tank as the offramp area would be too easy to kill a tank, but it is possible to send only 1 survivor down to spawn the tank. The area after the drop is fairly open and more interesting to fight a tank in, and also has the potential for survivors take risks to chip the tank or rush past it.
+The area after the drop is fairly open and more interesting to fight a tank in, and also has the potential for survivors take risks to chip the tank or rush past it.<br>
+Survivors have to drop to spawn the tank as the offramp area would be too easy to kill a tank, but it is possible to send only 1 survivor down to spawn the tank.
 
 ### Saferoom Items
 * Made the weapons in the saferoom always have a shotgun and SMG.
