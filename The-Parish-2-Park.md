@@ -94,7 +94,7 @@
 * Added plywood to the police barricades before the alley for spawns.
 * Added plywood to the guard tower before the CEDA trailer for spawns.
 * Added a chimney to the roof at the first corner of the event to reach the higher part of the roof.
-* Added an army truck and crates in the open area after the bus station.
+* Added a truck and crates in the open area after the bus station.
 * Added an addtional bus by the end saferoom.
 > **Developer Note:** This bus makes survivors have to choose a path to get around it and allows for more attack opportunities at the end of the map.
 
