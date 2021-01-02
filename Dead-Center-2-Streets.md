@@ -66,6 +66,7 @@ Blocked a stuck spot on top of the saferoom photocopier.
 
 * Ghost SI can now pass through the Save 4 Less doors before the event has started.
 * Improved clipping on various car stoppers around the parking lot / event area.
+* Removed the 2 traffic barrels in front of the police car in the event area.
 
 ### Props
 * Added a street light to the street near the start behind the tent.
