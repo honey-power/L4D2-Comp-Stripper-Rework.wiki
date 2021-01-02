@@ -59,7 +59,6 @@ Also of note on map 4, the issue of being unable to pounce by the shrubs near th
 * Added clipping on the balcony by the playground.
 * Added clipping to the blue SUV by the garage sale to stop players getting stuck and make it easier to jump onto.
 * Added clipping on the green dumpster by the sugarmill saferoom.
-* Made the physics prop traffic barrels by the sugarmill saferoom static.
 
 ### Props
 * Added hedges by the boat near the playground.
