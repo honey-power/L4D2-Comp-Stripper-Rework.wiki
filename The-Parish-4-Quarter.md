@@ -3,19 +3,23 @@
 `<img src="image" width="400">`
 
 ### Distance Points
-**Vanilla:**  
-**Zonemod 1.9.9:**  
-**Rework:**  
+**Vanilla:** 700  
+**Zonemod 1.9.9:** 700  
+**Rework:** 700  
 
 ### Tank Ban Range
-**Vanilla:**  
-**Zonemod 1.9.9:**  
-**Rework:**  
+**Vanilla:** N/A  
+**Zonemod 1.9.9:** 80% - 100%  
+**Rework:** 82% - 100%  
+<img src="image" width="400">
+
+* Ban range starts in the entrance of final house on the street, and lasts for the rest of the map.
+> **Developer Note:** Ban range was reduced slightly to help with tank variety.
 
 ### Event Horde Limit
-**Vanilla:**  
-**Zonemod 1.9.9:**  
-**Rework:**  
+**Vanilla:** N/A  
+**Zonemod 1.9.9:** N/A  
+**Rework:** N/A  
 
 <hr>
 
@@ -24,39 +28,58 @@
 ### Saferoom Items
 
 ### Map Items
+* Added a potential pill spawn on the scaffolding at the event.
 
 ### Ammo Piles
+* Added an ammo pile on the scaffolding at the event.
 
 ### Hittables
 
 ### Exploits Blocked
+* Blocked survivors from standing on the lower roof to the left of the saferoom.
+* Blocked survivors from standing on the roof above the gate to the right of saferoom.
+* Blocked survivors from standing on the roof opposite the one way drop off the balcony.
+* Blocked survivors from standing on the porta potty on the first street.
+* Blocked survivors from climbing up the electrical box to return back up the one way balcony drop.
+* Blocked survivors from standing on a garage door in the first street.
+* Blocked survivors from standing on a clip above the garage in the first street.
+* Extended the clip on the pool room return drop that prevents survivors from skipping the pool room early.
+* Blocked survivors from standing on the garage doors after the pool room.
+* Blocked survivors from standing on the green fence after the pool room.
+* Blocked survivors from standing on a fence / getting out of bounds at the end of the alley after the pool room.
+* Blocked survivors from standing on the edges of the roofs around the event area.
+* Made the blocker that prevents survivors from skipping the parade float event last for 30 seconds after starting the event.
+* Extended a clip from TLS update that prevented survivors from skipping the final house by common hopping.
 
 ### Out of Bounds
 
 ### Stuck Spots
+* Added an auto crouch trigger on top of the stairs leading to the pool room to prevent a stuck spot.
 
 ### Nuisance & Quality of Life Changes
+* Clipped around the tree and plants to the left of the saferoom to stop players getting stuck as much.
+* Ghost SI can now access the breakable rooms by the event drop at all times.
+* Clipped a plant pot under a ladder at the event to make it easier to climb on.
+* Added a railing on a balcony after the event to indicate an invisible clip there.
+* Blocked players from entering the upper floor of the end saferoom.
 
 ### Props
+* Added an additional upturned pool table to the pool room.
+> **Developer Note:** This will help tanks potentially get more corners here and make survivor escapes less free, and require survivors to consider their positions to block spawns.
 
 ### Ladder Attack Nerf
 
 ### Map Sounds
 
 ### Particles and Visual Effects
+* Removed all of the F18 bombing run events, explosions, and sounds.
+> **Developer Note:** On top of being loud and annoying to hear every single round, even good PCs will struggle with performance in areas where these events happen.
 
 ### Clips
 
 ### Triggers
+* Removed all damage triggers from the bombing events.
 
 ### Ladders
-
-### [Map Specific Changes]
-
-<hr>
-
-### Spit Block
-
-### Tank Spawn Fix
-
-Non-stripper changes, e.g. config changes, spit block, spawns, tank spawn warps/fixes
+* Added an infected ladder to climb up to the event drop balcony on the side where survivors usually drop.
+* Added infected ladders to get over the fence by the end saferoom.
