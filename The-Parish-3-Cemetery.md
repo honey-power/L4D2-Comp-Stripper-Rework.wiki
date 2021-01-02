@@ -3,19 +3,22 @@
 `<img src="image" width="400">`
 
 ### Distance Points
-**Vanilla:**  
-**Zonemod 1.9.9:**  
-**Rework:**  
+**Vanilla:** 600  
+**Zonemod 1.9.9:** 600  
+**Rework:** 700  
 
 ### Tank Ban Range
-**Vanilla:**  
-**Zonemod 1.9.9:**  
-**Rework:**  
+**Vanilla:** N/A  
+**Zonemod 1.9.9:** 50% - 70%  
+**Rework:** 54% - 70%  
+* Ban range starts in the hallway of the house before the sewer, and ends at the final alarm car in the parking lot.
+
+> **Developer Note:** Ban range was reduced slightly to help with tank variety.
 
 ### Event Horde Limit
-**Vanilla:**  
-**Zonemod 1.9.9:**  
-**Rework:**  
+**Vanilla:** N/A  
+**Zonemod 1.9.9:** N/A  
+**Rework:** N/A  
 
 <hr>
 
@@ -24,39 +27,90 @@
 ### Saferoom Items
 
 ### Map Items
+* Removed some forced item spawns in the trailer drop house that could override item limits.
+* Removed extra pill spawns on the table in the trailer drop house.
+    * Now only 1 pill can spawn on the table.
+* Removed some useless pill spawns at the very end of the map.
 
 ### Ammo Piles
+* Added an ammo pile in the trailer before the stairs leading to the drop.
+* Ammo pile in the attic before the sewer always spawns.
+* Ammo pile on the table in the room before the sewer always spawns.
+    * Other nearby ammo piles will no longer spawn as they no longer serve a purpose.
 
 ### Hittables
 
 ### Exploits Blocked
+* Blocked survivors from standing on the fence next to the saferoom.
+* Blocked survivors from climbing onto the shack roof and electrical box.
+* Blocked survivors from standing on the trailer before the stairs.
+* Blocked survivors from standing on the fence before the stairs, by the dumpster.
+* Blocked survivors from climbing on the burned down buildings by the trailer drop.
+* Blocked survivors from standing on the large green dumpster by the trailer drop.
+* Blocked survivors from standing on the truck behind the sewer exit.
+* Blocked survivors from standing on the shed after the bridge drop.
+* Blocked survivors from climbing on a fenced crypt in the cemetery.
 
 ### Out of Bounds
+* Blocked survivors from getting out of bounds under the bridge drop.
 
 ### Stuck Spots
 
 ### Nuisance & Quality of Life Changes
+* Added missing glass to vehicles.
+* Clipped the draped bodies by the shack.
+* Clipped the draped bodies by the stairs leading to the trailer drop.
+* Clipped a fridge door in the broken house before the trailer drop.
+* Clipped the draped bodies after the trailer drop by the green dumpster.
+* Added a prop for a ladder by the sewer drop.
+* Clipping on the stairs leading to the bridge after the parking lot to stop players getting stuck on the corners.
+* Made non-active alarm cars a different color to help players tell them apart.
+* Removed a fallen over barrel by the shed.
+* Removed the barrel on the top of the stack by the shed.
 
 ### Props
+* Added a highway sign and barrel to the bridge near the start by the open area.
+* Added a tree behind the fence near the start.
+* Added foliage to the open area near the start to reduce visibility.
+* Added a chimney on the roof to the left of the trailer drop to access a higher section of roof.
+* Extended the green fence after the trailer drop.
+* Added plywood to the first burned down building by the trailer drop.
+* Added a fridge to the second burned down building by the trailer drop.
+* Added a fence cover at the end of the street after the trailer drop.
+* Added a leaning manhole cover at the sewer drop.
+* Extended a concrete block behind a fence at the sewer drop.
 
 ### Ladder Attack Nerf
+* Added guard railings at the top of the sewer exit ladder.
 
 ### Map Sounds
+* Prevented survivors from saying the same annoying lines every single round:
+    * When leaving saferoom.
+    * When walking up the stairs leading to the bridge.
+    * When triggering the bridge explosion.
 
 ### Particles and Visual Effects
+* Removed F18 bombing run trigger when going through the shack by the street.
+* Removed some of the effects from the bridge bombing.
 
 ### Clips
 
 ### Triggers
+* Removed damage and push triggers from the bridge explosion.
+* Removed damage trigger from the crushed car at the end of the bridge.
 
 ### Ladders
+* Adjusted the ladder at the sewer exit to help prevent players from falling off near the top as it ended too low down.
+* Added an infected ladder to get on the bridge support columns near the saferoom.
+    * Fast climbing as a ghost will allow players to reach the bridge.
+* Added an infected ladder to get behind a fence in the open area near the start.
+* Added infected ladders to get over the fences around the sewer drop.
 
-### [Map Specific Changes]
+### Cemetery Pathing
+* Blocked the alternative path at the start, forcing players to take the earliest corner.
+* Blocked the path directly ahead of the first corner, forcing players to take the left path.
 
 <hr>
 
 ### Spit Block
-
-### Tank Spawn Fix
-
-Non-stripper changes, e.g. config changes, spit block, spawns, tank spawn warps/fixes
+* Spit is blocked on the ladder at the sewer exit.
