@@ -125,5 +125,5 @@
 ### Park Route Rework
 * Blocked off access to the left and right paths at the park entrance, forcing survivors to go through the middle of the park.
 > **Developer Note:** This should make attacks in the park an actual threat, and add some variety to the tank fights here. <br>
-Early tanks now have the potential to stop survivors from getting through the park, instead of being fought at the gazebo every single time. This also limits survivors space when fighting a tank in either side of the park, preventing them from kiting back into an open area forever.
+Early tanks now have the potential to stop survivors from getting through the park, instead of being fought at the gazebo every single time. This also limits survivors' space when fighting a tank in either side of the park, preventing them from kiting back into an open area forever.
 * Added infected ladders to climb over the new walls and hedges.
