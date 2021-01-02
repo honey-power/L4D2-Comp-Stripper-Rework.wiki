@@ -11,7 +11,6 @@
 <img src="https://i.imgur.com/P0aUbWk.jpeg" width="400">
 
 * Ban range starts in the hallway of the house before the sewer, and ends at the final alarm car in the parking lot.
-
 > **Developer Note:** Ban range was reduced slightly to help with tank variety.
 
 ### Event Horde Limit
