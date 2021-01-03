@@ -52,7 +52,7 @@
         * props_fortifications/traffic_barrier001
         * props_interiors/trashcan01
         * props_street/garbage_can
-<img src="https://i.imgur.com/hlTpwAQ.jpg" width="400">
+<img src="https://i.imgur.com/z5UIdC2.jpg" width="400">
 
 ### Immovable Physics Props
 * Made a selection of physics props static, allowing infected to spawn behind them again.
