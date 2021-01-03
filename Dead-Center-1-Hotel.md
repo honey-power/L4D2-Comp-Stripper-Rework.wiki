@@ -99,4 +99,4 @@
 
 ### Tank Spawn Fix
 * Tanks that spawn on the ground floor before the survivors have reached the elevator will be warped up to the elevator.
-> **Developer Note:** Tanks shouldn't spawn in this way with the current ban range.
+> **Developer Note:** Tanks will not spawn here with the current ban range.
