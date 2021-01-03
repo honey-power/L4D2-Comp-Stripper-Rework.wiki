@@ -48,10 +48,6 @@
     * This will clean up the maps a bit and stop players getting stuck on some props.
     * Removed physics prop versions of some props that have solid version that can't be removed to prevent confusion on which ones are solid.
     * The following notable props have been removed:
-        * props_interiors/table_motel
-        * props_fortifications/traffic_barrier001
-        * props_interiors/trashcan01
-        * props_street/garbage_can
 <img src="https://i.imgur.com/z5UIdC2.jpg" width="400">
 
 ### Immovable Physics Props
@@ -62,11 +58,6 @@
     * Breakable props are still breakble (e.g. tables).
     * Some of these props are not used as physics props in official maps, but might be used in custom campaigns.
     * The following props are now immovable:
-        *
-        *
-        *
-        *
-        *
 <img src="https://i.imgur.com/SobAKzJ.jpg" width="400">
 <img src="https://i.imgur.com/aOYyqRK.jpg" width="400">
 <img src="https://i.imgur.com/ddnKr0u.jpg" width="400">
