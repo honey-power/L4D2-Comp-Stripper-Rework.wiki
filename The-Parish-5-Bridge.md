@@ -17,7 +17,7 @@
 
 ### Director & Event Modification
 * Added a new tank fight to the final area that spawns once at least 1 survivor drops from the offramp into the helicopter extraction area.
-    * The survivor ladder has been removed, making this a one way drop.
+    * The survivor ladder has been blocked, making this a one way drop.
     * The tank spawns inside the helicopter.
     * Once survivors reach the truck on the offramp the gauntlet event stops (same as vanilla).
     * The standard tank on the bridge still spawns.
