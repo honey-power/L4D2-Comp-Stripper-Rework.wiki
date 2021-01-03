@@ -41,3 +41,14 @@
     * M60 machine guns
     * All upgrade packs / laser sights
     * Explosive fuel barrels (from The Sacrifice)
+> **Developer Note:** Removal of medkit spawns should be handled by plugins.
+
+### Junk Prop Cleanup
+* Removed a large number of junk / annoying physics props.
+    * This will clean up the maps a bit and stop players getting stuck on some props.
+    * Removed physics prop versions of some props that have solid version that can't be removed to prevent confusion on which ones are solid.
+    * The following notable props have been removed:
+        * props_interiors/table_motel
+        * props_fortifications/traffic_barrier001
+        * props_interiors/trashcan01.mdl
+        * props_street/garbage_can.mdl
