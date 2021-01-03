@@ -78,7 +78,7 @@
 ### Particles and Visual Effects
 * Removed the effect sequences for the hotel walls / ceiling burning.
 * Reduced the density of the fog and smoke on the ground floor.
-* Removed the contrast effect on the ground floor made objects difficult to see.
+* Removed the contrast effect on the ground floor to improve visibility.
 
 ### Clips
 
