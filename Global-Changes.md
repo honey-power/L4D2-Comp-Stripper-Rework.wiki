@@ -52,3 +52,22 @@
         * props_fortifications/traffic_barrier001
         * props_interiors/trashcan01
         * props_street/garbage_can
+<img src="https://i.imgur.com/hlTpwAQ.jpg" width="400">
+
+### Immovable Physics Props
+* Made a selection of physics props static, allowing infected to spawn behind them again.
+    * Many maps have some large physics props that previous were made non-solid so that survivors could walk through them and not get blocked, for many props this didn't make sense when considering their size and use for SI spawns.
+    * These props will now no longer move or cause players to get stuck inside them.
+    * Any of these props that get in the way / aren't useful for spawning can be removed as they are found.
+    * Breakable props are still breakble (e.g. tables).
+    * Some of these props are not used as physics props in official maps, but might be used in custom campaigns.
+    * The following props are now immovable:
+        *
+        *
+        *
+        *
+        *
+
+### Prop Collsion Fix
+* Removed collision from most physics props in the game.
+    * There are too many to list, but there are some new props that have not been made non-solid by previous configs which should help smooth out movement on more maps.
