@@ -58,11 +58,8 @@
 * Added plant pot to spawn behind on the balcony opposite the saferoom.
 * Added fence cover to the fence outside the saferoom on the left.
 * Added various props to the restaurant, after the kitchen.
-* Added a gate to block the doorways exiting the restaurant, forcing players to use the windows.
 <img src="https://i.imgur.com/2FDBvP0.jpg" width="400">
-<img src="https://i.imgur.com/ximhd66.jpeg" width="400">
 
-> **Developer Note:** This should prevent survivors from rushing through this area too quickly and enable more attack opportunities on an already very short map.
 * Added a plywood board to help players get on the end saferoom roof and be consistent with the next map.
 
 ### Ladder Attack Nerf
