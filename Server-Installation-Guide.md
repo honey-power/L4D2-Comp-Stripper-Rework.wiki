@@ -6,7 +6,7 @@ Some files in the Stripper rework apply global changes that are not config depen
 * `addons/sourcemod/configs/saferoominfo.txt`
 
 ## Installing Stripper Rework Globally
-This section will cover how to install the Stripper rework as the default Stripper config that always loads on your server. If you are looking for instructions on adding the Stripper rework to your config see the **[next]()** section.
+This section will cover how to install the Stripper rework as the default Stripper config that always loads on your server. If you are looking for instructions on adding the Stripper rework to your config see the **[next](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Server-Installation-Guide#adding-stripper-rework-to-configs)** section.
 
 ## Adding Stripper Rework To Configs
 This section will cover adding the Stripper rework to your competitive config.
