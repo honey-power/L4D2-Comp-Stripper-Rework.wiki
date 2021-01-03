@@ -50,5 +50,5 @@
     * The following notable props have been removed:
         * props_interiors/table_motel
         * props_fortifications/traffic_barrier001
-        * props_interiors/trashcan01.mdl
-        * props_street/garbage_can.mdl
+        * props_interiors/trashcan01
+        * props_street/garbage_can
