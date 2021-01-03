@@ -28,7 +28,16 @@
 * Removed all miniguns.
 * The following items no longer spawn:
     * Gas cans
-    * 
-    * 
-    * 
-    * 
+    * Propane tanks
+    * Oxygen tanks
+    * Firework boxes
+    * Molotovs
+    * Pipe bombs
+    * Bile jars
+    * Defibrilators
+    * Adrenaline
+    * Grenade launches
+    * Chainsaws
+    * M60 machine guns
+    * All upgrade packs / laser sights
+    * Explosive fuel barrels (from The Sacrifice)
