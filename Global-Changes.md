@@ -67,4 +67,5 @@
 
 ### Prop Collsion Fix
 * Removed collision from most physics props in the game.
-    * There are too many to list, but there are some new props that have not been made non-solid by previous configs which should help smooth out movement on more maps.
+    * There are too many to list, but this will help smooth out movement on more maps.
+    * Breakable props such as pallets have been kept as solid since players can easily break them.
