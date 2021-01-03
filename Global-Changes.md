@@ -26,3 +26,9 @@
 
 ### Competitive Item Spawns
 * Removed all miniguns.
+* The following items no longer spawn:
+    * Gas cans
+    * 
+    * 
+    * 
+    * 
