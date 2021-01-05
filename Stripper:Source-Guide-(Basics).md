@@ -91,7 +91,8 @@ Stripper has 3 main functions, called **tokens**: `add`, `filter`, and `modify`.
 ### add:
 The `add` function allows for the creation of new entities, the type of entity created is specified by the `classname` property.
 
-Properties of the entity can be specified and will be set upon entity creation, as long as that property is valid for the type of entity.
+Properties of the entity can be specified and will be set upon entity creation, as long as that property is valid for the type of entity.<br>
+Any property that is **not** specified will be the default value for that entity.
 
 The `classname` property **MUST** be specified, otherwise the game will crash with the message:<br>
 `Engine Error: classname missing from entity!`.
