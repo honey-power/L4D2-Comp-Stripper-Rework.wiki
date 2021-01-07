@@ -1,9 +1,8 @@
-## Official Map Changes
-
 ### **[Releases](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/releases)** / **[Changelog](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/blob/master/CHANGELOG.md)**
 
 #### [Global Changes](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Global-Changes) - Changes applied to all maps
 
+## Official Map Changes
 ### Dead Center
 1. [Hotel](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dead-Center-1-Hotel)
 2. [Streets](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dead-Center-2-Streets)
