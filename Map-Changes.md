@@ -1,6 +1,6 @@
 ### **[Releases](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/releases)** / **[Changelog](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/blob/master/CHANGELOG.md)**
 
-#### [Global Changes](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Global-Changes) - Changes applied to all maps
+### [Global Changes](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Global-Changes) - Changes applied to all maps
 
 ## Official Map Changes
 ### Dead Center
