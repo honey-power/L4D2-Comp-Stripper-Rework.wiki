@@ -2,7 +2,7 @@
  [Viewing Changes In Game (Next) ->](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Viewing-Changes-In-Game)
 
 
-### GitHub Explained
+## GitHub Explained
 GitHub is a code hosting platform for version control and collaboration, powered by **[Git](https://en.wikipedia.org/wiki/Git)**. For anyone unfamiliar with using Git it can be confusing and difficult to use, however for the most basic and essential purposes of Git it is quite simple to use, and for contributors to this rework the workflow is very simple.
 
 If you need any further help for anything Git / GitHub related not covered here, refer to the official GitHub documentation:
@@ -19,7 +19,7 @@ Git can be used in a few different ways:
 * **[Git GUI tools](https://desktop.github.com/)** - Git with an interface, very useful for beginners or anyone that does not want / need to use a command line. There are other clients available but GitHub's own tool is linked here
 * **GitHub web interface** - The GitHub website can be used to do most functions you will need, especially for this rework. The main downsides are no locally stored files and limited functionality
 
-### Definitions
+## Definitions
 There are some terms that users will need to know to understand how Git works, but it isn't necessary to fully understand how it works to use it. If you want to understand how Git works refer to the documentaion linked above.
 * **Repository / Repo** - A project folder where all code / files for that project are stored and all history is tracked
 * **History** - Any change made to a file is stored and tracked as a new version
@@ -34,3 +34,5 @@ There are some terms that users will need to know to understand how Git works, b
     * **Merge** - Merges fetched changes / changes from other branches into a single branch
 * **Push** - Uploads the committed contents of a local (cloned) repo to the specified remote
     * **Pull Request / PR** - When code is pushed to a repo, if this repo is not your own it will create a pull request, which the owner of the repo must approve to merge the code, in essence requesting the repo to perform a pull on your code
+
+## How To Contribute
