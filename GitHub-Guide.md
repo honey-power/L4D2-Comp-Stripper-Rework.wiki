@@ -19,6 +19,8 @@ Git can be used in a few different ways:
 * **[Git GUI tools](https://desktop.github.com/)** - Git with an interface, very useful for beginners or anyone that does not want / need to use a command line. There are other clients available but GitHub's own tool is linked here
 * **GitHub web interface** - The GitHub website can be used to do most functions you will need, especially for this rework. The main downsides are no locally stored files and limited functionality
 
+Currently this guide will focus on the command line and the web interface, however the way Git works and the process that is followed always remains the same.
+
 ## Definitions
 There are some terms that users will need to know to understand how Git works, but it isn't necessary to fully understand how it works to use it. If you want to understand how Git works refer to the documentaion linked above.
 * **Repository / Repo** - A project folder where all code / files for that project are stored and all history is tracked
