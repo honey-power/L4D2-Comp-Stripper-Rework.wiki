@@ -22,6 +22,7 @@ Git can be used in a few different ways:
 ### Definitions
 There are some terms that users will need to know to understand how Git works, but it isn't necessary to fully understand how it works to use it. If you want to understand how Git works refer to the documentaion linked above.
 * Repo / Repository
+* Branch
 * Fork
 * Clone
 * Commit
@@ -30,4 +31,3 @@ There are some terms that users will need to know to understand how Git works, b
     * Fetch
     * Merge
 * Pull Request / PR
-* Branch
