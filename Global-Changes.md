@@ -47,7 +47,7 @@
 * Removed a large number of junk / annoying physics props.
     * This will clean up the maps a bit and stop players getting stuck on some props.
     * Removed physics prop versions of some props that have solid version that can't be removed to prevent confusion on which ones are solid.
-    * Additionally, the following physics props have been removed:
+    * Additionally, the following notable physics props have been removed:
 <img src="https://i.imgur.com/z5UIdC2.jpg" width="400">
 
 ### Immovable Physics Props
