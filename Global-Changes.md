@@ -41,7 +41,7 @@
     * M60 machine guns
     * All upgrade packs / laser sights
     * Explosive fuel barrels (from The Sacrifice)
-> **Developer Note:** Removal of medkit spawns should be handled by plugins.
+> **Developer Note:** Removal of medkit spawns should be handled by plugins due to finale pill spawn requirements.
 
 ### Junk Prop Cleanup
 * Removed a large number of junk / annoying physics props.
