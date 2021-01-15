@@ -1,1 +1,112 @@
-B
+`> **Developer Note:**`
+
+`<img src="image" width="400">`
+
+### Distance Points
+**Vanilla:** 600  
+**Zonemod 1.9.9:** 800  
+**Rework:** 800  
+
+### Tank Ban Range
+**Vanilla:** N/A  
+**Zonemod 1.9.9:** N/A  
+**Rework:** 74% - 100%  
+* Ban range starts as survivors approach the first gate for the event, and lasts for the rest of the map
+> **Developer Note:** This prevents the issue where very late tanks do not spawn on this map, and ensures survivors are never forced to drop to fight the tank, as well as generally reducing the chance of a tank in the sewers.
+
+### Event Horde Limit
+**Vanilla:** Infinite  
+**Zonemod 1.9.9:** 150  
+**Rework:** 2 panic events  
+> **Developer Note:** In combination with the changes to the routing for this event it should help make things a bit more interesting for both sides. Survivors can either choose to hold out or quickly rush the event, without prolonging the holdout in any one spot, or overwhelming the survivors with common at the end of an already long map.
+
+<hr>
+
+### Director & Event Modification
+* Added obscured spawns around the back area of the room where survivors first drop into the sewers, allowing SI and hordes to spawn.
+> **Developer Note:** Obscured spawns are in blue, green areas are regular spawns. This should help with tank fights in this room, and make landing boomers spawn horde much closer to the survivors.
+* Each gate now triggers a single separate panic event when opened.
+> **Developer Note:** In combination with the changes to the routing for this event it should help make things a bit more interesting for both sides. Survivors can either choose to hold out or quickly rush the event, without prolonging the holdout in any one spot, or overwhelming the survivors with common at the end of an already long map.
+
+### Saferoom Items
+
+### Map Items
+* Removed some useless pill spawns near the beginning and end of the map.
+* Added a pill cabinet in the jazz club.
+> **Developer Note:** This will help better distribute pills on this map.
+* Added a single pickup magnum by the start of the event.
+* Made the melee weapon by the start of the event a guaranteed spawn and always be a fireaxe.
+
+### Ammo Piles
+* Added an ammo pile in the pool room.
+* Added an ammo pile in the jazz club.
+* Adjusted the position of the floating ammo pile by the event.
+
+### Hittables
+
+### Exploits Blocked
+* Blocked survivors from standing on the signs in the pool room by the bar.
+* Blocked survivors from standing on the AC units at the Jones & Sons building exit by jumping out the top window.
+* Blocked survivors from standing on the red awning at the Jones & Sons building exit.
+* Blocked survivors from climbing on the props by the bus stop outside the jazz club.
+* Blocked survivors from standing on the food cart outside the jazz club.
+* Blocked survivors from standing on the electrical box outside the jazz club.
+* Blocked survivors from getting behind the pipes in the corner at the start of the jazz club underground.
+
+### Out of Bounds
+* Blocked survivors from getting stuck out of bounds behind an alley near the saferoom.
+
+### Stuck Spots
+
+### Nuisance & Quality of Life Changes
+* Disabled the jukebox to prevent trolling.
+* Fixed LOS issues on the jukebox.
+* Added collision to the right end of the jazz club awning.
+* Removed some of the breakable walls in the room on the left in the jazz club underground.
+> **Developer Note:** This will allow infected to use this room, as only survivors and tanks can break these walls.
+* Clipped the debris piles in the sewer.
+* Added collision to a non-solid part of a pipe in the sewer.
+
+### Props
+* Added an additional upturned pool table in the pool room.
+* Added a traffic barrel at the back of the construction site to allow players to jump over the fence.
+* Added a prop to spawn behind on the unused fire escape next to the plank crossing.
+* Added a sign to the jazz club awning.
+* Added planks to walk on in the room where survivors drop into the sewer.
+* Added some pipes to the back and front of the room where survivors drop into the sewer.
+* Added a pipe in the area between the 2 platforms before the first event gate.
+* Added pipes to the left of the first event gate.
+* Added some rocks by the ladder to climb up to the second gate.
+* Added some pipes and rocks in the area after the second gate.
+* Added some pipes in the tunnel leading to the saferoom.
+
+### Ladder Attack Nerf
+
+### Map Sounds
+* Both event alarms fade out after a few seconds.
+
+### Particles and Visual Effects
+
+### Clips
+
+### Triggers
+
+### Ladders
+* Added ladders that allow **survivors** to climb up the middle section of the construction site from both sides.
+* Added a ladder for **survivors** at the back of the construction site.
+* Added a ladder for **survivors** to climb on the green dumpster by the cement mixer.
+* Added an infected ladder to get on the unused fire escape next to the plank crossing.
+* Added an infected ladder to get to the top floor of the Jones & Sons building exit.
+* Added an infected ladder to get on top of the jazz club awning.
+* Added many infected ladders to the walkways in the sewer.
+
+### Plank Crossing Rework
+* Blocked the lower section of the fire escape, forcing survivors to reach the top via the indoor route.
+    * This also reduces the value of the skip from the lower section as survivors still have to go to the top floor to do it.
+* Opened up an alternative path to the right.
+    * The tunnel exit is barricaded, forcing survivors to go inside the building up to the top floor.
+* The barricade at the Jones & Sons building exit has some boxes to jump back over, the nearby car can also be used.
+
+### Event Route Rework
+* Added a ladder for **survivors** to access the walkway by the first gate.
+* Survivors are forced to drop from the walkway once they are near the ladder to reach the second gate.
