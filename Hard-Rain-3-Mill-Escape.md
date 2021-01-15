@@ -91,6 +91,7 @@
 ### Map Sounds
 
 ### Particles and Visual Effects
+* Removed the storm effect from the map, which also prevents a glitch where the storm becomes permanently active.
 
 ### Clips
 * Removed Valve's clips in the grinder area that prevented players from jumping in some places.
