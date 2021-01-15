@@ -27,3 +27,7 @@
 3. [Cemetery](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/The-Parish-3-Cemetery)
 4. [Quarter](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/The-Parish-4-Quarter)
 5. [Bridge](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/The-Parish-5-Bridge)
+### The Passing
+1. [Riverbank](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/The-Passing-1-Riverbank)
+2. [Underground](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/The-Passing-2-Underground)
+3. [Port](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/The-Passing-3-Port)
