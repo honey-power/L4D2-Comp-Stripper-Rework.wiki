@@ -117,20 +117,42 @@
 
 ### Ladders
 * Added ladders that allow **survivors** to climb up the middle section of the construction site from both sides.
+<img src="https://i.imgur.com/jdsN7sU.jpg" width="400">
+<img src="https://i.imgur.com/hlWbLGu.jpg" width="400">
+
 * Added a ladder for **survivors** at the back of the construction site.
+<img src="https://i.imgur.com/GNYhCQf.jpg" width="400">
+
 * Added a ladder for **survivors** to climb on the green dumpster by the cement mixer.
+<img src="https://i.imgur.com/zjBAuW4.jpg" width="400">
+
 * Added an infected ladder to get on the unused fire escape next to the plank crossing.
+<img src="https://i.imgur.com/mK1m4Rh.jpg" width="400">
+
 * Added an infected ladder to get to the top floor of the Jones & Sons building exit.
+<img src="https://i.imgur.com/tfbQG0P.jpg" width="400">
+
 * Added an infected ladder to get on top of the jazz club awning.
 * Added many infected ladders to the walkways in the sewer.
+<img src="https://i.imgur.com/HOEFyIM.jpeg" width="400">
+<img src="https://i.imgur.com/h6c3hqm.jpg" width="400">
+<img src="https://i.imgur.com/nyMYa4x.jpg" width="400">
+<img src="https://i.imgur.com/7cDnXOw.jpg" width="400">
 
 ### Plank Crossing Rework
 * Blocked the lower section of the fire escape, forcing survivors to reach the top via the indoor route.
     * This also reduces the value of the skip from the lower section as survivors still have to go to the top floor to do it.
+<img src="https://i.imgur.com/Oq8LUiL.jpg" width="400">
+
 * Opened up an alternative path to the right.
     * The tunnel exit is barricaded, forcing survivors to go inside the building up to the top floor.
-* The barricade at the Jones & Sons building exit has some boxes to jump back over, the nearby car can also be used.
+    * The barricade at the Jones & Sons building exit has some boxes to jump back over, the nearby car can also be used.
+<img src="https://i.imgur.com/9TckLdh.jpg" width="400">
+<img src="https://i.imgur.com/pkpX6tf.jpg" width="400">
+<img src="https://i.imgur.com/C8YijNw.jpg" width="400">
 
 ### Event Route Rework
 * Added a ladder for **survivors** to access the walkway by the first gate.
 * Survivors are forced to drop from the walkway once they are near the ladder to reach the second gate.
+<img src="https://i.imgur.com/siwEIdL.jpg" width="400">
+<img src="https://i.imgur.com/ywsCEFu.jpg" width="400">
