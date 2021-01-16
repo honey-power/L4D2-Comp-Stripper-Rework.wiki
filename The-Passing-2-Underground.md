@@ -17,16 +17,17 @@
 ### Event Horde Limit
 **Vanilla:** Infinite  
 **Zonemod 1.9.9:** 150  
-**Rework:** 2 panic events  
+**Rework:** Each gate now triggers a single separate panic event when opened
 > **Developer Note:** In combination with the changes to the routing for this event it should help make things a bit more interesting for both sides. Survivors can either choose to hold out or quickly rush the event, without prolonging the holdout in any one spot, or overwhelming the survivors with common at the end of an already long map.
 
 <hr>
 
 ### Director & Event Modification
 * Added obscured spawns around the back area of the room where survivors first drop into the sewers, allowing SI and hordes to spawn.
+https://i.imgur.com/pVwsXOO.jpg
+<img src="image" width="400">
+
 > **Developer Note:** Obscured spawns are in blue, green areas are regular spawns. This should help with tank fights in this room, and make landing boomers spawn horde much closer to the survivors.
-* Each gate now triggers a single separate panic event when opened.
-> **Developer Note:** In combination with the changes to the routing for this event it should help make things a bit more interesting for both sides. Survivors can either choose to hold out or quickly rush the event, without prolonging the holdout in any one spot, or overwhelming the survivors with common at the end of an already long map.
 
 ### Saferoom Items
 
@@ -63,22 +64,46 @@
 * Fixed LOS issues on the jukebox.
 * Added collision to the right end of the jazz club awning.
 * Removed some of the breakable walls in the room on the left in the jazz club underground.
+<img src="https://i.imgur.com/TVoaCjt.jpeg" width="400">
+
 > **Developer Note:** This will allow infected to use this room, as only survivors and tanks can break these walls.
 * Clipped the debris piles in the sewer.
 * Added collision to a non-solid part of a pipe in the sewer.
 
 ### Props
 * Added an additional upturned pool table in the pool room.
+<img src="https://i.imgur.com/fSalgpz.jpeg" width="400">
+
 * Added a traffic barrel at the back of the construction site to allow players to jump over the fence.
+<img src="https://i.imgur.com/1SqEkWx.jpg" width="400">
+
 * Added a prop to spawn behind on the unused fire escape next to the plank crossing.
 * Added a sign to the jazz club awning.
+<img src="https://i.imgur.com/1Wx00cs.jpeg" width="400">
+
 * Added planks to walk on in the room where survivors drop into the sewer.
+<img src="https://i.imgur.com/pZJJz14.jpg" width="400">
+
 * Added some pipes to the back and front of the room where survivors drop into the sewer.
+<img src="https://i.imgur.com/adVmSpB.jpeg" width="400">
+<img src="https://i.imgur.com/imXtIMk.jpg" width="400">
+
 * Added a pipe in the area between the 2 platforms before the first event gate.
+<img src="https://i.imgur.com/T3weY3l.jpg" width="400">
+
 * Added pipes to the left of the first event gate.
+<img src="https://i.imgur.com/lSJXe0I.jpg" width="400">
+
 * Added some rocks by the ladder to climb up to the second gate.
+<img src="https://i.imgur.com/c4kYqgh.jpg" width="400">
+
 * Added some pipes and rocks in the area after the second gate.
+<img src="https://i.imgur.com/kC2oEyQ.jpg" width="400">
+<img src="https://i.imgur.com/nNGOEm8.jpeg" width="400">
+
 * Added some pipes in the tunnel leading to the saferoom.
+<img src="https://i.imgur.com/Y4p5UoS.jpeg" width="400">
+<img src="https://i.imgur.com/cnZLDtD.jpg" width="400">
 
 ### Ladder Attack Nerf
 
