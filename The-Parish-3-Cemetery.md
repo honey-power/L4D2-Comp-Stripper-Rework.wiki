@@ -64,9 +64,6 @@
 * Clipped the draped bodies after the trailer drop by the green dumpster.
 * Added a prop for a ladder by the sewer drop.
 * Clipping on the stairs leading to the bridge after the parking lot to stop players getting stuck on the corners.
-* Made inactive alarm cars a different color to help players tell them apart.
-<img src="https://i.imgur.com/raHVUOC.jpg" width="400">
-
 * Removed a fallen over barrel by the shed.
 * Removed the barrel on the top of the stack by the shed.
 
