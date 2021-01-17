@@ -1,21 +1,19 @@
-`> **Developer Note:**`
-
-`<img src="image" width="400">`
-
 ### Distance Points
-**Vanilla:**  
-**Zonemod 1.9.9:**  
-**Rework:**  
+**Vanilla:** 600  
+**Zonemod 1.9.9:** 700  
+**Rework:** 700  
 
 ### Tank Ban Range
-**Vanilla:**  
-**Zonemod 1.9.9:**  
-**Rework:**  
+**Vanilla:** 0% - 30%  
+**Zonemod 1.9.9:** N/A  
+**Rework:** 72% - 78%  
+* Ban range starts before the gravel pile, and ends after reaching the barge.
+> **Developer Note:** In addition to preventing the tank from spawning during the event, this prevents some glitched tank spawns in this area.
 
 ### Event Horde Limit
-**Vanilla:**  
-**Zonemod 1.9.9:**  
-**Rework:**  
+**Vanilla:** N/A  
+**Zonemod 1.9.9:** N/A  
+**Rework:** N/A  
 
 <hr>
 
@@ -24,18 +22,23 @@
 ### Saferoom Items
 
 ### Map Items
+* Removed a useless pill spawn at the end of the map.
 
 ### Ammo Piles
 
 ### Hittables
 
 ### Exploits Blocked
+* Blocked survivors from accessing the barge early by ledge hanging.
+* Blocked infected from sitting in the end saferoom ceiling to stop the round from ending.
 
 ### Out of Bounds
 
 ### Stuck Spots
 
 ### Nuisance & Quality of Life Changes
+* Clipped a fallen lamp post before open water section to stop players from getting stuck.
+* Removed forced slow movement on the gravel pile.
 
 ### Props
 
@@ -46,17 +49,11 @@
 ### Particles and Visual Effects
 
 ### Clips
+* Removed Valve's added blockers by the barge and on the cement truck.
 
 ### Triggers
 
 ### Ladders
-
-### [Map Specific Changes]
-
-<hr>
-
-### Spit Block
-
-### Tank Spawn Fix
-
-Non-stripper changes, e.g. config changes, spit block, spawns, tank spawn warps/fixes
+* Added an infected ladder to reach the platform for the first silo from the left.
+* Added an infected ladder to climb on the truck on the bridge before the car shop.
+* Added an infected ladder to get on the higher part of a roof by the end saferoom.
