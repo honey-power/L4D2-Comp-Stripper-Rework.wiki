@@ -1,31 +1,31 @@
-`> **Developer Note:**`
-
-`<img src="image" width="400">`
-
 ### Distance Points
-**Vanilla:**  
-**Zonemod 1.9.9:**  
-**Rework:**  
+**Vanilla:** 500  
+**Zonemod 1.9.9:** 700  
+**Rework:** 600  
 
 ### Tank Ban Range
-**Vanilla:**  
-**Zonemod 1.9.9:**  
-**Rework:**  
+**Vanilla:** N/A  
+**Zonemod 1.9.9:** N/A  
+**Rework:** N/A  
 
 ### Event Horde Limit
-**Vanilla:**  
-**Zonemod 1.9.9:**  
-**Rework:**  
+**Vanilla:** N/A  
+**Zonemod 1.9.9:** N/A  
+**Rework:** N/A  
 
 <hr>
 
 ### Director & Event Modification
+* Added spawn positions for the L4D2 survivors to help with strange spawn placements when using `thesaccing.vpk` to combine The Passing and The Sacrifice.
+* The 2nd train car door automatically opens 20 seconds after the first one is opened.
+> **Developer Note:** This gives the tank an additional option for getting out of the train car, they can now choose to wait for the door to open to avoid the chip from coming out the front, and encourage survivors to aggressively push the tank to prevent a free escape.
 
 ### Saferoom Items
 
 ### Map Items
 
 ### Ammo Piles
+* Added an ammo pile in the brick factory, by the front loader.
 
 ### Hittables
 
@@ -50,13 +50,3 @@
 ### Triggers
 
 ### Ladders
-
-### [Map Specific Changes]
-
-<hr>
-
-### Spit Block
-
-### Tank Spawn Fix
-
-Non-stripper changes, e.g. config changes, spit block, spawns, tank spawn warps/fixes
