@@ -4,7 +4,7 @@
 ## Global Changes
 Some files in the Stripper rework apply global changes that are not config dependent as they are not gameplay related, as such the following files can replace the existing files on your server:
 * `addons/sourcemod/configs/saferoominfo.txt`
-* `scripts/vscripts/c7m3_port_finale_rework.nut`
+* All files in: `scripts/vscripts/`
 
 ## Installing Stripper Rework Globally
 This section will cover how to install the Stripper rework as the default Stripper config that always loads on your server. If you are looking for instructions to add the Stripper rework to your config see the **[next](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Server-Installation-Guide#adding-stripper-rework-to-configs)** section.<br>
