@@ -1,7 +1,3 @@
-`> **Developer Note:**`
-
-`<img src="image" width="400">`
-
 ### Distance Points
 **Vanilla:** 700  
 **Zonemod 1.9.9:** 700  
@@ -21,8 +17,8 @@
 
 ### Director & Event Modification
 * Removed the _RNG_ from the finale, the order of events on the finale is now consistent and the same for both teams. The new behaviour is now:
-    * First button: Horde first, then tank (was previous 50/50 chance of horde or tank first).
-    * Second button: Horde first, then tank (was previous 50/50 chance of horde or tank first).
+    * First button: Horde first, then tank (was previously a 50/50 chance of horde or tank first).
+    * Second button: Horde first, then tank (was previously a 50/50 chance of horde or tank first).
     * Last button: Spawns a tank very quickly after being pressed (unchanged).
 > **Developer Note:** Activating multiple generators will still behave in the same way, just acting as if the RNG had rolled the order specified above.
 * The finale now ends when the button on the bridge is pressed, removing the need to sacrifice a player at the end.
