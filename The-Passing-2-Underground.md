@@ -1,11 +1,11 @@
 ### Distance Points
 **Vanilla:** 600  
-**Zonemod 1.9.9:** 800  
+**Zonemod 1.9.X:** 800  
 **Rework:** 800  
 
 ### Tank Ban Range
 **Vanilla:** N/A  
-**Zonemod 1.9.9:** N/A  
+**Zonemod 1.9.X:** N/A  
 **Rework:** 74% - 100%  
 <img src="https://i.imgur.com/m2aEtW6.jpg" width="400">
 * Ban range starts as survivors approach the first gate for the event, and lasts for the rest of the map
@@ -13,7 +13,7 @@
 
 ### Event Horde Limit
 **Vanilla:** Infinite  
-**Zonemod 1.9.9:** 150  
+**Zonemod 1.9.X:** 150  
 **Rework:** Each gate now triggers a single separate panic event when opened
 > **Developer Note:** In combination with the changes to the routing for this event it should help make things a bit more interesting for both sides. Survivors can either choose to hold out or quickly rush the event, without prolonging the holdout in any one spot, or overwhelming the survivors with common at the end of an already long map.
 
