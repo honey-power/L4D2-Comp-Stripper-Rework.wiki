@@ -1,11 +1,11 @@
 ### Distance Points
 **Vanilla:** 500  
-**Zonemod 1.9.9:** 500  
+**Zonemod 1.9.X:** 500  
 **Rework:** 600  
 
 ### Tank Ban Range
 **Vanilla:** N/A  
-**Zonemod 1.9.9:** 49% - 54%  
+**Zonemod 1.9.X:** 49% - 54%  
 **Rework:** 49% - 54%  
 * Ban range starts just before the CEDA trailer, and ends just after the CEDA trailer near the first corner.
 
@@ -13,7 +13,7 @@
 
 ### Event Horde Limit
 **Vanilla:** N/A  
-**Zonemod 1.9.9:** 240  
+**Zonemod 1.9.X:** 240  
 **Rework:** N/A  
 > **Developer Note:** Holding out this entire event is not fun, balanced or interesting for anyone. It also massively changes the dynamic for late tank fights, turning them into either completely free wipes or very survivor-sided depending on survivor health going into the event.
 
