@@ -20,7 +20,7 @@
 <hr>
 
 ### Director & Event Modification
-* Added obscured spawns around the back area of the room where survivors first drop into the sewers, allowing SI and hordes to spawn without blocking LOS as long as survivors are far enough away.
+* Added obscured spawns around the back area of the room where survivors first drop into the sewers, allowing SI and hordes to spawn without blocking LOS as long as survivors are far away enough.
 <img src="https://i.imgur.com/pVwsXOO.jpg" width="400">
 
 > **Developer Note:** Obscured spawns are in blue, green areas are regular spawns. This should help with tank fights in this room, and make landing boomers spawn horde much closer to the survivors.
