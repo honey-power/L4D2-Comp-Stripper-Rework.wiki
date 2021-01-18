@@ -1,11 +1,11 @@
 ### Distance Points
 **Vanilla:** 700  
-**Zonemod 1.9.9:** 600  
+**Zonemod 1.9.X:** 600  
 **Rework:** 700  
 
 ### Tank Ban Range
 **Vanilla:** N/A  
-**Zonemod 1.9.9:** 64% - 68%  
+**Zonemod 1.9.X:** 64% - 68%  
 **Rework:** 64% - 68%  
 <img src="https://i.imgur.com/18AVNtZ.jpeg" width="400">
 <img src="https://i.imgur.com/3xDzDBf.jpg" width="400">
@@ -13,7 +13,7 @@
 
 ### Event Horde Limit
 **Vanilla:** Infinite  
-**Zonemod 1.9.9:** 180  
+**Zonemod 1.9.X:** 180  
 **Rework:** 150  
 
 <hr>
