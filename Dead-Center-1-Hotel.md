@@ -1,20 +1,20 @@
 ### Distance Points
-**Vanilla:** 500  
-**Zonemod 1.9.9:** 400  
-**Rework:** 500  
+**Vanilla:** 500 <br>
+**Zonemod 1.9.X:** 400 <br>
+**Rework:** 500 <br>
 
 ### Tank Ban Range
-**Vanilla:** 0% - 60%  
-**Zonemod 1.9.9:** 28% - 82%  
-**Rework:** 38% - 79%  
+**Vanilla:** 0% - 60% <br>
+**Zonemod 1.9.X:** 28% - 82% <br>
+**Rework:** 38% - 79% <br>
 <img src="https://i.imgur.com/3d5QK5p.jpg" width="400"> <img src="https://i.imgur.com/RTCSl8H.jpg" width="400">
 * Ban range starts by first outside section, and ends after taking a few steps out of the elevator.
 > **Developer Note:** This should help add a bit of variety to the tank spawns on this map.
 
 ### Event Horde Limit
-**Vanilla:** N/A  
-**Zonemod 1.9.9:** N/A  
-**Rework:** N/A  
+**Vanilla:** N/A <br>
+**Zonemod 1.9.X:** N/A <br>
+**Rework:** N/A <br>
 
 <hr>
 
