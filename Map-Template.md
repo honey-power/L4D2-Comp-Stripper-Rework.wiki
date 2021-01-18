@@ -3,9 +3,9 @@
 `<img src="image" width="400">`
 
 ### Distance Points
-**Vanilla:**  
-**Zonemod 1.9.9:**  
-**Rework:**  
+**Vanilla:** <br>
+**Zonemod 1.9.X:** <br>
+**Rework:** <br>
 
 ### Tank Ban Range
 **Vanilla:**  
