@@ -39,7 +39,10 @@
 * Blocked survivors from climbing up the electrical box to return back up the one way balcony drop.
 * Blocked survivors from standing on a garage door in the first street.
 * Blocked survivors from standing on a clip above the garage in the first street.
+* Blocked survivors from standing on the edge of the garage roof in the first street.
 * Extended the clip on the pool room return drop that prevents survivors from skipping the pool room early.
+* Blocked survivors from standing on a door frame at the pool room drop.
+* Blocked survivors from standing on the edge of the electrical box at the pool room drop.
 * Blocked survivors from standing on the garage doors after the pool room.
 * Blocked survivors from standing on the green fence after the pool room.
 * Blocked survivors from standing on a fence / getting out of bounds at the end of the alley after the pool room.
