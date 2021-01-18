@@ -3,17 +3,17 @@ Also of note on map 4, the issue of being unable to pounce by the shrubs near th
 
 ### Distance Points
 **Vanilla:** 700  
-**Zonemod 1.9.9:** 400  
+**Zonemod 1.9.X:** 400  
 **Rework:** 500  
 
 ### Tank Ban Range
 **Vanilla:** N/A  
-**Zonemod 1.9.9:** N/A  
+**Zonemod 1.9.X:** N/A  
 **Rework:** N/A  
 
 ### Event Horde Limit
 **Vanilla:** N/A  
-**Zonemod 1.9.9:** N/A  
+**Zonemod 1.9.X:** N/A  
 **Rework:** N/A  
 
 <hr>
