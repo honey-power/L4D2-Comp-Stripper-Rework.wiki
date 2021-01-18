@@ -1,17 +1,17 @@
 ### Distance Points
 **Vanilla:** 400  
-**Zonemod 1.9.9:** 300  
+**Zonemod 1.9.X:** 300  
 **Rework:** 300  
 
 ### Tank Ban Range
 **Vanilla:** N/A  
-**Zonemod 1.9.9:** 0% - 38%  
+**Zonemod 1.9.X:** 0% - 38%  
 **Rework:** 0% - 38%  
 * Ban range starts from the saferoom and ends as survivors reach the waterfront market sign near the start.
 
 ### Event Horde Limit
 **Vanilla:** N/A  
-**Zonemod 1.9.9:** N/A  
+**Zonemod 1.9.X:** N/A  
 **Rework:** N/A  
 
 <hr>
