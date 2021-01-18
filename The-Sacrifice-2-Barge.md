@@ -7,6 +7,8 @@
 **Vanilla:** 0% - 30%  
 **Zonemod 1.9.9:** N/A  
 **Rework:** 72% - 78%  
+https://i.imgur.com/Vf2RIl9.jpg
+https://i.imgur.com/daAbVzl.jpg
 * Ban range starts before the gravel pile, and ends after reaching the barge.
 > **Developer Note:** In addition to preventing the tank from spawning during the event, this prevents some glitched tank spawns in this area.
 
@@ -56,4 +58,6 @@
 ### Ladders
 * Added an infected ladder to reach the platform for the first silo from the left.
 * Added an infected ladder to climb on the truck on the bridge before the car shop.
+https://i.imgur.com/eiPoGOY.jpeg
 * Added an infected ladder to get on the higher part of a roof by the end saferoom.
+https://i.imgur.com/j6fKBuW.jpg
