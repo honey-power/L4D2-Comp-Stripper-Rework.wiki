@@ -82,7 +82,7 @@
 <img src="https://i.imgur.com/xXTqWYX.jpg" width="400">
 
 * Added some rocks in the open area before the steep hill.
-<img src="https://i.imgur.com/AxmNqDh.jpeg" width="400">
+<img src="https://i.imgur.com/t9fwzCv.jpeg" width="400">
 
 * Added a tree in the back of the open area before the steep hill.
 * Added a parking lot light on the left by the end saferoom.
