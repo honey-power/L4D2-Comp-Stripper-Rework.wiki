@@ -45,7 +45,7 @@
 
 ### Entity Type Fixes
 * Replaced all `prop_physics_multiplayer` entities with `prop_physics`.
-    * Some custom campaigns used this redundant entity that serves no purpose in L4D2, which was preventing the physics prop changes below from being applied to them.
+    * Some custom campaigns used this redundant entity type that serves no purpose in L4D2, which was preventing the physics prop changes below from being applied to them.
 
 ### Junk Prop Cleanup
 * Removed a large number of junk / annoying physics props.
