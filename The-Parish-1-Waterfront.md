@@ -53,6 +53,7 @@
 * Removed a table and chairs on the balcony opposite the saferoom.
 * Removed a table in the bar that can fall over when spawning and block a doorway.
 * Fixed LOS issues on jukebox in the bar.
+* Added glass to the wrecked car that lacked windows.
 
 ### Props
 * Added plant pot to spawn behind on the balcony opposite the saferoom.
