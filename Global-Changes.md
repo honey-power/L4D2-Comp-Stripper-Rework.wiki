@@ -43,6 +43,10 @@
     * Explosive fuel barrels (from The Sacrifice)
 > **Developer Note:** Removal of medkit spawns should be handled by plugins due to finale pill spawn requirements.
 
+### Entity Type Fixes
+* Replaced all `prop_physics_multiplayer` entities with `prop_physics`.
+    * Some custom campaigns used this redundant entity that serves no purpose in L4D2, which was preventing the physics prop changes below from being applied to them.
+
 ### Junk Prop Cleanup
 * Removed a large number of junk / annoying physics props.
     * This will clean up the maps a bit and stop players getting stuck on some props.
