@@ -30,6 +30,7 @@
 <img src="https://i.imgur.com/TdYzJlP.jpeg" width="400">
 
 ### Hittables
+* Removed one of the bumper cars from the saferoom.
 * Removed one of the dumpsters outside the bumper cars exit.
 <img src="https://i.imgur.com/JSqlE37.jpeg" width="400">
 
