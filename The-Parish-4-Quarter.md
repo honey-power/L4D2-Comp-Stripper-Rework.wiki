@@ -65,10 +65,6 @@
 * Blocked players from entering the upper floor of the end saferoom.
 
 ### Props
-* Added an additional upturned pool table to the pool room.
-<img src="https://i.imgur.com/6lJnXQE.jpg" width="400">
-
-> **Developer Note:** This will help tanks potentially get more corners here and make survivor escapes less free, and require survivors to consider their positions to block spawns.
 
 ### Ladder Attack Nerf
 
