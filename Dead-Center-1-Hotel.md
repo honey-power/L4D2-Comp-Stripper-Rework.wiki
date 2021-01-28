@@ -28,7 +28,9 @@
 
 ### Map Items
 * Added a single pickup magnum on the cleaning cart just outside the saferoom.
-* Added a single pickup Pump Shotgun and Unsilenced SMG on the cleaning cart on the corner of the first hallway
+* Added a single pickup Pump Shotgun and Unsilenced SMG on the cleaning cart on the corner of the first hallway.
+<img src="https://i.imgur.com/Fr3UOKU.jpeg" width="400">
+
 > **Developer Note:** This is to make the beginning section of this map more balanced and enjoyable. The guns will encouraging players to leave the saferoom for the early tank, forcing them to let infected spawn in the saferoom in exchange for everyone having a gun.
 * The melee weapon in the map room is now guaranteed to spawn.
 * Added a melee weapon to the room by the elevator.
