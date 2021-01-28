@@ -171,6 +171,7 @@
 ### New Area
 * Opened up a new area between the warehouse exit and Kiddyland as a potential area to fight tanks and look for items.
 <img src="https://i.imgur.com/se5OP5U.jpeg" width="400">
+
 * Added a sign to one of the game buildings for spawns.
 * Added an additional vent to the rides building roof.
 * Added a deagle spawn to the tables near the Peanut Gallery.
