@@ -174,7 +174,7 @@
 
 * Added a sign to one of the game buildings for spawns.
 * Added an additional vent to the rides building roof.
-* Added a deagle spawn to the tables near the Peanut Gallery.
+* Added a deagle spawn to the table near the entrance.
 <img src="https://i.imgur.com/Nie41ED.jpg" width="400">
 
 * Added a potential pill spawn to one of the game buildings.
