@@ -21,7 +21,7 @@
 ### Director & Event Modification
 * The survivors must now call the elevator up to them, starting a panic event!
     * Press the glowing elevator call button to start the event.
-    * The event lasts about 40 seconds from pressing the button to the doors opening
+    * The event lasts about 30 seconds from pressing the button to the doors opening
 
 ### Saferoom Items
 * Added a single pickup Chrome Shotgun and Silenced SMG to the saferoom.
