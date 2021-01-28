@@ -170,12 +170,14 @@
 
 ### New Area
 * Opened up a new area between the warehouse exit and Kiddyland as a potential area to fight tanks and look for items.
+<img src="https://i.imgur.com/se5OP5U.jpeg" width="400">
 * Added a sign to one of the game buildings for spawns.
 * Added an additional vent to the rides building roof.
 * Added a deagle spawn to the tables near the Peanut Gallery.
-* Added a potential pill spawn to one of the game buildings.
 <img src="https://i.imgur.com/Nie41ED.jpg" width="400">
-<img src="https://i.imgur.com/se5OP5U.jpeg" width="400">
+
+* Added a potential pill spawn to one of the game buildings.
+
 
 > **Fun Fact:** This area was intented to be part of the scavenge map on Fairgrounds, but many of the maps for the other gamemodes on Dark Carnival were not finished before L4D2's release.
 
