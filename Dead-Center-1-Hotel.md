@@ -75,6 +75,7 @@
 
 ### Map Sounds
 * Removed the chopper sound effect during the intro.
+* Remove fire sounds from the start of the map that can sometimes loop forever and play across the entire map.
 * Removed the sounds from the hotel walls / ceiling burning.
 
 ### Particles and Visual Effects
