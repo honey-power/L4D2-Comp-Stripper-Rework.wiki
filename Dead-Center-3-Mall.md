@@ -38,6 +38,7 @@
 * The pill cabinet on the lower event route has been moved to the hallway on the other side of the wall from the room it was in.
 
 ### Ammo Piles
+* As mentioned above, ammo is now available in the Just 4 Kidz store at the event.
 
 ### Hittables
 
