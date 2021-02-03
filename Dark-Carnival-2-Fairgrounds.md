@@ -98,7 +98,7 @@
 * Added a small pipe to allow infected to jump from the slanted roof into the room above in Kiddyland. The pipe is only solid for infected.
 * Added fence covers to the fences under the pill room before the one way drop.
 * Added additional fences under the pill room before the one way drop.
-<img src="https://i.imgur.com/zd48HtX.jpeg" width="400">
+<img src="https://i.imgur.com/8CF7zGx.jpg" width="400">
 
 > **Developer Note:** This should make chipping tanks through the fence here more risky.
 * Added extra trains to the slide train tracks.
