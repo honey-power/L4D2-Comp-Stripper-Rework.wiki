@@ -22,6 +22,7 @@
 * The survivors must now call the elevator up to them, starting a panic event!
     * Press the glowing elevator call button to start the event.
     * The event lasts about 30 seconds from pressing the button to the doors opening
+* Removed scripted zombie spawns that fall through the windows at the end saferoom
 
 ### Saferoom Items
 * Added a single pickup Chrome Shotgun and Silenced SMG to the saferoom.
@@ -75,11 +76,10 @@
 
 ### Map Sounds
 * Removed the chopper sound effect during the intro.
-* Remove fire sounds from the start of the map that can sometimes loop forever and play across the entire map.
-* Removed the sounds from the hotel walls / ceiling burning.
+* Removed various sounds from the hotel burning and collapsing.
 
 ### Particles and Visual Effects
-* Removed the effect sequences for the hotel walls / ceiling burning.
+* Removed various effects from the hotel burning and collapsing.
 * Reduced the density of the fog and smoke on the ground floor.
 * Removed the contrast effect on the ground floor to improve visibility.
 
