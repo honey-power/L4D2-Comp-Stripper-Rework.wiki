@@ -75,6 +75,7 @@ Blocked a stuck spot on top of the saferoom photocopier.
 * Added a hedge at the highway sign above the underpass street soinfected can jump on the sign to reach the other side.
 <img src="https://i.imgur.com/CrqYewm.jpeg" width="400">
 
+* Added a fence cover by the green dumpster.
 * Added some plywood by the green dumpster to make spawning here slightly easier.
 <img src="https://i.imgur.com/llh4KQP.jpeg" width="400">
 
