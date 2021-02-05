@@ -22,7 +22,7 @@
 * Added a crate as an alternative way up the stairs at the gun store exit.
 <img src="https://i.imgur.com/BwI3dcp.jpg" width="400">
 
-* Enabled the 2 alarm cars after the event.
+* Enabled 2 alarm cars after the event.
 
 ### Saferoom Items
 
