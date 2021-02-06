@@ -35,6 +35,7 @@
 * Removed a useless pill spawn at the very end of the map
 
 ### Ammo Piles
+* Added an ammo pile by the event button.
 
 ### Hittables
 * Made the car outside saferoom unhittable.
