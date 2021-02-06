@@ -35,9 +35,11 @@
 
 ### Map Items
 * Removed an impossible to reach item spawn at the start of the map.
+* Added guareneteed shotgun and SMG spawns to the back corner before the event path.
 * The pill cabinet on the lower event route has been moved to the hallway on the other side of the wall from the room it was in.
 
 ### Ammo Piles
+* Added an ammo pile on the boxes after the stairs on the event path
 * Ammo is now available in the Just For Kidz store at the event (was removed in previous configs).
 
 ### Hittables
