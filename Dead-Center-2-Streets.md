@@ -83,6 +83,7 @@ Blocked a stuck spot on top of the saferoom photocopier.
 
 * Added boxes to the walkway before the gun store.
 * Added a billboard by the walkway before the gun store.
+<img src="https://i.imgur.com/OBEa8ZB.jpg" width="400">
 
 * Added a crashed bus after the event.
 <img src="https://i.imgur.com/LE4BoS5.jpeg" width="400">
