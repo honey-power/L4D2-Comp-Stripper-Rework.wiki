@@ -81,6 +81,9 @@ Blocked a stuck spot on top of the saferoom photocopier.
 * Added some plywood by the green dumpster to make spawning here slightly easier.
 <img src="https://i.imgur.com/llh4KQP.jpeg" width="400">
 
+* Added boxes to the walkway before the gun store.
+* Added a billboard by the walkway before the gun store.
+
 * Added a crashed bus after the event.
 <img src="https://i.imgur.com/LE4BoS5.jpeg" width="400">
 
