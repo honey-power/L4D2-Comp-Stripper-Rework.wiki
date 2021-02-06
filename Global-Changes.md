@@ -14,7 +14,8 @@
     * Spawning inside the openable porta potties is now viable, and they cannot be exploited by the survivors.
 
 ### Sound Fixes
-* Removed ambient soundscapes.
+* Removed ambient soundscapes / DSP.
+* Removed microphone / speaker effects.
 
 ### Visual Effects
 * Removed the sun / flare effect from all daytime maps that blinded players.
