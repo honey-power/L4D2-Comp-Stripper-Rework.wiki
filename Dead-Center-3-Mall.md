@@ -14,7 +14,8 @@
 ### Event Horde Limit
 **Vanilla:** Infinite  
 **Zonemod 1.9.X:** 180  
-**Rework:** 150  
+**Rework:** Infinite  
+> **Developer Note:** Holding out this event removed a lot of the difficulty of this map and put survivors under no pressure to move forwards until the infected commit to attacking.
 
 <hr>
 
