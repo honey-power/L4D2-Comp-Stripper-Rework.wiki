@@ -47,6 +47,7 @@
 * Blocked skipping the first floor by jumping from the left-side balconies.
 * Blocked skipping the first floor by dropping from the window by the elevator shaft.
 * Blocked skipping the first floor by dropping to the lower ledge in the outside section.
+* Blocked survivors from standing on the awning above the check-in desk.
 
 ### Out of Bounds
 * Blocked survivors getting on the roof at the first outside section.
