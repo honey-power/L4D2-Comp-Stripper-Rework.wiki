@@ -33,8 +33,7 @@
 ### Ammo Piles
 
 ### Hittables
-* Moved the hittable police car from the bottom of the ramp by saferoom to the back area behind the tent.
-<img src="https://i.imgur.com/RONpvKr.jpg" width="400">
+* Removed the hittable police car from the bottom of the ramp by saferoom.
 
 ### Exploits Blocked
 * Blocked survivors from standing on both of the white trucks.
