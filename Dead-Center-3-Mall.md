@@ -43,6 +43,7 @@
 * Ammo is now available in the Just For Kidz store at the event (was removed in previous configs).
 
 ### Hittables
+* Moved the hand truck at the start of the event path to a less obtrusive position.
 
 ### Exploits Blocked
 * Blocked standing on a door frame by the drop leading to the event.
