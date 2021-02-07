@@ -15,7 +15,7 @@
 **Vanilla:** Infinite  
 **Zonemod 1.9.X:** 180  
 **Rework:** Infinite  
-> **Developer Note:** Holding out this event removed a lot of the difficulty of this map and put survivors under no pressure to move forwards until the infected commit to attacking.
+> **Developer Note:** Holding out this event removed a lot of the difficulty of this map and put survivors under no pressure to move forwards until the infected committed to attacking.
 
 <hr>
 
