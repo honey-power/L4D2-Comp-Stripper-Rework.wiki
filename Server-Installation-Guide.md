@@ -23,7 +23,7 @@ Add the files located in `cfg/stripper/` on this repo to `left4dead2/addons/stri
 ## Adding Stripper Rework To Configs
 This section will cover adding the Stripper rework to your competitive config.
 
-The file found within this repo are already located in the correct folders for integration with competitive configs, however to get the changes to load with a config the files need to be within that config's folders.
+The files found within this repo are already located in the correct folders for integration with competitive configs, however to get the changes to load with a config the files need to be within that config's folders.
 
 ### cfg/cfgogl/
 Create a folder for your config within `cfg/cfgogl/` and add the `mapinfo.txt` file found on this repo to the folder, overwriting the existing file.<br>
