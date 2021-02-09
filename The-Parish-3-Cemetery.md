@@ -67,8 +67,6 @@
 * Clipping on the stairs leading to the bridge after the parking lot to stop players getting stuck on the corners.
 * Removed a fallen over barrel by the shed.
 * Removed the barrel on the top of the stack by the shed.
-* Made it easier to tell which cars are not alarmed by changing their colors.
-<img src="https://i.imgur.com/eVIxgvN.jpg" width="400">
 
 ### Props
 * Added a highway sign and barrel to the bridge above the open area near the start.
