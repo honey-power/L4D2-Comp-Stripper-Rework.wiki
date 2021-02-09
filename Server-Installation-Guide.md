@@ -27,6 +27,7 @@ The files found in this repo are already located in the correct folders for inte
 
 ### cfg/cfgogl/
 Create a folder for your config within `cfg/cfgogl/` and add the `mapinfo.txt` file found on this repo to the folder, overwriting the existing file.<br>
+For example: `cfg/cfgogl/Zonemod/`
 This file defines the map distance points and tank spawn blocking values.
 
 ### cfg/stripper/
