@@ -16,10 +16,6 @@
 <hr>
 
 ### Director & Event Modification
-* Enabled the alarm car by the car park outside the souvenirs store.
-<img src="https://i.imgur.com/KpO9t3e.jpeg" width="400">
-
-> **Developer Note:** This will help add more variety to hits instead of only hitting inside, and discourage easy run backs on tanks.
 
 ### Saferoom Items
 
