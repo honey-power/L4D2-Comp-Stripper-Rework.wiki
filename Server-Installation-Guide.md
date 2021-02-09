@@ -33,4 +33,5 @@ This file defines the map distance points and tank spawn blocking values.
 ### cfg/stripper/
 Create a folder for your config within `cfg/stripper/` and add the `global_filters.cfg` file found on this repo to it.<br>
 For example: `cfg/stripper/zonemod`<br>
-Add the `cfg/stripper/maps/` folder found on this repo to the same folder.
+Add the `cfg/stripper/maps/` folder found on this repo to the same folder.<br>
+For example: `cfg/stripper/zonemod/maps`
