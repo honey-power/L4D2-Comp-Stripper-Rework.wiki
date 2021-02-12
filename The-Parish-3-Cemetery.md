@@ -97,6 +97,9 @@
 * Extended a concrete block behind a fence at the sewer drop.
 <img src="https://i.imgur.com/C0xK30S.jpg" width="400">
 
+* Extended the wall by the cemetery entrance
+<img src="https://i.imgur.com/ycFeS1K.jpeg" width="400">
+
 ### Ladder Attack Nerf
 * Added guard railings at the top of the sewer exit ladder.
 <img src="https://i.imgur.com/T266YHI.jpg" width="400">
@@ -133,6 +136,7 @@
 
 ### Cemetery Pathing
 * Blocked the alternative path at the start, forcing players to take the earliest corner.
+* Added infected ladders to this crypt.
 <img src="https://i.imgur.com/0Er4eJN.jpg" width="400">
 
 * Blocked the path directly ahead of the first corner, forcing players to take the left path.
