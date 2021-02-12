@@ -2,7 +2,7 @@
 
 <hr>
 
-## All changelogs refer to differences from the base game, and not from any previous competitive configs
+### All changelogs refer to differences from the base game, and not from any previous competitive configs
 
 ### [Global Changes](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Global-Changes) - Changes applied to all maps
 
