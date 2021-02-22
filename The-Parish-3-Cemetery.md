@@ -145,4 +145,4 @@
 <hr>
 
 ### Spit Block
-* Spit is blocked on the ladder at the sewer exit.
+* Spit does not deal damage on the ladder at the sewer exit.
