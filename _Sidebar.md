@@ -15,6 +15,11 @@
 3. [Coaster](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dark-Carnival-3-Coaster)
 4. [Barns](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dark-Carnival-4-Barns)
 5. [Concert](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dark-Carnival-5-Concert)
+### Swamp Fever
+1. [Plank Country](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Swamp-Fever-1-Plank-Country)
+2. [Swamp](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Swamp-Fever-2-Swamp)
+3. [Shanty Town](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Swamp-Fever-3-Shanty-Town)
+4. [Plantation](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Swamp-Fever-4-Plantation)
 ### Hard Rain
 1. [Milltown](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain-1-Milltown)
 2. [Sugar Mill](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain-2-Sugar-Mill)
