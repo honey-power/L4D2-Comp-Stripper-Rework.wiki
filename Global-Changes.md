@@ -1,3 +1,7 @@
+### Entity Type Fixes
+* Replaced all `prop_physics_multiplayer` entities with `prop_physics`.
+    * Some custom campaigns used this redundant entity type that serves no purpose in L4D2, which was preventing the physics prop changes below from being applied to them.
+
 ### Weapon Spawns
 * Replaced T2 weapon spawns with T1 weapons.
     * `l4d2_weaponrules` is still required.
@@ -43,10 +47,6 @@
     * All upgrade packs / laser sights
     * Explosive fuel barrels (from The Sacrifice)
 > **Developer Note:** Removal of medkit spawns should be handled by plugins due to finale pill spawn requirements.
-
-### Entity Type Fixes
-* Replaced all `prop_physics_multiplayer` entities with `prop_physics`.
-    * Some custom campaigns used this redundant entity type that serves no purpose in L4D2, which was preventing the physics prop changes below from being applied to them.
 
 ### Junk Prop Cleanup
 * Removed a large number of junk / annoying physics props.
