@@ -26,6 +26,10 @@
     * This means playing on shaders above low is no longer a disadvantage.
     * This does not change the actual lighting on maps.
 
+### Hittable Render Distance
+* Prevented hittable props from fading out over far distances.
+    * This was especially noticable on lower graphics settings where hittables would start fading out sooner.
+
 ### Item Pickup Fix
 * Prevented melee weapons, pills and other item spawns from having more than 1 pickup.
 
