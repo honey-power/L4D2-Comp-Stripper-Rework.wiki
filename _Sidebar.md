@@ -40,3 +40,5 @@
 1. [Docks](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/The-Sacrifice-1-Docks)
 2. [Barge](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/The-Sacrifice-2-Barge)
 3. [Port](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/The-Sacrifice-3-Port)
+
+### [Custom Campaigns](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Map-Changes#custom-campaigns)
