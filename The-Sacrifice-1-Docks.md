@@ -4,9 +4,9 @@
 **Rework:** 600  
 
 ### Tank Ban Range
-**Vanilla:** N/A  
-**Zonemod 1.9.X:** N/A  
-**Rework:** N/A  
+**Vanilla:** Static  
+**Zonemod 1.9.X:** Static  
+**Rework:** Static  
 
 ### Event Horde Limit
 **Vanilla:** N/A  
