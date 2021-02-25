@@ -18,7 +18,7 @@
 ### Director & Event Modification
 * A tank is spawned as the elevator reaches bottom floor.
     * The tank spawns near the saferoom.
-    * The finale is frozen during this tank, but pouring **1** can or picking up cans **3** times will cause the finale to start.
+    * The finale is frozen during this tank, but pouring **1** can or picking up cans **2** times will cause the finale to start.
 
 ### Saferoom Items
 
