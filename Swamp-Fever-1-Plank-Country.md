@@ -39,7 +39,7 @@
 ### Exploits Blocked
 * Blocked survivors from climbing the railroad gate outside saferoom.
 * Blocked survivors from jumping over the fence to the right of saferoom.
-* Blocked survivors from standign on the cooling tank by the gas station.
+* Blocked survivors from standing on the cooling tank by the gas station.
 * Blocked survivors from standing on the houses after the ferry.
 
 ### Out of Bounds
