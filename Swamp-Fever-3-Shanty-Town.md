@@ -81,7 +81,7 @@
 * Removed the screen windows from the houses by the boardwalk.
 <img src="image" width="400">
 <img src="image" width="400">
-> **Developer Note:** The window frames now block LOS and can't just be walked through, and the screen windows blocked ghost infected and did not block LOS at all.
+> **Developer Note:** The window frames now block LOS and can't just be walked through, and the screen windows blocked ghost infected and did not block LOS at all, both of which severely hindered the infected here.
 
 * Solidified non-solid trash clusters inside the buildings in the event area.
 
