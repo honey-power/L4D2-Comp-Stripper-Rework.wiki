@@ -59,7 +59,7 @@ Additionally, coaster tanks are now blocked which removes much of the purpose of
 * Blocked survivors from skipping the first ramp by jumping from the fences at the start, added non-solid poles to indicate where these clips are.
 > **Developer Note:** Replaces Valve's much larger blockers here with smaller ones, allowing much more movement around the fences.
 * Added a damage trigger to discourage using a jesus spot on the right fence at the first ramp, indicated by razor wire.
-    * Damage will only occur when a survivor is standing on the razor wire for a few seconds, building up to deal 1 damage every 0.5 seconds at max.
+    * Damage will only occur when a survivor is standing on the razor wire for a few seconds, building up to deal 1 damage every 0.5 seconds (minimum possible amount).
 <img src="https://i.imgur.com/60BEB9O.jpeg" width="400">
 
 * Blocked survivors from jumping on the railings at the top of the first ramp.
