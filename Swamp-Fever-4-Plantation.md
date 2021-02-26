@@ -33,10 +33,10 @@
 
 ### Ammo Piles
 * Made the ammo pile on the roof before the finale always spawn.
-<img src="https://i.imgur.com/aErtivL.jpg" width="400">
+<img src="https://i.imgur.com/lQnWF2X.jpg" width="400">
 
 * Added an ammo pile to the table by the crate in the finale area.
-<img src="https://i.imgur.com/lQnWF2X.jpg" width="400">
+<img src="https://i.imgur.com/aErtivL.jpg" width="400">
 
 ### Hittables
 * Added a haybale inside the large building on the left after saferoom.
