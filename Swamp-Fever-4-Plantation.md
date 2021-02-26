@@ -40,7 +40,7 @@
 
 ### Hittables
 * Added a haybale inside the large building on the left after saferoom.
-<img src="image" width="400">
+<img src="https://i.imgur.com/8iiOwbS.jpeg" width="400">
 
 ### Exploits Blocked
 * Blocked survivors from standing on the saferoom roof.
@@ -53,42 +53,42 @@
 ### Nuisance & Quality of Life Changes
 * Blocked LOS under _**3**_ floating trees.
 * Removed the fence by the first hittable log.
-<img src="image" width="400">
+<img src="https://i.imgur.com/XAov5hh.jpg" width="400">
 
 * Added clipping around the tall angled ladders to reach the mansion roof to stop players from falling off.
 * Added poles to the fences in the event area to show where they are blocked by clips.
 
 ### Props
-* Added an additional log pile by the saferoom for infected to get on the roof and for spawns.
-<img src="image" width="400">
+* Added an additional log pile by the saferoom for infected to get on the roof and to spawn behind.
+<img src="https://i.imgur.com/qAHS81I.jpeg" width="400">
 
 * Added a hedge to the right of the saferoom.
-<img src="image" width="400">
+<img src="https://i.imgur.com/dhknWdk.jpeg" width="400">
 
 * Added hedges to the left of the saferoom.
-<img src="image" width="400">
-<img src="image" width="400">
+<img src="https://i.imgur.com/juG98KY.jpg" width="400">
+<img src="https://i.imgur.com/NASFxlQ.jpg" width="400">
 
 * Added a tree in the corner left of the saferoom.
-<img src="image" width="400">
+<img src="https://i.imgur.com/TPtmC5G.jpeg" width="400">
 
 * Added short hedges on the right after saferoom.
-<img src="image" width="400">
+<img src="https://i.imgur.com/rGWr22M.jpeg" width="400">
 
 * Added a trailer on the street by the pickup truck.
-<img src="image" width="400">
+<img src="https://i.imgur.com/lTd3lT4.jpg" width="400">
 
 * Added a log pile before the road leading to the mansion.
-<img src="image" width="400">
+<img src="https://i.imgur.com/aj1QOYs.jpeg" width="400">
 
 * Added trees on the road leading to the mansion by the tractor.
-<img src="image" width="400">
+<img src="https://i.imgur.com/uUwucPV.jpg" width="400">
 
 * Added hedges between the trees on the hill leading to the mansion.
-<img src="image" width="400">
+<img src="https://i.imgur.com/LSAbdf1.jpeg" width="400">
 
 * Added walls to cover some of the gates by the ladder into the mansion.
-<img src="image" width="400">
+<img src="https://i.imgur.com/ExE7uTY.jpeg" width="400">
 
 ### Ladder Attack Nerf
 
@@ -98,26 +98,26 @@
 
 ### Clips
 * Removed a clip that blocks infected from going over a fence behind the escape gate.
-<img src="image" width="400">
+<img src="https://i.imgur.com/wZ12DzJ.jpg" width="400">
 
 ### Triggers
 
 ### Ladders
 * Added an infected ladder to climb on the large building on the left after the saferoom from the back.
-<img src="image" width="400">
+<img src="https://i.imgur.com/4OofczF.jpeg" width="400">
 
 * Added infected ladders to get on the first house after saferoom on the right.
-<img src="image" width="400">
+<img src="https://i.imgur.com/j66y5GN.jpg" width="400">
 
 * Added an infected ladder to get on the house by the hittable log / pickup truck.
-<img src="image" width="400">
+<img src="https://i.imgur.com/9LtL3sV.jpeg" width="400">
 
 * Added infected ladders to get on the last house on the left side of the street.
-<img src="image" width="400">
+<img src="https://i.imgur.com/DT3kCP6.jpeg" width="400">
 
 * Added infected ladders to get over the fences outside the last house on the left side of the street.
-<img src="image" width="400">
-<img src="image" width="400">
+<img src="https://i.imgur.com/wRyXpYC.jpeg" width="400">
+<img src="https://i.imgur.com/ur7jLSm.jpg" width="400">
 
 * Added an infected ladder to climb over the front of the green dumpster at the mansion entrance.
 <img src="image" width="400">
