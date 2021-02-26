@@ -26,8 +26,8 @@
 * Removed pills that spawn in an inaccessible room.
 
 ### Ammo Piles
-* Added an ammo pile on a table after the bumper cars.
-<img src="https://i.imgur.com/TdYzJlP.jpeg" width="400">
+* Added an ammo pile on the first game hut after the bumper cars.
+<img src="https://i.imgur.com/x0b2Kw6.jpg" width="400">
 
 ### Hittables
 * Removed one of the bumper cars from the saferoom.
