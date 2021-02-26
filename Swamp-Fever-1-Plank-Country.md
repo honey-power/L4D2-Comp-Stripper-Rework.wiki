@@ -13,7 +13,7 @@
 **Rework:** 45% - 62% <br>
 <img src="https://i.imgur.com/Q3URFxa.jpeg" width="400">
 <img src="https://i.imgur.com/eQxNptM.jpeg" width="400">
-* Ban range starts half way through the town, and ends shortly after stepping off the ferry.
+* Ban range starts by the van in the town, and ends shortly after stepping off the ferry.
 > **Developer Note:** 62% allows survivors to step off the ferry before potentially getting a tank spawn. Due to a bug the early tank spawn range cannot be increased any further.
 
 ### Event Horde Limit
