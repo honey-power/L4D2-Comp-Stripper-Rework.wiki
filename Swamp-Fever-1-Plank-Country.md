@@ -84,7 +84,7 @@
 ### Ladders
 * Fixed the infected ladder on the red roof by the ferry causing players to fall off near the top.
 * Added an infected ladder to get over the fence into the gas station area from the fenced in house.
-* Added infected ladders to get on the shacks after the ferry.
+* Added infected ladders to get on the outhouses after the ferry.
 * Added an infected ladder to get over the fence in the far left area after the ferry.
 * Added an infected ladder to climb on the bushes around the edge of the area after the ferry, by the lower house.
 
