@@ -25,17 +25,17 @@
 
 ### Ammo Piles
 * Made the ammo pile in the main house at the boardwalk always spawn.
-<img src="image" width="400">
+<img src="https://i.imgur.com/YZn1PjA.jpeg" width="400">
 
 * Added an ammo pile by the lantern before the event.
-<img src="image" width="400">
+<img src="https://i.imgur.com/EJ15qzh.jpeg" width="400">
 
 ### Hittables
 * Moved the car by the trailer near the cows to the walkway / bridge by the fire barrels.
-<img src="image" width="400">
+<img src="https://i.imgur.com/FLPIERZ.jpg" width="400">
 
 * Added a hittable dumpster behind the orange fence and sunken trailers near the boardwalk.
-<img src="image" width="400">
+<img src="https://i.imgur.com/O2U4NC7.jpeg" width="400">
 
 ### Exploits Blocked
 * Blocked survivors from standing on the white fence at the start of the map.
@@ -75,8 +75,8 @@
 * Added a tree to prevent players from going under the blue trailer tarp.
 * Solidified the wooden frames around the screen windows on the houses by the boardwalk.
 * Removed the screen windows from the houses by the boardwalk.
-<img src="image" width="400">
-<img src="image" width="400">
+<img src="https://i.imgur.com/5LHCEjf.jpeg" width="400">
+<img src="https://i.imgur.com/8jxP72q.jpeg" width="400">
 
 > **Developer Note:** The window frames didn't block LOS and could just be walked through, and the screen windows blocked ghost infected and did not block LOS at all, both of which severely hindered the infected here.
 
@@ -84,34 +84,34 @@
 
 ### Props
 * Added rocks in the open area by the boardwalk.
-<img src="image" width="400">
+<img src="https://i.imgur.com/b74boS3.jpg" width="400">
 
 * Added a pickup truck by the trailer near the house at the end of the boardwalk.
-<img src="image" width="400">
+<img src="https://i.imgur.com/1E1LE1w.jpeg" width="400">
 
 * Added trees by the ramp before the end saferoom.
-<img src="image" width="400">
+<img src="https://i.imgur.com/F4eJ4OH.jpg" width="400">
 
-* Added shrub walls to divide the area after the event.
-<img src="image" width="400">
+* Added shrub walls to divide the area after the event, making it less open and harder to cross sides.
+<img src="https://i.imgur.com/e84B4Hf.jpeg" width="400">
 
 * Added a shrub wall by the fire barrel after the event.
-<img src="image" width="400">
+<img src="https://i.imgur.com/oHyZBjZ.jpg" width="400">
 
 * Added a shrub wall after the ramp before the end saferoom.
-<img src="image" width="400">
+<img src="https://i.imgur.com/GJk3ylw.jpeg" width="400">
 
 * Added a tree after the ramp before the end saferoom.
-<img src="image" width="400">
+<img src="https://i.imgur.com/gKe75Na.jpg" width="400">
 
 * Added a tree by the walkway at the end saferoom.
 <img src="https://i.imgur.com/YUGSwEy.jpg" width="400">
 
 * Added a tractor by the walkway at the end saferoom.
-<img src="image" width="400">
+<img src="https://i.imgur.com/jNCqBIF.jpg" width="400">
 
 * Added a stack of haybales at the walkway by the end saferoom.
-<img src="image" width="400">
+<img src="https://i.imgur.com/aqyIZGZ.jpg" width="400">
 
 ### Ladder Attack Nerf
 
@@ -126,42 +126,42 @@
 
 ### Ladders
 * Added an infected ladder to get on the roof from the other side of the blue tarp / barricade by the saferoom.
-<img src="image" width="400">
+<img src="https://i.imgur.com/fdCgSTY.jpeg" width="400">
 
 * Added an infected ladder to climb up the trailer with the log leaning on it by the cows.
-<img src="image" width="400">
+<img src="https://i.imgur.com/MgBbtZ2.jpg" width="400">
 
 * Added an infected ladder to climb on the shack by the first fire barrel.
-<img src="image" width="400">
+<img src="https://i.imgur.com/yq4OpMi.jpeg" width="400">
 
 * Added an infected ladder to get on the roof of the raised up house by the blue tarp trailer.
-<img src="image" width="400">
+<img src="https://i.imgur.com/Ya7XUCP.jpeg" width="400">
 
 * Added infected ladders to climb up the boardwalk around the houses.
-<img src="image" width="400">
-<img src="image" width="400">
-<img src="image" width="400">
+<img src="https://i.imgur.com/RFVpBcp.jpeg" width="400">
+<img src="https://i.imgur.com/Q8OgOjX.jpg" width="400">
+<img src="https://i.imgur.com/02UOueX.jpeg" width="400">
 
 * Added an infected ladder to climb over the orange fence by the boardwalk.
-<img src="image" width="400">
+<img src="https://i.imgur.com/1FG5bWM.jpg" width="400">
 
 * Added an infected ladder to climb onto the back of the shack next to the second fire barrel building.
-<img src="image" width="400">
+<img src="https://i.imgur.com/uARlc1Y.jpg" width="400">
 
 * Added an infected ladder to get over the fence near the lantern by the event.
-<img src="image" width="400">
+<img src="https://i.imgur.com/z5XJicc.jpeg" width="400">
 
 * Added infected ladders to climb over the fence right of the event plank.
-<img src="image" width="400">
+<img src="https://i.imgur.com/uGFwbs1.jpeg" width="400">
 <img src="https://i.imgur.com/WYPqB4Q.jpg" width="400">
 
 * Added infected ladders to climb up the walkway at the end saferoom.
-<img src="image" width="400">
-<img src="image" width="400">
-<img src="image" width="400">
+<img src="https://i.imgur.com/etUqG5p.jpg" width="400">
+<img src="https://i.imgur.com/QOTff2R.jpeg" width="400">
+<img src="https://i.imgur.com/SoK9eHN.jpeg" width="400">
 
 ### Disconnected Boardwalk House Walkway
 * Extended the boardwalk to reach the disconnected house with the broken stairs.
 > **Developer Note:** This gives both the survivors and the infected an additional area to utilize, and provides some extra cover from hittables.
-<img src="image" width="400">
-<img src="image" width="400">
+<img src="https://i.imgur.com/oTH1f9O.jpeg" width="400">
+<img src="https://i.imgur.com/glVevLn.jpeg" width="400">
