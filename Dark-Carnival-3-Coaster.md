@@ -61,6 +61,7 @@ Additionally, coaster tanks are now blocked which removes much of the purpose of
 * Added a damage trigger to discourage using a jesus spot on the right fence at the first ramp, indicated by razor wire.
     * Damage will only occur when a survivor is standing on the razor wire for a few seconds, building up to deal 1 damage every 0.5 seconds at max.
 <img src="https://i.imgur.com/60BEB9O.jpeg" width="400">
+
 * Blocked survivors from jumping on the railings at the top of the first ramp.
 * Blocked survivors from climbing on the section to the left of the one way drop.
 * Blocked survivors from climbing on the barrier by the button to stop the event by the one way drop, to block skipping the rest of the event.
