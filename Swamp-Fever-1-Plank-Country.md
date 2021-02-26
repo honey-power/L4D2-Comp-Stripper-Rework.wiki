@@ -12,6 +12,8 @@
 **Zonemod 1.9.X:** 45% - 60% <br>
 **Rework:** 45% - 62% <br>
 > **Developer Note:** 62% allows survivors to step off the ferry before potentially getting a tank spawn. Due to a bug the early tank spawn range cannot be increased any further.
+https://i.imgur.com/Q3URFxa.jpeg
+https://i.imgur.com/eQxNptM.jpeg
 
 ### Event Horde Limit
 **Vanilla:** N/A <br>
@@ -28,13 +30,18 @@
 
 ### Ammo Piles
 * Added an ammo pile in the 2-story house before the town entrance.
+https://i.imgur.com/quSgSa8.jpg
 * Added an ammo pile in the picnic area after the ferry.
+https://i.imgur.com/vheTplJ.jpeg
 * Added an ammo pile on the table at the end of the boardwalk.
+https://i.imgur.com/zZtWkBw.jpeg
 
 ### Hittables
 * Added a hittable dumpster by the ladder near the upper house after the ferry.
-* Moved the 2 dumpsters by the saferoom into more useful positions and fixed issues with physics.
+https://i.imgur.com/Oiwr5q1.jpg
+* Moved the 2 dumpsters by the saferoom into slightly more useful positions and fixed issues with physics.
 * Moved the log at the end of the map into a more useful position in front of the end saferoom.
+https://i.imgur.com/RMFSkaZ.jpg
 
 ### Exploits Blocked
 * Blocked survivors from climbing the railroad gate outside saferoom.
@@ -53,18 +60,24 @@
 * Disabled the jukebox to prevent trolling.
 * Removed floating / fallen over oil barrels.
 * Clipped between 2 trees by the ferry exit to allow players to pass between them without jumping.
+https://i.imgur.com/CJZQQVN.jpeg
 * Solidified a shrub behind the fence in the far left area after the ferry.
+https://i.imgur.com/j7wCgDF.jpeg
 * Added wrong way signs around the clip above the generator by the end saferoom.
 
 ### Props
 * Added rocks outside the saferoom.
 * Added an SUV outside the saferoom.
+https://i.imgur.com/Ys1lLvm.jpeg
 * Added a fence cover by the dumpster to the right of saferoom.
 * Added a fence cover by the gas station area exit.
-* Added a shrub wall in the far left area after the ferry.
 * Added rocks in the far left area after the ferry.
+https://i.imgur.com/wGVTybm.jpeg
+* Added a shrub wall in the far left area after the ferry.
 * Added a tree in the far left area after the ferry.
+https://i.imgur.com/h4eJqDU.jpg
 * Added swamp rock trees by the upper house after the ferry.
+https://i.imgur.com/InKzNmo.jpeg
 
 ### Ladder Attack Nerf
 
@@ -84,11 +97,18 @@
 ### Ladders
 * Fixed the infected ladder on the red roof by the ferry causing players to fall off near the top.
 * Added an infected ladder to get over the fence into the gas station area from the fenced in house.
+https://i.imgur.com/viCYCKn.jpeg
 * Added infected ladders to get on the sheds after the ferry.
+https://i.imgur.com/fMenDfm.jpeg
+https://i.imgur.com/FDylxw6.jpeg
 * Added an infected ladder to get over the fence in the far left area after the ferry.
+https://i.imgur.com/x4GqON1.jpg
 * Added an infected ladder to climb on the bushes around the edge of the area after the ferry, by the lower house.
+https://i.imgur.com/Cu5fygh.jpeg
 
 ### Town One Way Drop
 * Entering the town to start the event is now a one way drop, survivors must climb up a ladder over a truck trailer by the Jones & Sons / bar buildings.
-* Added fences to block off the area around the truck.
+* Extended the fences to block off the area around the truck.
 * Added infected ladders to get over the fences on both sides of the truck.
+https://i.imgur.com/SndMKJ5.jpg
+https://i.imgur.com/s2dRO5I.jpg
