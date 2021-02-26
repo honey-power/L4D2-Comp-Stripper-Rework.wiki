@@ -56,8 +56,11 @@ Additionally, coaster tanks are now blocked which removes much of the purpose of
 #### Coaster Exploits
 * Blocked survivors from getting on the section above the button to start the event until they have reached it through the intended path.
 * Blocked survivors from climbing up the coaster supports to skip starting the event.
-* Blocked survivors from skipping the first ramp by jumping from the fences at the start.
+* Blocked survivors from skipping the first ramp by jumping from the fences at the start, added non-solid poles to indicate where these clips are.
 > **Developer Note:** Replaces Valve's much larger blockers here with smaller ones, allowing much more movement around the fences.
+* Added a damage trigger to discourage using a jesus spot on the right fence at the first ramp, indicated by razor wire.
+    * Damage will only occur when a survivor is standing on the razor wire for a few seconds, building up to deal 1 damage every 0.5 seconds at max.
+<img src="https://i.imgur.com/60BEB9O.jpeg" width="400">
 * Blocked survivors from jumping on the railings at the top of the first ramp.
 * Blocked survivors from climbing on the section to the left of the one way drop.
 * Blocked survivors from climbing on the barrier by the button to stop the event by the one way drop, to block skipping the rest of the event.
