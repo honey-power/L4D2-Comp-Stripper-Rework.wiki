@@ -32,7 +32,7 @@
 * Added an ammo pile by the lantern before the event.
 
 ### Hittables
-* Moved the car by the trailer by the cows to the walkway/bridge by the fire barrels.
+* Moved the car by the trailer by the cows to the walkway / bridge by the fire barrels.
 * Added a hittable dumpster behind the orange fence and sunken trailers near the boardwalk.
 
 ### Exploits Blocked
