@@ -63,7 +63,7 @@
 
 ### Stuck Spots
 * Blocked a perma-stuck spot behind a shrub wall near the first fire barrel.
-* BLocked a perma-stuck spot on some tree stumps in the water before the event.
+* Blocked a perma-stuck spot on some tree stumps in the water before the event.
 
 ### Nuisance & Quality of Life Changes
 * Blocked LOS under _**82**_ floating trees.
