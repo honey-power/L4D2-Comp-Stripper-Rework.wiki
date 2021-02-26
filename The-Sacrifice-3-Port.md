@@ -19,7 +19,7 @@
 * Removed the _**RNG**_ from the finale, the order of events on the finale is now consistent and the same for both teams. The new behaviour is:
     * First button: Horde first, then tank (was previously a 50/50 chance of horde or tank first).
     * Second button: Horde first, then tank (was previously a 50/50 chance of horde or tank first).
-    * Last button: Spawns a tank very quickly after being pressed (unchanged).
+    * Last button: Spawns a tank very soon after being pressed, with no horde (unchanged).
 > **Developer Note:** Activating multiple generators will still behave in the same way, just acting as if the RNG had rolled the order specified above.
 * The finale now ends when the button on the bridge is pressed, removing the need to sacrifice a player at the end.
 > **Fun Fact:** Bill lives!
