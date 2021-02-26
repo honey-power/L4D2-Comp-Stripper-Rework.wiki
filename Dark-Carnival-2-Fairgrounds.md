@@ -75,6 +75,7 @@
 
 ### Nuisance & Quality of Life Changes
 * Added wrong way signs where an invisible wall cuts through the map at the back of Kiddyland.
+* Added clipping to the bottom of the slide to prevent extreme ice-like movement.
 * Allowed infected ghosts to pass through the breakable walls by the one way drop.
 
 ### Props
