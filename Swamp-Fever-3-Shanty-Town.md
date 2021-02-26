@@ -82,7 +82,7 @@
 <img src="image" width="400">
 <img src="image" width="400">
 
-> **Developer Note:** The window frames now block LOS and can't just be walked through, and the screen windows blocked ghost infected and did not block LOS at all, both of which severely hindered the infected here.
+> **Developer Note:** The window frames didn't block LOS and could just be walked through, and the screen windows blocked ghost infected and did not block LOS at all, both of which severely hindered the infected here.
 
 * Solidified non-solid trash clusters inside the buildings in the event area.
 
