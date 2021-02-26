@@ -21,22 +21,22 @@
 
 ### Map Items
 * Added an SMG to the crate in the finale area.
-<img src="image" width="400">
+<img src="https://i.imgur.com/YdcSDcz.jpg" width="400">
 
 * Added a shotgun in the middle path of the hedges in the finale area.
-<img src="image" width="400">
+<img src="https://i.imgur.com/xy4Gixb.jpg" width="400">
 
 * Added a shovel by the hedges on the scaffolding side in the finale area.
-<img src="image" width="400">
+<img src="https://i.imgur.com/bBTc4Xs.jpg" width="400">
 
 * Fixed the spawn position of the weapons inside the mansion.
 
 ### Ammo Piles
 * Made the ammo pile on the roof before the finale always spawn.
-<img src="image" width="400">
+<img src="https://i.imgur.com/aErtivL.jpg" width="400">
 
 * Added an ammo pile to the table by the crate in the finale area.
-<img src="image" width="400">
+<img src="https://i.imgur.com/lQnWF2X.jpg" width="400">
 
 ### Hittables
 * Added a haybale inside the large building on the left after saferoom.
@@ -120,10 +120,12 @@
 <img src="https://i.imgur.com/ur7jLSm.jpg" width="400">
 
 * Added an infected ladder to climb over the front of the green dumpster at the mansion entrance.
-<img src="image" width="400">
+<img src="https://i.imgur.com/29hXFEO.jpg" width="400">
+
 * Added an infected ladder to get over the wall on the left of the ladder at the mansion entrance.
-<img src="image" width="400">
+<img src="https://i.imgur.com/ermg0M7.jpg" width="400">
+
 * Added an infected ladder to climb up the one way drop at the mansion entrance.
-<img src="image" width="400">
+<img src="https://i.imgur.com/VA2sw21.jpg" width="400">
 
 * Fixed ladders on tall hedges behind too low down, causing players to get stuck at the top.
