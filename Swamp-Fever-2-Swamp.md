@@ -4,7 +4,7 @@
 
 ### Distance Points
 **Vanilla:** 600 <br>
-**Zonemod 1.9.X:** 600 <br>
+**Zonemod 1.9.X:** 500 <br>
 **Rework:** 500 <br>
 
 ### Tank Ban Range
@@ -34,9 +34,11 @@
 
 ### Ammo Piles
 * Added an ammo pile at the campsite before the plane event.
+https://i.imgur.com/548s6qK.jpeg
 
 ### Hittables
 * Added an alarm car by the end saferoom.
+https://i.imgur.com/ibfN7dI.jpg
 
 ### Exploits Blocked
 * Blocked survivors from standing on the broken shack before the plane.
@@ -53,32 +55,62 @@
 ### Nuisance & Quality of Life Changes
 * Blocked LOS under _**60**_ floating trees.
 * Added additional dry trees to better show where invisible walls are around the map.
+https://i.imgur.com/3z0b2gM.png
+> **Developer Note:** Example of one set of dry tree walls.
 
 ### Props
 * Added 2 trees along the back right area before the docks.
+https://i.imgur.com/w9heafg.jpg
 * Added a tree by the rocks before the docks.
-* Added additional breakable walls to the house by the docks and adjusted one of the existing walls to help with spawning
+https://i.imgur.com/UbPHIM0.jpeg
+* Added additional breakable walls to the house by the docks and adjusted one of the existing walls to help with spawning.
+https://i.imgur.com/BJB9wQD.jpeg
 * Added a tree and rocks in the water by the docks.
+https://i.imgur.com/8UGppXE.jpg
 * Added a tree and shrub walls after the docks before the plane.
+https://i.imgur.com/PDCYfrn.jpeg
+https://i.imgur.com/Jy9I7xn.jpeg
 * Added a trailer in the back right holdout spot by the plane.
+https://i.imgur.com/dafMnNt.jpeg
 * Added rocks in the back right holdout spot by the plane.
+https://i.imgur.com/v9KUGEj.jpeg
 * Added a tree and shrub walls on the right side water section after the plane.
+https://i.imgur.com/yvNCIUG.jpeg
 * Added trees and a shrub wall on the left side water section after the plane.
+https://i.imgur.com/9EcUb2v.jpeg
+https://i.imgur.com/E7003Pb.jpeg
 * Added trees and shrub walls by the docks after the plane.
+https://i.imgur.com/TtZ8eZH.jpeg
+https://i.imgur.com/CSsnXgx.jpg
+https://i.imgur.com/j3Vzovg.jpeg
 * Added a tent by the campsite after the plane.
+https://i.imgur.com/uyxz36b.jpg
 * Added trees and shrub walls on the right side of the campsite.
+https://i.imgur.com/IGsQilu.jpeg
 * Added a shrub wall on the left side of the campsite.
+https://i.imgur.com/zVby405.jpeg
 * Added a tree on the left side after the campsite by the ridge.
+https://i.imgur.com/2QVKOVp.jpg
 * Added rocks and a tree by the hittable log after the campsite.
+https://i.imgur.com/80OTzEi.jpeg
 * Added bushes for visual cover at the opening after the ridge.
+https://i.imgur.com/WRddheD.jpeg
 * Added a tree and rock cluster in the water before the sunken house.
+https://i.imgur.com/BA2BlLm.jpeg
 * Added a CEDA trailer on the street by the end saferoom.
+https://i.imgur.com/xkKDbid.jpeg
 * Added shrub walls along the left side of the street by the end saferoom.
+https://i.imgur.com/RQlXJhG.jpeg
 * Added trees in the water at the street by the end saferoom.
+https://i.imgur.com/gYIvjlV.jpeg
+https://i.imgur.com/qcB1I5C.jpeg
 * Added an SUV behind the barricade by the end saferoom.
+https://i.imgur.com/dgmeUq2.jpg
 * Added log ramps behind the barricade by the end saferoom.
 * Added a stack of crates behind the barricade by the end saferoom.
+https://i.imgur.com/XXejjR5.jpg
 * Added a trailer and pickup truck by the end saferoom.
+https://i.imgur.com/4MvE92V.jpg
 
 ### Ladder Attack Nerf
 
@@ -92,7 +124,12 @@
 
 ### Ladders
 * Added an infected ladder to get on the shrub in the back right holdout spot by the plane.
+https://i.imgur.com/9HVjKsr.jpg
 * Added an infected ladder to climb onto the porch by the campsite.
+https://i.imgur.com/TZ8lcU9.jpg
 * Added an infected ladder to get on the broken house after the campsite.
+https://i.imgur.com/GX1pzOK.jpg
 * Added an infected ladder to climb on the added CEDA trailer by the end saferoom.
+https://i.imgur.com/Fw6tOLo.jpg
 * Added an infected ladder to get on the end saferoom roof.
+https://i.imgur.com/uVAALh3.jpg
