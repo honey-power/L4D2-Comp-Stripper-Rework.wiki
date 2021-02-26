@@ -16,7 +16,7 @@
 <hr>
 
 ### Director & Event Modification
-* Removed the _RNG_ from the finale, the order of events on the finale is now consistent and the same for both teams. The new behaviour is now:
+* Removed the _**RNG**_ from the finale, the order of events on the finale is now consistent and the same for both teams. The new behaviour is now:
     * First button: Horde first, then tank (was previously a 50/50 chance of horde or tank first).
     * Second button: Horde first, then tank (was previously a 50/50 chance of horde or tank first).
     * Last button: Spawns a tank very quickly after being pressed (unchanged).
