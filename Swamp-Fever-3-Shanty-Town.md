@@ -162,6 +162,7 @@
 
 ### Disconnected Boardwalk House Walkway
 * Extended the boardwalk to reach the disconnected house with the broken stairs.
-> **Developer Note:** This gives both the survivors and the infected an additional area to utilize, and provides some extra cover from hittables.
 <img src="https://i.imgur.com/oTH1f9O.jpeg" width="400">
 <img src="https://i.imgur.com/glVevLn.jpeg" width="400">
+
+> **Developer Note:** This gives both the survivors and the infected an additional area to utilize, and provides some extra cover from hittables.
