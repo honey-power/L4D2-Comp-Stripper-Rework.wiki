@@ -11,7 +11,7 @@
 **Vanilla:** 0% - 60% <br>
 **Zonemod 1.9.X:** 45% - 60% <br>
 **Rework:** 45% - 62% <br>
-> **Developer Note:** 62% allows survivors to step off the ferry before potentially getting a tank spawn. Unfortunately, to due to a bug the early tank spawn range cannot be increased any further.
+> **Developer Note:** 62% allows survivors to step off the ferry before potentially getting a tank spawn. Due to a bug the early tank spawn range cannot be increased any further.
 
 ### Event Horde Limit
 **Vanilla:** N/A <br>
