@@ -64,7 +64,8 @@
 * Clipped a fridge door in the broken house before the trailer drop.
 * Clipped the draped bodies after the trailer drop by the green dumpster.
 * Added a prop for a ladder by the sewer drop.
-* Clipping on the stairs leading to the bridge after the parking lot to stop players getting stuck on the corners.
+* Added clipping on the stairs leading to the bridge after the parking lot to stop players getting stuck on the corners.
+* Clipped the tires on a wrecked car at the back end of the bridge to stop players getting stuck.
 * Removed a fallen over barrel by the shed.
 * Removed the barrel on the top of the stack by the shed.
 
@@ -96,6 +97,9 @@
 
 * Extended a concrete block behind a fence at the sewer drop.
 <img src="https://i.imgur.com/C0xK30S.jpg" width="400">
+
+* Added a truck and trailer to the bridge by the ambulance, with an infected ladder to climb on the back of the truck.
+<img src="https://i.imgur.com/AyEplIh.jpg" width="400">
 
 * Extended the wall by the cemetery entrance
 <img src="https://i.imgur.com/ycFeS1K.jpeg" width="400">
