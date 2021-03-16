@@ -13,9 +13,10 @@
 ### Pill Cabinet Limit
 * Pill cabinets are limited to a maximum of 2 pills.
 
-### Porta Potty Door Fix
+### Door Prop Fixes
 * Fixed porta potty doors being unbreakable before they have been opened.
     * Spawning inside the openable porta potties is now viable, and they cannot be exploited by the survivors.
+* Replaced an exploitable door model with damaged version that can't be climbed on.
 
 ### Sound Fixes
 * Removed ambient soundscapes / DSP.
