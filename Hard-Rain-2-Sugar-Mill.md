@@ -101,10 +101,9 @@
 
 * Added an infected ladder to get on the gas station roof without jumping over some props.
 * Added a survivor ladder at the back of the gas station.
-<img src="https://i.imgur.com/K8b5CfQ.jpeg" width="400">
+<img src="https://i.imgur.com/iBWJ2t2.jpg" width="400">
 
-> **Developer Note:** With pre-elevator tanks on map 3 enabled again, this gives survivors a new way to fight the tank. This should help when dealing with rock tanks, as survivors now have the option to take the high ground and not completely corner themselves in the area behind the gas station.<br>
-The placement of the ladder means that survivors have to commit to running through the alley to make use of it however, and getting taken off the roof can cause massive separation as there is no way back up from the front.
+> **Developer Note:** With pre-elevator tanks on map 3 enabled again, this gives survivors a new way to fight the tank. This should help when dealing with rock tanks, as survivors now have the option to take the high ground and not completely corner themselves in the area behind the gas station.
 
 <hr>
 
