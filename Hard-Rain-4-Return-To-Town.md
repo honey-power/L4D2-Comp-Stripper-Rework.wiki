@@ -4,7 +4,7 @@ Also of note on map 4, the issue of being unable to pounce by the shrubs near th
 ### Distance Points
 **Vanilla:** 700  
 **Zonemod 1.9.X:** 400  
-**Rework:** 500  
+**Rework:** 400  
 
 ### Tank Ban Range
 **Vanilla:** N/A  
