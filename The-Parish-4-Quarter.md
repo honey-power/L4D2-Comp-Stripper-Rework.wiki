@@ -6,11 +6,10 @@
 ### Tank Ban Range
 **Vanilla:** N/A  
 **Zonemod 1.9.X:** 80% - 100%  
-**Rework:** 82% - 100%  
+**Rework:** 80% - 100%  
 <img src="https://i.imgur.com/5VQw4M8.jpg" width="400">
 
-* Ban range starts in the entrance of final house on the street, and lasts for the rest of the map.
-> **Developer Note:** Ban range was reduced slightly to help with tank variety.
+* Ban range starts near the entrance of final house on the street, and lasts for the rest of the map.
 
 ### Event Horde Limit
 **Vanilla:** N/A  
