@@ -56,6 +56,8 @@
 * The door for the smoker pull at the billboard spawns in an open position.
 * Added windows to trucks that didn't have glass.
 * Clipped the car stoppers in both parking lots to prevent players getting stuck.
+* Added props to visualize ladders between motel balconies.
+* Blocked survivors from being able to spawn tanks early and get extra distance by jumping at a fence near the pool.
 * Improved clipping on the police car to stop players getting stuck on the lights.
 * Added a billboard on the motel roof by the one way drop to show where the skybox cuts through the map, and to block LOS for spawns.
 
