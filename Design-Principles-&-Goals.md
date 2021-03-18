@@ -34,10 +34,10 @@ There are **5** main goals that changes should be designed to meet:
 * Exploits that are known and actively being abused that provide a definite unfair advantage for one team should be blocked.
     * **However**, not all "exploits" are neccessarily problematic or provide an actual advantage with no drawbacks or risks. As such, judgement should be used to decide blocking an exploit is appropriate, or if it is a skillful use of map knowledge.
 * Changes should not create a significantly unfair situations for one or both teams.
-    * For example: creating an unreachable or unpathable spot for survivors.
+    * For example: creating a spot that is unreachable or unpathable spot for one team, but not the other team.
 * Rather than blocking "unfair" spots where infected cannot reach survivors easily, consider adding infected counterplay for those spots.
     * Now that new infected ladders can be added that allow infected to reach any part of a map, blocking these spots is less necessary.
-* Variety and create use of player map knowledge should always be encouraged.
+* Variety and creative use of player map knowledge should always be encouraged.
     * In particular, try to prevent tank play from becoming stale or power creeping an area for infected through too many changes.
 
 ### Player understanding and perception
