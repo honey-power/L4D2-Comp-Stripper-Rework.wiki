@@ -6,7 +6,7 @@
 ## What are the goals?
 This page sets out the overall design goals of the project which dictate the changes that are made, how they are made, and why they are made. These principles are flexible, but should always be kept in mind and reviewed when making significant changes. Player feedback should be checked against this document to see if these principles are breached.
 
-That being said, exceptions can be made if a change is beneficial to the quality of gameplay, or it is added to experiment with changing the gameplay of a map, or is simply to encourage play on almost never played maps.
+That being said, exceptions can be made if a change is beneficial to the quality of gameplay, or it is added to experiment with changing the gameplay of a map, or is simply to encourage players to try maps that almost never get played.
 
 There are **5** main goals that changes should be designed to meet:
 1. Gameplay balance
