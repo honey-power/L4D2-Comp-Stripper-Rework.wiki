@@ -24,7 +24,7 @@ There are **5** main goals that changes should be designed to meet:
     * For example: a balance change was made to a config that significantly affects specific areas of a map. While the map could be changed, the config is at fault and should be reviewed first, rather than changing the map to fix a config issue.
 * Weapon and ammo placements are important for dictating how survivors can maintain their position in certain areas.
     * Avoid making ammo or weapon pickups **too** readily available in key locations, consider creating situations that put pressure on survivors to consider their ammo to balance a strategy or holdout spot.
-* New infected ladders should not be overused or give too easy access to unnecessarily powerful spawns, to the point where there is no downside to not using the new spawns over any other spawn.
+* New infected ladders should not be overused or provide too easy access to unnecessarily powerful spawns, to the point where there is no downside to not using the new spawns over any other spawn.
     * Special consideration should be made for common tank fight areas, especially where rock tanks are already prevalent.
 * New props can benefit both survivors and infected, but particular consideration should be made when adding props to key tank fight areas to be balanced for both sides.
     * Props should avoid significantly reducing the strength of hittables (unless that is the explicit goal), if they do they should at least provide a benefit for infected.
