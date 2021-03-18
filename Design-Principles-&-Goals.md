@@ -45,7 +45,7 @@ There are **5** main goals that changes should be designed to meet:
     * Players should **always** know how to progress through a map.
     * Players should not require someone else to explain to them how the new change functions.
     * Competitive configs should be immediately accessible to someone without meta knowledge of changes to maps.
-    * Players should not be _consistently_ surprised by something that is due to a change in the map.
+    * Players should not be _consistently_ surprised by something that is due to a change in the map (being surprised the first time or two is fine).
 * Changes that deviate too far from how any official map functions should be avoided.
     * Excpetions can be made if the change is implemented in a very clear, polished, and well designed way.
     * Avoid adding new types of interactions, complicated new events, or pathing that is not instantly clear to the player or clearly telegraphed with visual / audio additions.
