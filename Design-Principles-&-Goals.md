@@ -67,6 +67,7 @@ There are **5** main goals that changes should be designed to meet:
 ### Quality of life improvements
 * Survivors should never run out of ammo through normal gameplay, excluding tank fights or holdouts.
 * Survivors should often have a choice over which gun to take, rather than be forced to take the only available option.
+* Where possible players should be prevented from to getting unexpectedly stuck, stopped or having to jump due to level geometry.
 
 ### Quality control
 * Changes should visually fit into maps wherever possible.
