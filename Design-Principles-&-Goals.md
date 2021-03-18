@@ -27,7 +27,7 @@ There are **5** main goals that changes should be designed to meet:
 * New infected ladders should not be overused or provide too easy access to unnecessarily powerful spawns, to the point where there is no downside to not using the new spawns over any other spawn.
     * Special consideration should be made for common tank fight areas, especially where rock tanks are already prevalent.
 * New props can benefit both survivors and infected, but particular consideration should be made when adding props to key tank fight areas to be balanced for both sides.
-    * Props should avoid significantly reducing the strength of hittables (unless that is the explicit goal), if they do they should at least provide a benefit for infected.
+    * Props should avoid significantly reducing the strength of hittables (unless that is the explicit goal), if they do the props should at least provide a benefit for infected.
     * Props should not make an area completely unviable for survivors to use.
 
 ### Exploit prevention and fairness
