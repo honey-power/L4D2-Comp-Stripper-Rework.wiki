@@ -31,8 +31,8 @@ There are **5** main goals that changes should be designed to meet:
     * Props should not make an area completely unviable for survivors to use.
 
 ### Exploit prevention and fairness
-* Exploits that are known and actively being abused that provide a definitively unfair advantage for one team should be blocked.
-    * **However**, not all "exploits" are neccessarily problematic or provide an actual advantage with no drawbacks or risks. As such, judgement should be used on if blocking an exploit is appropriate, or if it is a skillful use of map knowledge.
+* Exploits that are known and actively being abused that provide a definite unfair advantage for one team should be blocked.
+    * **However**, not all "exploits" are neccessarily problematic or provide an actual advantage with no drawbacks or risks. As such, judgement should be used to decide blocking an exploit is appropriate, or if it is a skillful use of map knowledge.
 * Changes should not create a significantly unfair situations for one or both teams.
     * For example: creating an unreachable or unpathable spot for survivors.
 * Rather than blocking "unfair" spots where infected cannot reach survivors easily, consider adding infected counterplay for those spots.
