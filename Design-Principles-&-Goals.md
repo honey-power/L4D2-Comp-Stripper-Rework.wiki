@@ -21,7 +21,7 @@ There are **5** main goals that changes should be designed to meet:
     * Unless the strategy is particularly subversive and unavoidably unfair, it should still be possible to attempt it.
 * Avoid changes that create a subversive strategy or tactic that is definitively worse for balance and enjoyment than it was before.
 * Changes designed to address a very specific or arbitrary problem that could be resolved by fixing the original cause of the problem should be avoided.
-    * For example: a balance change was made to a config that particularly affects specific areas of specific maps. While the map could be changed, the config is at fault and should be reviewed first, rather than changing the maps around the configs.
+    * For example: a balance change was made to a config that significantly affects specific areas of a map. While the map could be changed, the config is at fault and should be reviewed first, rather than changing the map to fix a config issue.
 * Weapon and ammo placements are important for dictating how survivors can maintain their position in certain areas.
     * Avoid making ammo or weapon pickups **too** readily available in key locations, consider creating situations that put pressure on survivors to consider their ammo to balance a strategy or holdout spot.
 * New infected ladders should not be overused or give too easy access to unnecessarily powerful spawns, to the point where there is no downside to not using the new spawns over any other spawn.
