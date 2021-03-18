@@ -72,9 +72,10 @@ There are **5** main goals that changes should be designed to meet:
     * Effort should be made to make the additions believable parts of the campaign, compare for example a randomly placed vehicle in the middle of a street vs. a car crashed into a barricade with smoke coming from the engine.
 * Avoid adding in hittable types that do not appear in the map or campaign.
 * Changes should not unpredictably block player movement and cause frustration.
+* Changes should be implemented with great care, effort and accuracy, props and fixes should not be lazily added to a map with little effort put into their placement.
 * Performance considerations should be made when there are a significant number of additions to maps.
     * Large numbers of props could affect performance on weaker PCs, by default dynamic props are always rendered regardless of range or **[visleaf](https://developer.valvesoftware.com/wiki/Visleaf)**.
-    * Source engine maps have **[limits](https://developer.valvesoftware.com/wiki/Entity_limit)** to the number of entities they can contain, going over these limtis can cause instability. Some official maps are already dangerously close to these limits.
+    * Source engine maps have **[limits](https://developer.valvesoftware.com/wiki/Entity_limit)** on the number of entities they can contain, going over these limtis can cause instability. Some official maps are already dangerously close to these limits.
 
 
 ## Custom Campaigns
