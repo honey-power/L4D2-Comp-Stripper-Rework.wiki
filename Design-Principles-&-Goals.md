@@ -69,7 +69,7 @@ There are **5** main goals that changes should be designed to meet:
 ### Quality control
 * Changes should visually fit into maps wherever possible.
     * Avoid using props that do not visually fit in the map, e.g. swamp trees in city environments.
-    * Effort should be made to make the additions belivable parts of the campaign, compare for example a randomly placed vehicle in the middle of a street vs. a car crashed into a barricade with smoke coming from the engine.
+    * Effort should be made to make the additions believable parts of the campaign, compare for example a randomly placed vehicle in the middle of a street vs. a car crashed into a barricade with smoke coming from the engine.
 * Avoid adding in hittable types that do not appear in the map or campaign.
 * Changes should not unpredictably block player movement and cause frustration.
 * Performance considerations should be made when there are a significant number of additions to maps.
