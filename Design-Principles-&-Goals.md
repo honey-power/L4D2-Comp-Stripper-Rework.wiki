@@ -61,6 +61,8 @@ There are **5** main goals that changes should be designed to meet:
     * They should never go against lessons players have been taught about what is or isn't possible, such as props that are usually not solid or not climbable being used as ladders.
     * Prop ladders to access areas that can already be accessed in a faster / easier way can be unneccessary when new infected ladders are an option, it should always be considered why a prop is being used instead of an infected ladder.
     * Prop ladders should make sense thematically.
+* Players on both teams should be able to easily tell which hittables are usable or not without needing to see the glows as a tank, especially in areas with mutliple hittables or potentially hittable props.
+    * Ideally, hittables should use colors to tell players if they can be hit, for example making unhittable cars white, or using a different skin for non-hittable dumpsters.
 
 ### Quality of life improvements
 * Survivors should never run out of ammo through normal gameplay, excluding tank fights or holdouts.
