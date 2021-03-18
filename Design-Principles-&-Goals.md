@@ -10,7 +10,7 @@ That being said, exceptions can be made if a change is overall beneficial to the
 
 There are **5** main goals that changes should be designed to meet:
 1. Gameplay balance
-2. Exploitation and fairness
+2. Exploit prevention and fairness
 3. Player understanding and perception
 4. Quality of life improvements
 5. Quality control
@@ -30,7 +30,7 @@ There are **5** main goals that changes should be designed to meet:
     * Props should avoid significantly reducing the strength of hittables (unless that is the explicit goal), if they do they should at least provide a benefit for infected.
     * Props should not make an area completely unviable for survivors to use.
 
-### Exploitation and fairness
+### Exploit prevention and fairness
 * Exploits that are known and actively being abused that provide a definitively unfair advantage for one team should be blocked.
     * **However**, not all "exploits" are neccessarily problematic or provide an actual advantage with no drawbacks or risks. As such, judgement should be used on if blocking an exploit is appropriate, or if it is a skillful use of map knowledge.
 * Changes should not create a significantly unfair situations for one or both teams.
