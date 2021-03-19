@@ -79,6 +79,7 @@
 
 ### Ladders
 * Adjusted the position of a ladder outside of saferoom on the right, to prevent getting stuck on the garage door as players climbed.
+* Added an infected ladder to get from the lower section of roof to the upper section on the left of the saferoom
 * Added an infected ladder to get on the roof to the right of the waterfront market sign outside saferoom.
 <img src="https://i.imgur.com/R9GnJsV.jpeg" width="400">
 
