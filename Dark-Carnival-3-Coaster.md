@@ -64,6 +64,7 @@ Additionally, coaster tanks are now blocked which removes much of the purpose of
 * Blocked survivors from climbing on the section to the left of the one way drop.
 * Blocked survivors from climbing on the barrier by the button to stop the event by the one way drop, to block skipping the rest of the event.
 * Blocked survivors from climbing or common hopping up to the final section of the coaster by the button from below.
+* Blocked survivors from climbing on an outside section of the coaster before the tunnel.
 * Blocked survivors from jumping on the hedge at the tunnel exit to skip the intended route to the saferoom.
 
 ### Out of Bounds
