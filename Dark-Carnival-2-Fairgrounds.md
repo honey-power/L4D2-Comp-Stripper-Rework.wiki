@@ -155,6 +155,7 @@
 * Added an infected ladder to climb on the hotdog stand by the slide.
 > **Developer Note:** Survivors can jump on the hotdog stand legitimately, so the ladder allow infected to reach the survivors here instead of blocking it.
 * Added an infected ladder to climb over the carousel fence from the inside.
+* Added an infected ladder to climb on the tents above the button to start the event.
 
 ### Starting Saferoom Rework
 * Added a food cart in front of the saferoom and an infected ladder to climb onto it.
