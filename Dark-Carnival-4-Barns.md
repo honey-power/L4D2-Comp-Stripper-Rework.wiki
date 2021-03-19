@@ -54,6 +54,7 @@
 * Blocked survivors from standing on the warehouse shelf after the bumper cars.
 * Blocked survivors from standing on the building and group of tents before the barns.
 * Blocked survivors from standing on the hedges by the barns exit.
+* Blocked survivors from standing on the shrub walls next to the barn
 * Blocked survivors from standing on the porta potties by the event button.
 * Blocked survivors from standing on the fences at the event.
 * Blocked survivors from standing on the tree at the event.
