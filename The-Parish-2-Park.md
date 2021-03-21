@@ -21,6 +21,8 @@
 
 ### Director & Event Modification
 * Removed the script that prevents horde from spawning while survivors are in the CEDA trailer.
+* Event horde will now always stop during tank, resuming once the tank is killed.
+* Limited maximum queued horde during event to stop excessive amounts of horde spawning after the event is stopped.
 
 ### Saferoom Items
 * Made the weapon spawns in the saferoom always be a shotgun and SMG.
