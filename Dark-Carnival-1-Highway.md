@@ -84,7 +84,7 @@
 * Added a shrub opposite the stairs before the one way drop.
 <img src="https://i.imgur.com/xXTqWYX.jpg" width="400">
 
-* Added rocks at the top of the one way drop
+* Added rocks at the top of the one way drop.
 * Added some rocks in the open area before the steep hill.
 <img src="https://i.imgur.com/t9fwzCv.jpeg" width="400">
 
