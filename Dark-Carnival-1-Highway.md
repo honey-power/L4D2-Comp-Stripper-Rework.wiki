@@ -84,6 +84,7 @@
 * Added a shrub opposite the stairs before the one way drop.
 <img src="https://i.imgur.com/xXTqWYX.jpg" width="400">
 
+* Added rocks at the top of the one way drop
 * Added some rocks in the open area before the steep hill.
 <img src="https://i.imgur.com/t9fwzCv.jpeg" width="400">
 
@@ -109,12 +110,10 @@
 
 ### Ladders
 * Fixed a ladder on a van near the start of the map so players don't get stuck at the top.
-* Added an infected ladder to climb to the motel stairs before the one way drop.
-    * Speed climbing as a ghost allows SI to reach the motel roof, but the tank and spawned infected cannot.
-<img src="https://i.imgur.com/nGMFyOY.jpg" width="400">
+* Added infected ladders to climb to the motel stairs before the one way drop.
+<img src="https://i.imgur.com/qnIL1YC.jpg" width="400">
+<img src="https://i.imgur.com/FUq1Me4.jpeg" width="400">
 
-> **Developer Note:** The new ladders, props and alarm car here make the potential for this tank fight very different than it has been in the past.<br>
-Now, survivors need to take a bigger risk to push the tank successfully, while the tank can risk taking chip in order to get a stronger position on the motel roof by going around to the other side, instead of it being a risk free rotation. The tank has been given some new tools to reach the motel safely, and to have a stronger commit.
 * Added an infected ladder to prevent SI getting permanently stuck behind the bridge debris after the one way drop.
 * Added an additional infected ladder behind the fence by the alarm car at the end of the map.
 * Added an infected ladder on the fence behind the end saferoom.
