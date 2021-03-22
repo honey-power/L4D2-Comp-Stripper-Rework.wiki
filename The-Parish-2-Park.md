@@ -134,7 +134,7 @@
 ### Particles and Visual Effects
 
 ### Clips
-* Removed some infected clips added by the Last Stand update:
+* Removed an infected clip added by the Last Stand update:
     * Removed a clip on the saferoom roof that prevented crouching through the flat part of the roof to the other side.
 
 ### Triggers
