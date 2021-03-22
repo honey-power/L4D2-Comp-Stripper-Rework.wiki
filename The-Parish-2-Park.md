@@ -121,7 +121,7 @@
 * Added a truck and some crates in the open area after the bus station.
 <img src="https://i.imgur.com/EAmwHHY.jpeg" width="400">
 
-* Added an addtional bus by the end saferoom.
+* Added an additional bus by the end saferoom.
 <img src="https://i.imgur.com/q9r2jpt.jpeg" width="400">
 
 > **Developer Note:** This bus makes survivors have to choose a path to get around it and allows for more attack opportunities at the end of the map.
