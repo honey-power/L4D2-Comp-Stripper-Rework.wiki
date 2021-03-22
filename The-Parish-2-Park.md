@@ -12,10 +12,9 @@
 > **Developer Note:** This is to prevent unfair situations where one team needs to start the event to spawn tank and the other team doesn't.
 
 ### Event Horde Limit
-**Vanilla:** N/A  
+**Vanilla:** Infinite<br>
 **Zonemod 1.9.X:** 240  
-**Rework:** N/A  
-> **Developer Note:** Holding out this entire event is not fun, balanced or interesting for anyone. It also massively changes the dynamic for late tank fights, turning them into either completely free wipes or very survivor-sided depending on survivor health going into the event.
+**Rework:** Infinite<br>
 
 <hr>
 
