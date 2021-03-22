@@ -11,11 +11,9 @@
 <img src="https://i.imgur.com/b1yw3Sb.jpeg" width="400">
 
 ### Event Horde Limit
-**Vanilla:** Infinite  
+**Vanilla:** Infinite<br>
 **Zonemod 1.9.X:** 300  
-**Rework:** Infinite  
-> **Developer Note:** Survivors being able to hold this event out allowed them to dictate the flow of the map and pressure the infected into attacking too much, resulting in infected being at a significant disadvantage in places where they really shouldn't be, often on the final chokepoint if survivors held out long enough on previous sections.<br>
-Additionally, coaster tanks are now blocked which removes much of the purpose of holding out such a long event.
+**Rework:** Infinite<br>
 
 <hr>
 
