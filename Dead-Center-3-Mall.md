@@ -12,10 +12,9 @@
 * Ban range starts just before the event doors, and end at the top of the escalators.
 
 ### Event Horde Limit
-**Vanilla:** Infinite  
+**Vanilla:** Infinite<br>
 **Zonemod 1.9.X:** 180  
-**Rework:** Infinite  
-> **Developer Note:** Holding out this event removed a lot of the difficulty of this map and put survivors under no pressure to move forwards until the infected committed to attacking.
+**Rework:** Infinite<br>
 
 <hr>
 
