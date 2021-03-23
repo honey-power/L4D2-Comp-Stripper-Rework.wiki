@@ -9,7 +9,7 @@
 **Rework:** 74% - 100%  
 <img src="https://i.imgur.com/m2aEtW6.jpg" width="400">
 * Ban range starts as survivors approach the first gate for the event, and lasts for the rest of the map
-> **Developer Note:** This prevents the issue where very late tanks do not spawn on this map, and ensures survivors are never forced to drop to fight the tank, as well as generally reducing the chance of a tank in the sewers.
+> **Developer Note:** This prevents the issue where very late tanks do not spawn on this map, and ensures survivors are never forced to start the event and drop to fight the tank, as well as generally reducing the chance of a tank in the sewers.
 
 ### Event Horde Limit
 **Vanilla:** Infinite  
