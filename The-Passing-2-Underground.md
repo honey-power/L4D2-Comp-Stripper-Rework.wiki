@@ -141,8 +141,8 @@
     * The tunnel exit is barricaded, forcing survivors to go inside the building and up the stairs.
     * The barricade at the Jones & Sons building exit has some boxes to jump back over, the nearby car can also be used.
 <img src="https://i.imgur.com/9TckLdh.jpg" width="400">
-<img src="https://i.imgur.com/pkpX6tf.jpg" width="400">
-<img src="https://i.imgur.com/C8YijNw.jpg" width="400">
+<img src="https://i.imgur.com/4NTlGDt.jpeg" width="400">
+<img src="https://i.imgur.com/FfnXiaH.jpg" width="400">
 
 ### Event Route Rework
 * Added a ladder for **survivors** to access the walkway by the first gate.
