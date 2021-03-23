@@ -137,12 +137,8 @@
 <img src="https://i.imgur.com/7cDnXOw.jpg" width="400">
 
 ### Plank Crossing Rework
-* Blocked the lower section of the fire escape, forcing survivors to reach the top via the indoor route.
-    * This also reduces the value of the skip from the lower section as survivors still have to go to the top floor to do it.
-<img src="https://i.imgur.com/Oq8LUiL.jpg" width="400">
-
-* Opened up an alternative path to the right.
-    * The tunnel exit is barricaded, forcing survivors to go inside the building up to the top floor.
+* Opened up an alternative path to the right of the plank crossing section.
+    * The tunnel exit is barricaded, forcing survivors to go inside the building and up the stairs.
     * The barricade at the Jones & Sons building exit has some boxes to jump back over, the nearby car can also be used.
 <img src="https://i.imgur.com/9TckLdh.jpg" width="400">
 <img src="https://i.imgur.com/pkpX6tf.jpg" width="400">
