@@ -54,7 +54,6 @@
 * Removed Valve's added blockers by the barge and on the cement truck.
 
 ### Triggers
-* Removed forced slow movement on the gravel pile.
 * Removed slow movement trigger in water after barge that Valve forgot to remove from the L4D2 port
 
 ### Ladders
