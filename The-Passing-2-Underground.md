@@ -14,8 +14,7 @@
 ### Event Horde Limit
 **Vanilla:** Infinite  
 **Zonemod 1.9.X:** 150  
-**Rework:** Each gate now triggers a single separate panic event when opened
-> **Developer Note:** In combination with the changes to the routing for this event it should help make things a bit more interesting for both sides. Survivors can either choose to hold out or quickly rush the event, without prolonging the holdout in any one spot, or overwhelming the survivors with common at the end of an already long map.
+**Rework:** Infinite
 
 <hr>
 
