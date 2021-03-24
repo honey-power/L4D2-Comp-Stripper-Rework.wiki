@@ -131,6 +131,12 @@ Blocked a stuck spot on top of the saferoom photocopier.
 * Added a ladder to climb up the fence onto the raised platform by the van at the event.
 <img src="https://i.imgur.com/jqXyEKH.jpg" width="400">
 
+* Added an infected ladder to get over the bus after the event.
+<img src="https://i.imgur.com/VGowNg4.jpg" width="400">
+
+* Added an infected ladder to get over the fence by porta potties after the event.
+<img src="https://i.imgur.com/dnqFVFS.jpeg" width="400">
+
 * Added a ladder to climb onto the tent at the end of the map.
 <img src="https://i.imgur.com/Nl5snEq.jpeg" width="400">
 
