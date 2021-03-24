@@ -117,8 +117,8 @@
 <img src="https://i.imgur.com/Cu5fygh.jpeg" width="400">
 
 ### Town One Way Drop
-* Entering the town to start the event is now a one way drop, survivors must climb up a ladder over a truck trailer by the Jones & Sons / bar buildings.
-* Extended the fences to block off the area around the truck.
-* Added infected ladders to get over the fences on both sides of the truck.
-<img src="https://i.imgur.com/SndMKJ5.jpg" width="400">
-<img src="https://i.imgur.com/s2dRO5I.jpg" width="400">
+* The town entrance is now a one way drop, survivors must jump over a van to get over the fence into town by the Jones & Sons / bar buildings.
+* Extended the fences to block off the area around the van.
+* Added infected ladders to get over the fences on both sides of the van.
+<img src="https://i.imgur.com/kz55QJk.jpg" width="400">
+<img src="https://i.imgur.com/jC8a7qV.jpeg" width="400">
