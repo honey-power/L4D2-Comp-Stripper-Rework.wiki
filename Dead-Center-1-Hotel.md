@@ -26,6 +26,7 @@
 
 ### Saferoom Items
 * Added a single pickup Chrome Shotgun and Silenced SMG to the saferoom.
+* Added a fireaxe to the saferoom stairwell.
 
 ### Map Items
 * Added a single pickup magnum on the cleaning cart just outside the saferoom.
