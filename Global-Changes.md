@@ -16,7 +16,7 @@
 ### Door Prop Fixes
 * Fixed porta potty doors being unbreakable before they have been opened.
     * Spawning inside the openable porta potties is now viable, and they cannot be exploited by the survivors.
-* Replaced an exploitable door model with the damaged version, which can't be climbed on.
+* Replaced an exploitable door model with the damaged version, to prevent survivors from climbing on it.
 
 ### Sound Fixes
 * Removed ambient soundscapes / DSP.
