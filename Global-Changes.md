@@ -7,7 +7,7 @@
     * `l4d2_weaponrules` is still required.
 
 ### Clip / Trigger Fixes
-* Removed `func_playerinfected_clip` and `func_playerghostinfected_clip` entities (invisible infected only walls).
+* Removed `func_playerinfected_clip` and `func_playerghostinfected_clip` entities (invisible infected-only walls).
 * Converted `trigger_hurt_ghost` entities into regular `trigger_hurt` entities.
 
 ### Pill Cabinet Limit
