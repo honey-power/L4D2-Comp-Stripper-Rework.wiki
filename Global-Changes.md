@@ -44,7 +44,7 @@
     * Molotovs
     * Pipe bombs
     * Bile jars
-    * Defibrilators
+    * Defibrillators
     * Adrenaline
     * Grenade launches
     * Chainsaws
