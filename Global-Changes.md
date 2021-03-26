@@ -40,13 +40,13 @@
     * Gas cans
     * Propane tanks
     * Oxygen tanks
-    * Firework boxes
+    * Fireworks crates
     * Molotovs
     * Pipe bombs
     * Bile jars
     * Defibrillators
     * Adrenaline
-    * Grenade launches
+    * Grenade launchers
     * Chainsaws
     * M60 machine guns
     * All upgrade packs / laser sights
