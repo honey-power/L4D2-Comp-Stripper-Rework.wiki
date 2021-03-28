@@ -1,7 +1,7 @@
 ### Distance Points
 **Vanilla:** 600  
 **Zonemod 1.9.X:** 600  
-**Rework:** 700  
+**Rework:** 600  
 
 ### Tank Ban Range
 **Vanilla:** N/A  
