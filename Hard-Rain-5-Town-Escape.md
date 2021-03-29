@@ -61,7 +61,6 @@
 
 ### Clips
 * Fixed issues with hittable physics near the generator by the burger tank.
-* Removed the clip on the white fence by the garage sale from the Last Stand update, replaced it with a more precise clip.
 
 ### Triggers
 
