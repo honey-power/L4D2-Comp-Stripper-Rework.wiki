@@ -60,6 +60,7 @@
 * Removed the storm effect from the map, which also prevents a glitch where the storm becomes permanently active.
 
 ### Clips
+* Fixed issues with hittable physics near the generator by the burger tank.
 * Removed the clip on the white fence by the garage sale from the Last Stand update, replaced it with a more precise clip.
 
 ### Triggers
