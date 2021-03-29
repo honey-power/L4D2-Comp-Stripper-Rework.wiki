@@ -86,7 +86,7 @@
 
 * Added rocks at the top of the one way drop.
 * Added a shrub wall on the island before the final hill.
-<img src="hhttps://i.imgur.com/h8aza11.jpg" width="400">
+<img src="https://i.imgur.com/h8aza11.jpg" width="400">
 
 * Added a tree in the back of the open area before the steep hill.
 * Added a parking lot light on the left by the end saferoom.
