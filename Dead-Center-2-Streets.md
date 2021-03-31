@@ -6,7 +6,11 @@
 ### Tank Ban Range
 **Vanilla:** N/A  
 **Zonemod 1.9.X:** N/A  
-**Rework:** N/A  
+**Rework:** 49% - 55% <br>
+<img src="https://i.imgur.com/ymAGqJm.jpg" width="400">
+<img src="https://i.imgur.com/IFBIJQy.jpg" width="400">
+* Ban range starts just before the one way drop, and ends by the stairs to get above the street.
+
 
 ### Event Horde Limit
 **Vanilla:** Infinite  
@@ -34,6 +38,8 @@
 
 ### Hittables
 * Removed the hittable police car from the bottom of the ramp by saferoom.
+* Moved the police car by the one way drop further down the street.
+<img src="https://i.imgur.com/zjyFwoy.jpg" width="400">
 
 ### Exploits Blocked
 * Blocked survivors from standing on both of the white trucks.
@@ -41,8 +47,6 @@
 * Blocked survivors from standing on the edge of the tent at the start of the map.
 * Blocked survivors from standing on the hedges at the start of the map.
 * Blocked survivors from standing on the electrical box outside before the one way drop.
-* Blocked survivors from standing on the raised up platform by the stairs at the one way drop.
-    * Added some fences to visually indicate this.
 * Blocked surviors from standing on the hedge up the stairs after the one way drop.
 * Blocked survivors from being able to stand on the highway sign on the street under the walkway.
 * Blocked survivors from standing on the fence at the end of the street under the walkway.
@@ -76,6 +80,9 @@ Blocked a stuck spot on top of the saferoom photocopier.
 * Added a fence cover by the green dumpster.
 * Added some plywood by the green dumpster to make spawning here slightly easier.
 <img src="https://i.imgur.com/llh4KQP.jpeg" width="400">
+
+* Added fences to the small platform with a tree up the stairs before the walkway.
+<img src="https://i.imgur.com/DxqcWhk.jpg" width="400">
 
 * Added boxes to the walkway before the gun store.
 * Added a billboard by the walkway before the gun store.
