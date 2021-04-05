@@ -25,6 +25,8 @@
 ### Saferoom Items
 
 ### Map Items
+* Removed 2 pill spawns outside the saferoom.
+* Removed 1 pill spawn from the dark room under the bus drop, where 2 sets could spawn together.
 * Made the weapon spawns in the first house always be a shotgun and SMG.
 * Made the weapon spawns in the house before the sewer always be a shotgun and SMG.
 * Removed some forced item spawns in the trailer drop house that could override item limits.
