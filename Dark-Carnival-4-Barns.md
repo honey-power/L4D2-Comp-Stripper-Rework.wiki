@@ -26,8 +26,11 @@
 * Removed pills that spawn in an inaccessible room.
 
 ### Ammo Piles
-* Added an ammo pile on the first game hut after the bumper cars.
-<img src="https://i.imgur.com/x0b2Kw6.jpg" width="400">
+* Added an ammo pile by the game hut after the bumper cars.
+<img src="https://i.imgur.com/g3rpAhb.jpg" width="400">
+
+* Added an ammo pile on the picnic tables outside the barn.
+<img src="https://i.imgur.com/NeIJSaO.jpeg" width="400">
 
 ### Hittables
 * Removed one of the bumper cars from the saferoom.
@@ -35,7 +38,7 @@
 <img src="https://i.imgur.com/JSqlE37.jpeg" width="400">
 
 * Added a hittable forklift in the area past the hedges after the bumper cars.
-<img src="https://i.imgur.com/qS3GbOP.jpeg" width="400">
+<img src="https://i.imgur.com/kRcdq7r.jpg" width="400">
 
 > **Developer Note:** The forklift doubles as a more effective spawn and additional hittable here to add more variety. The dumpster was removed to compensate and reduce dependence on hittables here, as well as making it easier to spawn behind the other nearby dumpster.
 
@@ -54,7 +57,8 @@
 * Blocked survivors from standing on the warehouse shelf after the bumper cars.
 * Blocked survivors from standing on the building and group of tents before the barns.
 * Blocked survivors from standing on the hedges by the barns exit.
-* Blocked survivors from standing on the shrub walls next to the barn
+* Blocked survivors from standing on the shrub walls next to the barn.
+* Blocked survivors from standing on top of the scaffolding at the event.
 * Blocked survivors from standing on the porta potties by the event button.
 * Blocked survivors from standing on the fences at the event.
 * Blocked survivors from standing on the tree at the event.
@@ -87,6 +91,7 @@
 * Added a stack of tires in the bumper car area.
 <img src="https://i.imgur.com/xdjEQ40.jpeg" width="400">
 
+* Added porta potty by hedges after bumper cars.
 * Added some AC vents on the barn roof.
 * Added a vending machine before the stairs at the event.
 * Added some plywood on the CEDA balcony at the event for spawns.
@@ -118,6 +123,7 @@
 <img src="https://i.imgur.com/pIW2bRT.jpeg" width="400">
 
 * Added an infected ladder on the food cart by the bumper cars.
+* Added an infected ladder on back of scaffolding at the event.
 
 ### Starting Saferoom Rework
 * Added a table by the guns.
