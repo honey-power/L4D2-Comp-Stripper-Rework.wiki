@@ -27,6 +27,8 @@
 * Made the weapon spawns in the saferoom always be a shotgun and SMG.
 
 ### Map Items
+* Remove 3 (out of 4) pill spawns by the humvee outside saferoom.
+* Removed pill spawn behind porta potties outside the saferoom.
 * Made the weapon spawns in the park consistent:
     * The gazebo on the left will always have an SMG.
     * The restrooms on the right will always have a shotgun.
