@@ -123,7 +123,7 @@
 <img src="https://i.imgur.com/pIW2bRT.jpeg" width="400">
 
 * Added an infected ladder on the food cart by the bumper cars.
-* Added an infected ladder on back of scaffolding at the event.
+* Added an infected ladder on the back of the scaffolding at the event.
 
 ### Starting Saferoom Rework
 * Added a table by the guns.
