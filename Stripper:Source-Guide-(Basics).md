@@ -45,7 +45,7 @@ Stripper modifications occur **during** the loading of a map. This is unlike the
 
 This allows for modification of certain properties that would otherwise be impossible to modify in a clean and compatible way, such as `targetname`.
 
-This also means that Stripper changes occur after the director spawns items, resulting in more correct item distributions than other methods.
+This also means that Stripper changes occur before the director spawns items, resulting in more correct item distributions than other methods.
 
 Stripper cannot modify or interact with any type of object that is "baked" into the map on compile, this includes:
 * Non-entity brushes
