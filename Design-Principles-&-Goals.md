@@ -49,7 +49,7 @@ There are **5** main goals that changes should be designed to meet:
 * Changes that deviate too far from how any official map functions should be avoided.
     * Excpetions can be made if the change is implemented in a very clear, polished, and well designed way.
     * Avoid adding new types of interactions, complicated new events, or pathing that is not instantly clear to the player or clearly telegraphed with visual / audio additions.
-    * Changes that deviate from this principle can negatively affect player **and** viewer perception of competitive configs, and also be off-putting for new players.
+    * Changes that deviate from this principle can negatively affect player and **viewer** perception of competitive configs, and also deter new players.
 * Avoid removing "official" changes or designs where possible.
     * Time should be allowed for meta to develop around changes from official updates before deciding that they are bad and should be removed.
     * Changes should be considered critically and objectively, and not based solely on player demands and complaints.
