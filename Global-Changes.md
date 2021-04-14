@@ -1,6 +1,7 @@
 ### Entity Type Fixes
 * Replaced all `prop_physics_multiplayer` entities with `prop_physics`.
     * Some custom campaigns used this redundant entity type that serves no purpose in L4D2, which was preventing the physics prop changes below from being applied to them.
+* Made all forklifts start in their broken state to prevent physics issues when first hit by tanks.
 
 ### Weapon Spawns
 * Replaced T2 weapon spawns with T1 weapons.
