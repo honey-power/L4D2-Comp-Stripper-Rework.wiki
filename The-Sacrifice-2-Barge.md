@@ -21,6 +21,8 @@
 <hr>
 
 ### Director & Event Modification
+* Fixed scavenge spawn positions being incorrect due to the addon that combines The Passing and The Sacrifice causing L4D2 survivors to be used.
+> **Developer Note:** Scavenge configs need to add this fix to their scavenge Stripper:Source configs
 
 ### Saferoom Items
 
