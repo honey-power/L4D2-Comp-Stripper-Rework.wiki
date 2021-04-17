@@ -16,6 +16,8 @@
 <hr>
 
 ### Director & Event Modification
+* Fixed scavenge spawn positions being incorrect due to the addon that combines The Passing and The Sacrifice causing L4D2 survivors to be used.
+> **Developer Note:** Scavenge configs need to add this fix to their scavenge Stripper:Source configs
 * Added spawn positions for the L4D2 survivors to help with strange spawn placements when using `thesaccing.vpk` to combine The Passing and The Sacrifice.
 * The 2nd train car door automatically opens 20 seconds after the first one is opened.
 > **Developer Note:** This gives the tank an additional option for getting out of the train car, they can now choose to wait for the door to open to avoid the chip from coming out the front, and encourage survivors to aggressively push the tank to prevent a free escape.
