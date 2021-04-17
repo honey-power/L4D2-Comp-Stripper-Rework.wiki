@@ -35,7 +35,7 @@
 ### Stuck Spots
 
 ### Nuisance & Quality of Life Changes
-* Blocked gas cans (and players) from ending up in unreachable locations above various storefronts.
+* Blocked gas cans (and players) from landing in unreachable locations above various storefronts.
 * Blocked gas cans from being launched into various unreachable locations by the infected.
 
 ### Props
