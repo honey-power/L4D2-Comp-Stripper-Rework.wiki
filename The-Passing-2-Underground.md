@@ -64,7 +64,7 @@
 * Removed some of the breakable walls in the room on the left in the jazz club underground.
 <img src="https://i.imgur.com/TVoaCjt.jpeg" width="400">
 
-> **Developer Note:** This will allow infected to use this room, as only survivors and tanks can break these walls.
+> **Developer Note:** This allows infected to use this room, as only survivors and tanks can break these walls.
 * Clipped the debris piles in the sewer.
 * Added collision to a non-solid part of a pipe in the sewer.
 
