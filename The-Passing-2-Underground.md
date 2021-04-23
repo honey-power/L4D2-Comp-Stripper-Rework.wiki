@@ -58,6 +58,9 @@
 * Disabled the jukebox to prevent trolling.
 * Fixed LOS issues on the jukebox.
 * Added collision to the right end of the jazz club awning.
+* Removed a set elevator doors after the jazz club to open up a room for spawns.
+<img src="https://i.imgur.com/11RD9ld.jpeg" width="400">
+
 * Removed some of the breakable walls in the room on the left in the jazz club underground.
 <img src="https://i.imgur.com/TVoaCjt.jpeg" width="400">
 
