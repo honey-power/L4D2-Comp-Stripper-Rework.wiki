@@ -85,7 +85,7 @@
 
 > **Developer Note:** Players that jump over the fence from the treehouse still have to go around to the usual area instead safely making it to the open.
 * Extended the green fence by the garage sale.
-<img src="https://i.imgur.com/L3c51K5.jpeg" width="400">
+<img src="https://i.imgur.com/vsdyio8.jpg" width="400">
 
 > **Developer Note:** This adds some additonal spawns and prevents survivors from sticking too closely to the fence to avoid the more dangerous hits here.
 * Added a chimney on the garage sale house.
