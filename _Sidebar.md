@@ -40,5 +40,11 @@
 1. [Docks](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/The-Sacrifice-1-Docks)
 2. [Barge](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/The-Sacrifice-2-Barge)
 3. [Port](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/The-Sacrifice-3-Port)
+### Blood Harvest
+1. [Woods](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Blood-Harvest-1-Woods)
+2. [Tunnel](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Blood-Harvest-2-Tunnel)
+3. [Bridge](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Blood-Harvest-3-Bridge)
+4. [Train Station](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Blood-Harvest-4-Train-Station)
+5. [Farmhouse](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Blood-Harvest-5-Farmhouse)
 
 ### [Custom Campaigns](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Map-Changes#custom-campaigns)
