@@ -87,7 +87,6 @@
 * Extended the green fence by the garage sale.
 <img src="https://i.imgur.com/vsdyio8.jpg" width="400">
 
-> **Developer Note:** This adds some additonal spawns and prevents survivors from sticking too closely to the fence to avoid the more dangerous hits here.
 * Added a chimney on the garage sale house.
 * Added a log pile by the blue SUV.
 * Extended the white fence by the blue SUV.
