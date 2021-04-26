@@ -72,4 +72,6 @@
 ### Ladders
 * Added infected ladders to get out of the valley by the saferoom.
 * Added an infected ladder to get on the cliff to the left of the saferoom.
+<img src="image" width="400">
+
 * Added an infected ladder to get on the end saferoom roof.
