@@ -9,7 +9,7 @@
 
 ### Tank Ban Range
 **Vanilla:** <br>
-**Zonemod 1.9.X:** <br>
+**Zonemod 1.9.X:** 70% - 100% <br>
 **Rework:** <br>
 
 ### Event Horde Limit
