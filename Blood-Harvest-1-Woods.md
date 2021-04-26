@@ -3,19 +3,19 @@
 `<img src="image" width="400">`
 
 ### Distance Points
-**Vanilla:** <br>
-**Zonemod 1.9.X:** <br>
-**Rework:** <br>
+**Vanilla:** 400 <br>
+**Zonemod 1.9.X:** 300 <br>
+**Rework:** 300 <br>
 
 ### Tank Ban Range
-**Vanilla:** <br>
-**Zonemod 1.9.X:** <br>
-**Rework:** <br>
+**Vanilla:** N/A <br>
+**Zonemod 1.9.X:** 0% - 57% <br>
+**Rework:** 0% - 50% <br>
 
 ### Event Horde Limit
-**Vanilla:** <br>
-**Zonemod 1.9.X:** <br>
-**Rework:** <br>
+**Vanilla:** N/A <br>
+**Zonemod 1.9.X:** N/A <br>
+**Rework:** N/A <br>
 
 <hr>
 
@@ -24,39 +24,52 @@
 ### Saferoom Items
 
 ### Map Items
+* Added a fire axe in a tree outside the saferoom.
+* Added a potential pistol spawn on top of a car outside the trailer.
+* Added a shotgun spawn outside the trailer.
+* Added an SMG spawn inside the trailer.
 
 ### Ammo Piles
+* Made the ammo pile in the trailer always spawn.
 
 ### Hittables
+* Made the 2 cars outside the trailer unhittable and spawn in their exact L4D1 positions.
 
 ### Exploits Blocked
 
 ### Out of Bounds
+* Prevented infected from going out of bounds around the edges of the map.
+* Prevented infected from going behind the tree cards around the edges of the map.
 
 ### Stuck Spots
 
 ### Nuisance & Quality of Life Changes
 
 ### Props
+* Added some tree clusters near the saferoom to reduce death charge potential on the first hit.
+<img src="image" width="400">
+
+* Added an AC unit to the trailer roof.
+* Added some rocks near the end saferoom.
 
 ### Ladder Attack Nerf
 
 ### Map Sounds
 
 ### Particles and Visual Effects
+* Reduced density of fog in the first half of the map to match the second half of the map.
 
 ### Clips
+* Removed TLS clips:
+    * Clip behind starting saferoom.
+    * Clips between cliff before bridge.
+    * Clips behind rocks near the trailer.
+    * Clips on roofs in train depot.
+    * Clips above the end saferooom.
 
 ### Triggers
 
 ### Ladders
-
-### [Map Specific Changes]
-
-<hr>
-
-### Spit Block
-
-### Tank Spawn Fix
-
-Non-stripper changes, e.g. config changes, spit block, spawns, tank spawn warps/fixes
+* Added infected ladders to get out of the valley by the saferoom.
+* Added an infected ladder to get on the cliff to the left of the saferoom.
+* Added an infected ladder to get on the end saferoom roof.
