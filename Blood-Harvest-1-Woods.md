@@ -11,6 +11,7 @@
 **Vanilla:** N/A <br>
 **Zonemod 1.9.X:** 0% - 57% <br>
 **Rework:** 0% - 50% <br>
+* Ban range starts at the start of the map and ends before the rope bridge.
 
 ### Event Horde Limit
 **Vanilla:** N/A <br>
