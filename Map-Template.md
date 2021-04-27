@@ -9,6 +9,8 @@
 4.
 5.
 
+<hr>
+
 ### Distance Points
 **Vanilla:** <br>
 **Zonemod 1.9.X:** <br>
