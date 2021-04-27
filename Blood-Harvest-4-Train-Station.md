@@ -109,7 +109,7 @@
     * The button can be found in the room with the forklift.
     * The button will be highlighted if survivors stand in front of the normal entrance.
     * Tanks can break the barriers.
-<img src="https://i.imgur.com/M2qtZyg.jpeg" width="400">
+<img src="https://i.imgur.com/I2SRLoM.jpg" width="400">
 <img src="https://i.imgur.com/i2aDgdq.jpg" width="400">
 <img src="https://i.imgur.com/h5ldSFR.jpeg" width="400">
 <img src="https://i.imgur.com/EyAWk8q.jpeg" width="400">
