@@ -97,14 +97,6 @@
 * Added an infected ladder to climb over the fence on the left end of the street by the end saferoom.
 <img src="https://i.imgur.com/FwGdiDE.jpeg" width="400">
 
-### Open Bar Path
-* Opened up a doorway in the bar for **infected only**.
-    * The door is covered with ivy, infected must break the door to get through.
-<img src="https://i.imgur.com/2uCxLZN.jpg" width="400">
-<img src="https://i.imgur.com/Ow6ZMvz.jpg" width="400">
-
-> **Developer Note:** This will shorten the tank's route to the saferoom on run backs, reducing AI potential and making it possible to cut survivors off, and give infected more attacking options here.
-
 ### Empty Apartment Rooms
 * Removed the clip added by the Last Stand update that blocked the second empty room.
 * Blocked the empty room that requires jumping a gap to get in for survivors.
