@@ -91,7 +91,22 @@
 ### Ladders
 * Added an infected ladder to get on top of the bridge above the saferoom.
 * Added an infected ladder to climb on cliff to the left behind the trains.
-* Added an infected ladder to climb on cliff to the right from the trains.
+<img src="https://i.imgur.com/bMZDepa.jpg" width="400">
+
+* Added an infected ladder to climb on cliff to the right from the crashed trains.
+<img src="https://i.imgur.com/WFCQiTK.jpeg" width="400">
+
+* Added infected ladders to get on the farm house roof.
+Infected ladders to get on the farm house roof
+<img src="https://i.imgur.com/yXUb6OX.jpg" width="400">
+<img src="https://i.imgur.com/R9vdJh7.jpg" width="400">
+<img src="https://i.imgur.com/NgkEurm.jpg" width="400">
+<img src="https://i.imgur.com/E6gj61g.jpg" width="400">
+
+* Added infected ladders to climb on the ridge in the back corner by the escape gate.
+<img src="https://i.imgur.com/GzgeTpA.jpeg" width="400">
+<img src="https://i.imgur.com/nmLumgI.jpeg" width="400">
+
 
 ### [Map Specific Changes]
 
