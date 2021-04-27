@@ -50,7 +50,7 @@
 
 ### Props
 * Added some tree clusters near the saferoom to reduce death charge potential on the first hit.
-<img src="image" width="400">
+<img src="https://i.imgur.com/IQXDJXO.jpg" width="400">
 
 * Added an AC unit to the trailer roof.
 * Added some rocks near the end saferoom.
