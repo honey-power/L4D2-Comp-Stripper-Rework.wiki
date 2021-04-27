@@ -3,19 +3,21 @@
 `<img src="image" width="400">`
 
 ### Distance Points
-**Vanilla:** <br>
-**Zonemod 1.9.X:** <br>
-**Rework:** <br>
+**Vanilla:** 800 <br>
+**Zonemod 1.9.X:** 800 <br>
+**Rework:** 800 <br>
 
 ### Tank Ban Range
-**Vanilla:** <br>
-**Zonemod 1.9.X:** <br>
-**Rework:** <br>
+**Vanilla:** N/A <br>
+**Zonemod 1.9.X:** 80% - 100% <br>
+**Rework:** 80% - 100% <br>
+<img src="https://i.imgur.com/UQihGl3.jpeg" width="400">
+* Ban range starts just before the one way drop, and lasts for the rest of the map.
 
 ### Event Horde Limit
-**Vanilla:** <br>
-**Zonemod 1.9.X:** <br>
-**Rework:** <br>
+**Vanilla:** N/A <br>
+**Zonemod 1.9.X:** N/A <br>
+**Rework:** N/A <br>
 
 <hr>
 
