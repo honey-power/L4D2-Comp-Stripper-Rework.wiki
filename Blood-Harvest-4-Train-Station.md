@@ -114,10 +114,7 @@
 <img src="https://i.imgur.com/h5ldSFR.jpeg" width="400">
 <img src="https://i.imgur.com/EyAWk8q.jpeg" width="400">
 
-<hr>
-
-### Spit Block
-
-### Tank Spawn Fix
-
-Non-stripper changes, e.g. config changes, spit block, spawns, tank spawn warps/fixes
+### Warehouse Awning
+* Added an awning to the front of the warehouse, like it had in L4D1.
+    * Survivors cannot jump on this awning.
+<img src="https://i.imgur.com/lVD2Rzf.jpg" width="400">
