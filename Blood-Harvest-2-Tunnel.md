@@ -49,6 +49,7 @@
 * Blocked a stuck spot behind the train before the end saferoom.
 
 ### Nuisance & Quality of Life Changes
+* Removed a fallen filing cabinet in the office.
 * Removed 2 pallets from a pile in the train yard.
 * Added ramps for infected to walk from the awning into the 2 large windows after the warehouse without jumping.
 * Added a fence to indicate an invisible wall between trains on the right side tunnel.
