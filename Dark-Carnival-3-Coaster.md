@@ -1,3 +1,12 @@
+### Dark Carnival Maps
+1.
+2.
+3.
+4.
+5.
+
+<hr>
+
 ### Distance Points
 **Vanilla:** 600  
 **Zonemod 1.9.X:** 600  
