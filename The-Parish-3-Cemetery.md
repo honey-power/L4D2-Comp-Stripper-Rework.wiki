@@ -1,9 +1,9 @@
 ### The Parish Maps
-1.
-2.
-3.
-4.
-5.
+1. [Waterfront](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/The-Parish-1-Waterfront)
+2. [Park](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/The-Parish-2-Park)
+3. [Cemetery](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/The-Parish-3-Cemetery)
+4. [Quarter](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/The-Parish-4-Quarter)
+5. [Bridge](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/The-Parish-5-Bridge)
 
 <hr>
 
