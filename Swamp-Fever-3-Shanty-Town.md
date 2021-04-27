@@ -1,3 +1,12 @@
+### Swamp Fever Maps
+1.
+2.
+3.
+4.
+5.
+
+<hr>
+
 ### Distance Points
 **Vanilla:** 700 <br>
 **Zonemod 1.9.X:** 500 <br>
