@@ -1,7 +1,3 @@
-`> **Developer Note:**`
-
-`<img src="image" width="400">`
-
 ### Distance Points
 **Vanilla:** 600 <br>
 **Zonemod 1.9.X:** 400 <br>
@@ -81,13 +77,3 @@
 
 * Added an infected ladder to climb up to window in room after the ramp.
 * Added infected ladders to get on the end saferoom roof.
-
-### [Map Specific Changes]
-
-<hr>
-
-### Spit Block
-
-### Tank Spawn Fix
-
-Non-stripper changes, e.g. config changes, spit block, spawns, tank spawn warps/fixes
