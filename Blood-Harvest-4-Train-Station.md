@@ -57,7 +57,7 @@
 * Added a plank to allow survivors back up the one way drop before the warehouse.
 <img src="https://i.imgur.com/fnutrW5.jpeg" width="400">
 
-> **Developer Note:** This is no longer a one way drop, like it was intended in L4D1, allowing survivors the possibility to run back up to the first area for a tank fight.
+> **Developer Note:** This is no longer a one way drop, allowing survivors the possibility to run back up to the first area for a tank fight.
 * Added fences on the path behind the warehouse.
 * Added a truck by the fence on the path behind the warehouse.
 <img src="https://i.imgur.com/R7lLj5K.jpg" width="400">
