@@ -1,3 +1,12 @@
+### Hard Rain Maps
+1.
+2.
+3.
+4.
+5.
+
+<hr>
+
 > **Developer Note:** There are no longer any inconsistencies between changes made to the daytime maps and the return maps, no more magically appearing fences, or exploits blocked in one version but not the other.
 
 ### Distance Points
