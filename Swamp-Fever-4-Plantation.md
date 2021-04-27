@@ -1,9 +1,8 @@
 ### Swamp Fever Maps
-1.
-2.
-3.
-4.
-5.
+1. [Plank Country](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Swamp-Fever-1-Plank-Country)
+2. [Swamp](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Swamp-Fever-2-Swamp)
+3. [Shanty Town](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Swamp-Fever-3-Shanty-Town)
+4. [Plantation](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Swamp-Fever-4-Plantation)
 
 <hr>
 
