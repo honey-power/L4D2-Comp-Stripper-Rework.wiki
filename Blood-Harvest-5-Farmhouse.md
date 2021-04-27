@@ -1,7 +1,3 @@
-`> **Developer Note:**`
-
-`<img src="image" width="400">`
-
 ### Distance Points
 **Vanilla:** 800 <br>
 **Zonemod 1.9.X:** 800 <br>
@@ -106,14 +102,3 @@ Infected ladders to get on the farm house roof
 * Added infected ladders to climb on the ridge in the back corner by the escape gate.
 <img src="https://i.imgur.com/GzgeTpA.jpeg" width="400">
 <img src="https://i.imgur.com/nmLumgI.jpeg" width="400">
-
-
-### [Map Specific Changes]
-
-<hr>
-
-### Spit Block
-
-### Tank Spawn Fix
-
-Non-stripper changes, e.g. config changes, spit block, spawns, tank spawn warps/fixes
