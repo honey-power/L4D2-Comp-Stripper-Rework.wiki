@@ -47,6 +47,9 @@
 ### Stuck Spots
 
 ### Nuisance & Quality of Life Changes
+* Added stairs to the warehouse loading bay platform.
+<img src="https://i.imgur.com/b0DsOnG.jpeg" width="400">
+
 * Added clipping on the crashed train debris after exiting the final house.
 * Added clipping to stop players getting stuck under awning after exiting the final house.
 
@@ -89,8 +92,27 @@
 ### Triggers
 
 ### Ladders
+* Added infected ladders to get on the saferoom roof.
+* Added an infected ladder to get on warehouse roof from the front.
+* Added an infected ladder to get on warehouse roof from right corner.
+* Added an infected ladder to get on warehouse roof outside the forklift room.
+* Added infected ladders to climb up the warehouse loading bay platform.
+* Added a replacement survivor ladder for train car before the bridge.
+<img src="https://i.imgur.com/5qZtu4Y.jpeg" width="400">
 
-### [Map Specific Changes]
+* Added an infected ladder to get on the bridge from above the end saferoom.
+* Fixed an unusable infected ladder on the fence by the final house.
+
+### Warehouse Path Rework
+* Added barriers to block the warehouse entrances and exits.
+    * Survivors must go around the outside of the warehouse and press a button to open the barriers if they want to go inside the warehouse.
+    * The button can be found in the room with the forklift.
+    * The button will be highlighted if survivors stand in front of the normal entrance.
+    * Tanks can break the barriers.
+<img src="https://i.imgur.com/M2qtZyg.jpeg" width="400">
+<img src="https://i.imgur.com/i2aDgdq.jpg" width="400">
+<img src="https://i.imgur.com/h5ldSFR.jpeg" width="400">
+<img src="https://i.imgur.com/EyAWk8q.jpeg" width="400">
 
 <hr>
 
