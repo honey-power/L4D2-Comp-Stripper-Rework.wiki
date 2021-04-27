@@ -1,9 +1,7 @@
 ### The Passing Maps
-1.
-2.
-3.
-4.
-5.
+1. [Riverbank](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/The-Passing-1-Riverbank)
+2. [Underground](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/The-Passing-2-Underground)
+3. [Port](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/The-Passing-3-Port)
 
 <hr>
 
