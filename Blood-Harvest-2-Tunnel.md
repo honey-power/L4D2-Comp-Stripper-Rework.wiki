@@ -46,31 +46,66 @@
 * Blocked survivors from skipping the ladder by the end saferoom by jumping on the debris pile.
 
 ### Out of Bounds
+* Blocked players from going out of bounds in the far corner of the map by the gravel pile.
 
 ### Stuck Spots
+* Prevent a stuck spot on top of a crashed train in the tunnel by forcing players to crouch, replacing a TLS clip.
+* Blocked a stuck spot behind the train before the end saferoom.
 
 ### Nuisance & Quality of Life Changes
+* Removed 2 pallets from a pile in the train yard.
+* Added ramps for infected to walk from the awning into the 2 large windows after the warehouse without jumping.
+* Added a fence to indicate an invisible wall between trains on the right side tunnel.
+* Added clipping to stop players getting stuck on a ramp on the right side of the tunnel.
 
 ### Props
+* Added an awning outside the office windows at the warehouse entrance.
+<img src="https://i.imgur.com/sA4GIp1.jpeg" width="400">
+
+* Added a water tank by the exit door into the train yard.
+* Added concrete bags by the exit door into the train yard.
+* Added a train car behind the fence at the back of the train yard.
+* Added a crashed train car by the end saferoom.
+<img src="https://i.imgur.com/MCHs8ua.jpeg" width="400">
 
 ### Ladder Attack Nerf
 
 ### Map Sounds
+* Event alarm fades out after a few seconds.
 
 ### Particles and Visual Effects
 
 ### Clips
+* Removed TLS clips:
+    * Clip above roof in outside section.
+    * Clip on crashed train in tunnel (replaced with crouch trigger).
 
 ### Triggers
 
 ### Ladders
+* Added an infected ladder at office exit to mirror ladder on the other walkway.
+* Added an infected ladder to climb onto the walkway from the train in the warehouse.
+* Added an infected ladder to climb on other side of vent in warehouse.
+* Added an infected ladder to climb on lone warehouse shelf on the left.
+* Added infected ladders to climb over a warehouse shelf near the forklift.
+* Added an infected ladder to climb up to the walkway above the forklift in the warehouse.
+* Added infected ladders to climb up girders in the boiler room.
+<img src="https://i.imgur.com/dmteq9v.jpeg" width="400">
+<img src="https://i.imgur.com/bv19VI6.jpeg" width="400">
 
-### [Map Specific Changes]
+* Added infected ladders to climb up to the first set of windows at the train yard.
+<img src="https://i.imgur.com/xhlb3EF.jpg" width="400">
 
-<hr>
+* Added infected ladders to get over the fence at the back of the train yard.
+* Added an infected ladder to climb onto awning outside train yard.
+<img src="https://i.imgur.com/EE0AOFt.jpg" width="400">
 
-### Spit Block
+* Added a survivor ladder to climb on train in the right-side tunnel entrance from the front.
+<img src="https://i.imgur.com/jgWKjwt.jpeg" width="400">
 
-### Tank Spawn Fix
+* Added an infected ladder to climb on other side of train car in the tunnel entrance.
+<img src="https://i.imgur.com/wJTNFcm.jpg" width="400">
 
-Non-stripper changes, e.g. config changes, spit block, spawns, tank spawn warps/fixes
+* Added infected ladders to get onto the large pipe running along the tunnel.
+* Added an infected ladder to climb into the broken roof section in the right-side tunnel.
+<img src="https://i.imgur.com/zRvPoSX.jpeg" width="400">
