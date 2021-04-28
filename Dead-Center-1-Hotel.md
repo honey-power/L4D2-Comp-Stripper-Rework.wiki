@@ -15,6 +15,7 @@
 **Vanilla:** 0% - 60% <br>
 **Zonemod 1.9.X:** 28% - 82% <br>
 **Rework:** 0% - 24% / 38% - 79% <br>
+<img src="https://i.imgur.com/ECp06ef.jpg" width="400"><br>
 <img src="https://i.imgur.com/3d5QK5p.jpg" width="400"> <img src="https://i.imgur.com/RTCSl8H.jpg" width="400">
 * Ban range starts from the start of the map, end ends after the first 2 sets of rooms. It continues at the first outside section, and ends after taking a few steps out of the elevator.
 
@@ -38,7 +39,7 @@
 ### Map Items
 * Added a single pickup magnum on the cleaning cart just outside the saferoom.
 * Added a single pickup Pump Shotgun and Unsilenced SMG on the cleaning cart on the corner of the first hallway.
-<img src="https://i.imgur.com/Fr3UOKU.jpeg" width="400">
+<img src="https://i.imgur.com/YGMc7Th.jpg" width="400">
 
 > **Developer Note:** This is to make the beginning section of this map more balanced and enjoyable. The guns will encouraging players to leave the saferoom for the early tank, forcing them to let infected spawn in the saferoom in exchange for everyone having a gun.
 * The melee weapon in the map room is now guaranteed to spawn.
