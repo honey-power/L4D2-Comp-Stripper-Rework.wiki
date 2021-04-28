@@ -16,8 +16,7 @@
 **Zonemod 1.9.X:** 28% - 82% <br>
 **Rework:** 0% - 24% / 38% - 79% <br>
 <img src="https://i.imgur.com/3d5QK5p.jpg" width="400"> <img src="https://i.imgur.com/RTCSl8H.jpg" width="400">
-* Ban range starts by first outside section, and ends after taking a few steps out of the elevator.
-> **Developer Note:** This should help add a bit of variety to the tank spawns on this map.
+* Ban range starts from the start of the map, end ends after the first 2 sets of rooms. It continues at the first outside section, and ends after taking a few steps out of the elevator.
 
 ### Event Horde Limit
 **Vanilla:** N/A <br>
