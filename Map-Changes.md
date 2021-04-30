@@ -45,6 +45,8 @@
 3. [Port](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/The-Sacrifice-3-Port)
 ### No Mercy
 ### Crash Course
+1. [Alleys](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Crash-Course-1-Alleys)
+2. [Truck Depot](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Crash-Course-2-Truck-Depot)
 ### Death Toll
 ### Dead Air
 ### Blood Harvest
@@ -55,5 +57,7 @@
 5. [Farmhouse](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Blood-Harvest-5-Farmhouse)
 ### Cold Stream
 ### The Last Stand
+1. [Junkyard](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/The-Last-Stand-1-Junkyard)
+2. [Lighthouse](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/The-Last-Stand-2-Lighthouse)
 
 ## Custom Campaigns
