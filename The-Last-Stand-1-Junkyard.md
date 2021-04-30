@@ -26,6 +26,8 @@
 <hr>
 
 ### Director & Event Modification
+* Reduced the difficulty of the junkyard event:
+    * Reduced the size of hordes that spawn when starting the generators.
 
 ### Saferoom Items
 
