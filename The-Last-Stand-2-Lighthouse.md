@@ -27,6 +27,10 @@
 
 ### Director & Event Modification
 * Reduced the difficulty and length of the finale.
+    * Only the second event tank will spawn, the first event tank is skipped.
+    * Survivors now only need 6 gas cans to complete the scavenge stage.
+        * The original 8 cans will still spawn, allowing survivors to choose which cans they want to risk getting.
+    * Reduced the maximum amount of horde and time between waves during the scavenge section.
 
 ### Saferoom Items
 
