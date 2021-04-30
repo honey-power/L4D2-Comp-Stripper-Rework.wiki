@@ -26,6 +26,11 @@
 <hr>
 
 ### Director & Event Modification
+* Reduced the difficulty and length of the finale.
+    * Only the second event tank will spawn.
+    * Each horde wave is now only 1 panic event.
+    * Reduced the delay between stages.
+    * Survivors no longer have to restart the generator, it will restart by itself.
 
 ### Saferoom Items
 
