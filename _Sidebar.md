@@ -49,5 +49,8 @@
 3. [Bridge](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Blood-Harvest-3-Bridge)
 4. [Train Station](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Blood-Harvest-4-Train-Station)
 5. [Farmhouse](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Blood-Harvest-5-Farmhouse)
+### The Last Stand
+1. [Junkyard](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/The-Last-Stand-1-Junkyard)
+2. [Lighthouse](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/The-Last-Stand-2-Lighthouse)
 
 ### [Custom Campaigns](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Map-Changes#custom-campaigns)
