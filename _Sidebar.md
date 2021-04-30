@@ -40,6 +40,9 @@
 1. [Docks](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/The-Sacrifice-1-Docks)
 2. [Barge](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/The-Sacrifice-2-Barge)
 3. [Port](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/The-Sacrifice-3-Port)
+### Crash Course
+1. [Alleys](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Crash-Course-1-Alleys)
+2. [Truck Depot](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Crash-Course-2-Truck-Depot)
 ### Blood Harvest
 1. [Woods](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Blood-Harvest-1-Woods)
 2. [Tunnel](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Blood-Harvest-2-Tunnel)
