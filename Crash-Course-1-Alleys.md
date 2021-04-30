@@ -26,6 +26,8 @@
 <hr>
 
 ### Director & Event Modification
+* Reduced the difficulty and length of the howitzer event.
+    * Reduced number of panic hordes to 1, from 2 panic hordes.
 
 ### Saferoom Items
 
