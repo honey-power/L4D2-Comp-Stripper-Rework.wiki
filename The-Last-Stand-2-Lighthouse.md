@@ -26,6 +26,7 @@
 <hr>
 
 ### Director & Event Modification
+* Reduced the difficulty and length of the finale.
 
 ### Saferoom Items
 
