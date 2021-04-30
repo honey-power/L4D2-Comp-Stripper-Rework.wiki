@@ -26,7 +26,7 @@
 <hr>
 
 ### Director & Event Modification
-* Reduced the difficulty and length of the finale.
+* Reduced the difficulty and length of the finale:
     * Only the second event tank will spawn.
     * Each horde stage is now only 1 panic event horde, instead of 2 panic event hordes.
     * Reduced the delay between stages.
