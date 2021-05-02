@@ -9,19 +9,19 @@
 <hr>
 
 ### Distance Points
-**Vanilla:** <br>
-**Zonemod 1.9.X:** <br>
-**Rework:** <br>
+**Vanilla:** 800 <br>
+**Zonemod 1.9.X:** 800 <br>
+**Rework:** 800 <br>
 
 ### Tank Ban Range
-**Vanilla:** <br>
-**Zonemod 1.9.X:** <br>
-**Rework:** <br>
+**Vanilla:** N/A <br>
+**Zonemod 1.9.X:** N/A <br>
+**Rework:** N/A <br>
 
 ### Event Horde Limit
-**Vanilla:** <br>
-**Zonemod 1.9.X:** <br>
-**Rework:** <br>
+**Vanilla:** N/A <br>
+**Zonemod 1.9.X:** N/A <br>
+**Rework:** N/A <br>
 
 <hr>
 
@@ -34,6 +34,10 @@
 ### Map Items
 
 ### Ammo Piles
+* Added an ammo pile by the police car outside the saferoom.
+<img src="https://i.imgur.com/6nAjUf9.jpeg" width="400">
+
+* Added an ammo pile in the open shipping container after the car shop, before the junkyard.
 
 ### Hittables
 
@@ -56,15 +60,6 @@
 ### Clips
 
 ### Triggers
+* Reduced the damage of the fire by the crashed plane to 2 per tick, from 5 per tick.
 
 ### Ladders
-
-### [Map Specific Changes]
-
-<hr>
-
-### Spit Block
-
-### Tank Spawn Fix
-
-Non-stripper changes, e.g. config changes, spit block, spawns, tank spawn warps/fixes
