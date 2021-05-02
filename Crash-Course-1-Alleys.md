@@ -19,9 +19,9 @@
 **Rework:** N/A <br>
 
 ### Event Horde Limit
-**Vanilla:** 2 panic events <br>
-**Zonemod 1.9.X:** 2 panic events <br>
-**Rework:** 1 panic event <br>
+**Vanilla:** 2 panic event hordes <br>
+**Zonemod 1.9.X:** 2 panic event hordes <br>
+**Rework:** 1 panic event horde <br>
 
 <hr>
 
