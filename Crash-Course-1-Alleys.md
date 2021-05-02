@@ -9,47 +9,59 @@
 <hr>
 
 ### Distance Points
-**Vanilla:** <br>
-**Zonemod 1.9.X:** <br>
-**Rework:** <br>
+**Vanilla:** 500 <br>
+**Zonemod 1.9.X:** 500 <br>
+**Rework:** 500 <br>
 
 ### Tank Ban Range
-**Vanilla:** <br>
-**Zonemod 1.9.X:** <br>
-**Rework:** <br>
+**Vanilla:** N/A <br>
+**Zonemod 1.9.X:** N/A <br>
+**Rework:** N/A <br>
 
 ### Event Horde Limit
-**Vanilla:** <br>
-**Zonemod 1.9.X:** <br>
-**Rework:** <br>
+**Vanilla:** 2 panic events <br>
+**Zonemod 1.9.X:** 2 panic events <br>
+**Rework:** 1 panic event <br>
 
 <hr>
 
 ### Director & Event Modification
 * Reduced the difficulty and length of the howitzer event:
     * Reduced number of panic event hordes to 1, instead of 2 panic event hordes.
+* Fixed the howitzer explosion not launching the cars by the barrier.
 
 ### Saferoom Items
 
 ### Map Items
+* Increased melee weapon spawn density.
+* Made a shotgun and SMG always spawn outside the quarantined office building.
+* Made the melee weapon on the table in the quarantined office building always spawn.
+* Made a shotgun and SMG always spawn by the howitzer.
+* Added a melee weapon on the truck by the howitzer.
+* Removed pill spawns in the warehouse by the end saferoom.
 
 ### Ammo Piles
+* Added an ammo pile in the first warehouse.
+* Made the ammo pile by the humvee always spawn.
 
 ### Hittables
 
 ### Exploits Blocked
+* Blocked survivors from jumping on a roof outside the end saferoom.
 
 ### Out of Bounds
 
 ### Stuck Spots
 
 ### Nuisance & Quality of Life Changes
+* Made the breakable walls by the howitzer event breakable in 1 infected scratch.
 
 ### Props
 
 ### Ladder Attack Nerf
 
 ### Map Sounds
+* Reduced the volume of the howitzer explosion.
 
 ### Particles and Visual Effects
 
@@ -58,13 +70,5 @@
 ### Triggers
 
 ### Ladders
-
-### [Map Specific Changes]
-
-<hr>
-
-### Spit Block
-
-### Tank Spawn Fix
-
-Non-stripper changes, e.g. config changes, spit block, spawns, tank spawn warps/fixes
+* Added an infected ladder to get on the roof above the end saferoom.
+<img src="https://i.imgur.com/ooby1Xl.jpg" width="400">
