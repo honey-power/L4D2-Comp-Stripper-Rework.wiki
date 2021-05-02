@@ -1,7 +1,3 @@
-`> **Developer Note:**`
-
-`<img src="image" width="400">`
-
 ### The Last Stand Maps
 1. [Junkyard](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/The-Last-Stand-1-Junkyard)
 2. [Lighthouse](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/The-Last-Stand-2-Lighthouse)
