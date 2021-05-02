@@ -1,7 +1,3 @@
-`> **Developer Note:**`
-
-`<img src="image" width="400">`
-
 ### Crash Course Maps
 1. [Alleys](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Crash-Course-1-Alleys)
 2. [Truck Depot](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Crash-Course-2-Truck-Depot)
