@@ -9,19 +9,19 @@
 <hr>
 
 ### Distance Points
-**Vanilla:** <br>
-**Zonemod 1.9.X:** <br>
-**Rework:** <br>
+**Vanilla:** 1000 <br>
+**Zonemod 1.9.X:** 1000 <br>
+**Rework:** 1000 <br>
 
 ### Tank Ban Range
-**Vanilla:** <br>
-**Zonemod 1.9.X:** <br>
-**Rework:** <br>
+**Vanilla:** N/A <br>
+**Zonemod 1.9.X:** 0% - 40% <br>
+**Rework:** 0% - 34% <br>
 
 ### Event Horde Limit
-**Vanilla:** <br>
-**Zonemod 1.9.X:** <br>
-**Rework:** <br>
+**Vanilla:** N/A <br>
+**Zonemod 1.9.X:** N/A <br>
+**Rework:** N/A <br>
 
 <hr>
 
@@ -35,8 +35,10 @@
 ### Saferoom Items
 
 ### Map Items
+* Made the gun in the back of the pickup truck by the one way drop spawn in versus.
 
 ### Ammo Piles
+* Added an ammo pile in the back of the pickup truck by the one way drop.
 
 ### Hittables
 
@@ -61,13 +63,3 @@
 ### Triggers
 
 ### Ladders
-
-### [Map Specific Changes]
-
-<hr>
-
-### Spit Block
-
-### Tank Spawn Fix
-
-Non-stripper changes, e.g. config changes, spit block, spawns, tank spawn warps/fixes
