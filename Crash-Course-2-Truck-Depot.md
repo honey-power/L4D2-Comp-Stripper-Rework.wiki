@@ -1,7 +1,3 @@
-`> **Developer Note:**`
-
-`<img src="image" width="400">`
-
 ### Crash Course Maps
 1. [Alleys](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Crash-Course-1-Alleys)
 2. [Truck Depot](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Crash-Course-2-Truck-Depot)
@@ -9,19 +5,19 @@
 <hr>
 
 ### Distance Points
-**Vanilla:** <br>
-**Zonemod 1.9.X:** <br>
-**Rework:** <br>
+**Vanilla:** 600 <br>
+**Zonemod 1.9.X:** 800 <br>
+**Rework:** 800 <br>
 
 ### Tank Ban Range
-**Vanilla:** <br>
-**Zonemod 1.9.X:** <br>
-**Rework:** <br>
+**Vanilla:** N/A <br>
+**Zonemod 1.9.X:** N/A <br>
+**Rework:** N/A <br>
 
 ### Event Horde Limit
-**Vanilla:** <br>
-**Zonemod 1.9.X:** <br>
-**Rework:** <br>
+**Vanilla:** N/A <br>
+**Zonemod 1.9.X:** N/A <br>
+**Rework:** N/A <br>
 
 <hr>
 
@@ -30,29 +26,40 @@
     * Only the second event tank will spawn, the first event tank is skipped.
     * Each horde stage is now only 1 panic event horde, instead of 2 panic event hordes.
     * Reduced the delay between stages.
-    * Survivors no longer have to restart the generator, it will restart by itself.
+    * Survivors no longer have to restart the generator, it will restart by itself as the finale ends.
 
 ### Saferoom Items
 
 ### Map Items
+* Increased melee weapon spawn density.
+* Added a melee weapon in the warehouse opposite the saferoom.
+* Added a melee weapon in the back of the army truck before the alarm car.
+* Made the guns by the humvee near the alarm car always spawn.
+* Made the guns in the corner by the army truck and bus always spawn.
+* Added a potential melee spawn in the warehouse on the left before the shipping yard.
+* Made the gun by the shipping container area ammo pile always spawn.
 
 ### Ammo Piles
+* Made the ammo pile in the shipping container area always spawn.
 
 ### Hittables
 
 ### Exploits Blocked
+* Blocked survivors from climbing on the generator poles in the finale area.
 
 ### Out of Bounds
 
 ### Stuck Spots
 
 ### Nuisance & Quality of Life Changes
+* Added clipping to help players get into the escape vehicle without jumping.
 
 ### Props
 
 ### Ladder Attack Nerf
 
 ### Map Sounds
+* Truck lowering sound fades out after a few seconds.
 
 ### Particles and Visual Effects
 
@@ -61,13 +68,4 @@
 ### Triggers
 
 ### Ladders
-
-### [Map Specific Changes]
-
-<hr>
-
-### Spit Block
-
-### Tank Spawn Fix
-
-Non-stripper changes, e.g. config changes, spit block, spawns, tank spawn warps/fixes
+* Added an infected ladder to prevent a perma-stuck spot behind a fence near the saferoom.
