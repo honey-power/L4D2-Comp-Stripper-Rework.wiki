@@ -69,3 +69,6 @@
 
 ### Ladders
 * Added an infected ladder to prevent a perma-stuck spot behind a fence near the saferoom.
+* Added an infected ladder to climb on the upper roof by the alarm car, above the shipping yard warehouse to access the skylight.
+* Added an infected ladder to climb up warehouse shelves in the shipping yard area.
+* Added an infected ladder to climb up a truck by the fire barrel.
