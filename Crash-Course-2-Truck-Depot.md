@@ -27,6 +27,7 @@
     * Each horde stage is now only 1 panic event horde, instead of 2 panic event hordes.
     * Reduced the delay between stages.
     * Survivors no longer have to restart the generator, it will restart by itself as the finale ends.
+* Made the generator to start the finale glow to help unfamiliar players.
 
 ### Saferoom Items
 
