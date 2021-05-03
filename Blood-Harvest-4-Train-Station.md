@@ -33,6 +33,7 @@
 ### Saferoom Items
 
 ### Map Items
+* Removed an unreachable pill spawn on the warehouse rafters.
 * Made both T1 guns always spawn in warehouse.
 * Made both T1 guns always spawn in the raised house.
 
