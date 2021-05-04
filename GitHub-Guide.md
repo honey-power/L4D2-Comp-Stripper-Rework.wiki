@@ -15,8 +15,8 @@ Or the official Git documentation:
 
 
 Git can be used in a few different ways:
-* **[Git Command Line tool](https://git-scm.com/)** - This is the "preferred" way of using Git but also the most complicated, and it is completely optional
-* **[Git GUI tools](https://desktop.github.com/)** - Git with an interface, very useful for beginners or anyone that does not want / need to use a command line. There are other clients available but GitHub's own desktop application is linked here
+* **[Git GUI Client](https://desktop.github.com/)** - Git with an interface, very useful for beginners or anyone that does not want / need to use a command line. There are other clients available but GitHub's own desktop application is linked here
+* **[Git Command Line](https://git-scm.com/)** - For those that prefer to use a command line
 * **GitHub web interface** - The GitHub website can be used to do most functions you will need, especially for this rework. The main downsides are no locally stored files and limited functionality
 
 Currently this guide will focus on the command line and the web interface, however the way Git works and the process that is followed always remains the same.
