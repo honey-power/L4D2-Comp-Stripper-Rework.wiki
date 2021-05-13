@@ -72,7 +72,7 @@
 * Added a train car blocking the fastest route under the raised house.
 <img src="https://i.imgur.com/tuKOweN.jpeg" width="400">
 
-* Added crates to jump on the train before the bridge instead of the unusable ladder.
+* Added crates to jump on the train before the bridge instead of the hard to use ladder.
 <img src="https://i.imgur.com/aTVhbH0.jpg" width="400">
 
 * Added a train ore car to block the bridge entrance with a plank to cross onto it from the other train.
