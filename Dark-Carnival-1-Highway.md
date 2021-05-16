@@ -78,6 +78,11 @@
 * Added a crashed humvee by the billboard in the saferoom.
 <img src="https://i.imgur.com/5pGGNek.jpeg" width="400">
 
+* Added a plank to the Whispering Oaks sign by the saferoom.
+
+* Added a van after the Whispering Oaks sign by the saferoom.
+<img src="https://i.imgur.com/PVqnBd6.jpg" width="400">
+
 * Added 2 trees in the corner by the saferoom, after the billboard.
 <img src="https://i.imgur.com/oqGjvz0.jpeg" width="400">
 
