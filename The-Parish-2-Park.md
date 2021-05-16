@@ -157,6 +157,8 @@
 * Added an infected ladder to prevent a perma-stuck spot behind fence near the saferoom.
 * Added an infected ladder to get on the roof above the police car from behind the fence.
 * Added an infected ladder to get over the concrete barricade outside the saferoom.
+<img src="https://i.imgur.com/makoOu3.jpeg" width="400">
+
 * Added an infected ladder on a tree by the gazebo to get on the roof.
 <img src="https://i.imgur.com/PuJ8fkQ.jpg" width="400">
 
