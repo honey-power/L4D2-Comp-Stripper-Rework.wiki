@@ -33,6 +33,7 @@
 * Added an uzi spawn to the Kiddyland kitchen.
 
 ### Ammo Piles
+* Added an ammo pile before the Kiddyland ramp.
 * Added an ammo pile after the one way drop by the event.
 
 ### Hittables
@@ -183,13 +184,11 @@
 * Opened up a new area between the warehouse exit and Kiddyland as a potential area to fight tanks and look for items.
 <img src="https://i.imgur.com/se5OP5U.jpeg" width="400">
 
-* Added a sign to one of the game buildings for spawns.
 * Added an additional vent to the rides building roof.
 * Added a pistol / magnum spawn to the table near the entrance.
 <img src="https://i.imgur.com/Nie41ED.jpg" width="400">
 
 * Added a potential pill spawn to one of the game buildings.
-
 
 > **Fun Fact:** This area was intented to be part of the scavenge map on Fairgrounds, but many of the maps for the other gamemodes on Dark Carnival were not finished before L4D2's release.
 
