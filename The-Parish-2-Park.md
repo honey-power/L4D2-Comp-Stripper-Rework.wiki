@@ -29,7 +29,10 @@
 
 ### Director & Event Modification
 * Removed the script that prevents horde from spawning while survivors are in the CEDA trailer.
-* Event horde will now always stop during tank, resuming once the tank is killed.
+* Bus Station Event:
+    * The horde will stop if survivors do not progress, and will resume permanently if the survivors progress far enough (vanilla behaviour).
+    * When the horde resumes due to progression, it will spawn 8 common every 20 seconds, instead of the full amount the event normally spawns.
+    * Chat prints have been added to inform players of these states.
 * Limited maximum queued horde during event to stop excessive amounts of horde spawning after the event is stopped.
 
 ### Saferoom Items
