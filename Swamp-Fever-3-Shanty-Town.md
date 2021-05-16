@@ -39,8 +39,8 @@
 <img src="https://i.imgur.com/EJ15qzh.jpeg" width="400">
 
 ### Hittables
-* Moved the car by the trailer near the cows to the walkway / bridge by the fire barrels.
-<img src="https://i.imgur.com/FLPIERZ.jpg" width="400">
+* Moved the car by the trailer near the cows to the area by second fire barrel.
+<img src="https://i.imgur.com/YgqYqxN.jpg" width="400">
 
 * Added a hittable dumpster behind the orange fence and sunken trailers near the boardwalk.
 <img src="https://i.imgur.com/O2U4NC7.jpeg" width="400">
