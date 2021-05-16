@@ -159,6 +159,8 @@
 * Added infected ladders to prevent infected being stuck out of bounds around the Peanut Gallery area.
 * Added infected ladders to the various shelves in the warehouse.
 > **Developer Note:** Since there are no longer any jesus spots in the warehouse, the shelves have been opened up to allow for another potential area to fight the tank. With the addition of these ladders, the infected will have a much easier time reaching the survivors here.
+* Added infected ladders to climb up the sides of the kiddyland ramp.
+* Added an infected ladder to climb into the monorail platform area from the tents at the bottom of the ramp.
 * Added an infected ladder to climb on the slanted room in Kiddyland.
 * Added infected ladders to the opposite sides of the Kiddyland telephone poles.
 * Added an infected ladder to climb on the group of tents before the alley in Kiddyland.
