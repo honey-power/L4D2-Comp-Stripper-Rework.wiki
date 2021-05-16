@@ -118,6 +118,13 @@
 <img src="https://i.imgur.com/fMenDfm.jpeg" width="400">
 <img src="https://i.imgur.com/FDylxw6.jpeg" width="400">
 
+* Added an infected ladder to get up the dock by the house on the left after the ferry.
+* Added an infected ladder to get on the house on the left after the ferry.
+<img src="https://i.imgur.com/AmFrv67.jpeg" width="400">
+
+* Added an infected ladder to get on the raised up house after the ferry.
+<img src="https://i.imgur.com/Td1Opqn.jpg" width="400">
+
 * Added an infected ladder to get over the fence in the far left area after the ferry.
 <img src="https://i.imgur.com/x4GqON1.jpg" width="400">
 
