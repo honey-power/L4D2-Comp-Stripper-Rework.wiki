@@ -103,12 +103,18 @@
 <img src="https://i.imgur.com/h8aza11.jpg" width="400">
 
 * Added a tree in the back of the open area before the steep hill.
+* Added a bus at the top of the hill before the end saferoom.
+<img src="https://i.imgur.com/cmnlp4E.jpg" width="400">
+
 * Added a parking lot light on the left by the end saferoom.
 * Added a bus by the end saferoom.
 * Extended a concrete barrier by the end saferoom for spawns.
 <img src="https://i.imgur.com/NxnNbkb.jpeg" width="400">
 
-* Added some fence covers around the end saferoom.
+* Added some fence covers around the end saferoom area.
+
+* Added concrete blocks and ramps to the end saferoom roof
+<img src="https://i.imgur.com/mEPR6PA.jpg" width="400">
 
 ### Ladder Attack Nerf
 
