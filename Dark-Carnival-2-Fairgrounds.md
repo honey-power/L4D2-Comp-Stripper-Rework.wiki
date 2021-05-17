@@ -122,7 +122,7 @@
 > **Developer Note:** This will help with LOSing tanks after the one way drop, but also open up some potential spawn options.
 * Added a hedge by the stairs leading to the end saferoom.
 * Added an open tent with some concert equipment by the end saferoom.
-<img src="https://i.imgur.com/JJ6jAdu.jpeg" width="400">
+<img src="https://i.imgur.com/H73h4xI.jpg" width="400">
 
 * Added some porta potties by the end saferoom.
 * Added a vending machine by the end saferoom.
