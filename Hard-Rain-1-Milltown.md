@@ -101,7 +101,7 @@
 * Extended the white fence by the blue SUV.
 * Added a pickup truck by the sugarmill saferoom.
 * Added some boxes in the boat garage by the sugarmill saferoom.
-<img src="https://i.imgur.com/mYbU8e5.jpeg" width="400">
+<img src="https://i.imgur.com/QSJYJwF.jpg" width="400">
 
 ### Ladder Attack Nerf
 
