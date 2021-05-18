@@ -152,6 +152,7 @@
 <img src="https://i.imgur.com/9TckLdh.jpg" width="400">
 <img src="https://i.imgur.com/4NTlGDt.jpeg" width="400">
 <img src="https://i.imgur.com/FfnXiaH.jpg" width="400">
+
 * Blocked the alleyway entrance next to the Red Flight bar to prevent survivors from skipping the interior entirely.
 <img src="https://i.imgur.com/AFLLyqP.jpeg" width="400">
 
