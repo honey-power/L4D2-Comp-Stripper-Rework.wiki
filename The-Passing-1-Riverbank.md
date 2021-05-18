@@ -70,6 +70,7 @@
 
 ### Nuisance & Quality of Life Changes
 * Clipped the pavement at the back of the saferoom to stop players from getting stuck.
+* Clipped the store entrances to stop players from getting stuck on the steps.
 * Added missing glass to vehicles.
 * Disabled the radio button in the wedding area to prevent trolling.
 
