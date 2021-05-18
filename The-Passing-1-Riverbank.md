@@ -28,7 +28,10 @@
 
 ### Map Items
 * Added a pistol spawn on the counter in the bar.
-* Added a random T1 weapon in the back of the pickup truck at the ramp by the apartments.
+* Added a random T1 weapon in the back of the pickup truck at the ramp before the apartments.
+* Allowed weapon spawns in the apartments to spawn in versus.
+<img src="https://i.imgur.com/lTR8Tjn.jpeg" width="400">
+<img src="https://i.imgur.com/4nWepa3.jpg" width="400">
 
 ### Ammo Piles
 * Added an ammo pile by the stairs in the apartments.
