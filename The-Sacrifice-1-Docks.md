@@ -45,6 +45,7 @@
 ### Stuck Spots
 
 ### Nuisance & Quality of Life Changes
+* Clipped the fence leaning on cooling tank in the saferoom to stop players from getting stuck.
 
 ### Props
 
