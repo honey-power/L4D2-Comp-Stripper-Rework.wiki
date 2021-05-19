@@ -27,6 +27,7 @@
     * Survivors now only need 6 gas cans to complete the scavenge stage.
         * The original 8 cans will still spawn, allowing survivors to choose which cans they want to risk getting.
     * Reduced the maximum amount of horde and time between waves during the scavenge section.
+> **Developer Note:** Due to limitations with modifying finale scripts, this applies to all configs
 
 ### Saferoom Items
 
