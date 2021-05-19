@@ -28,6 +28,7 @@
     * The tank spawns near the saferoom.
     * The finale is frozen during this tank, but _**pouring 1 can**_ or _**picking up 2 cans**_ will cause the finale to start.
 * Removed randomness from panic wave horde sizes, it will now always spawn 20 common instead of a random number which would differ between teams.
+> **Developer Note:** Due to limitations with modifying finale scripts, this applies to all configs.
 
 ### Saferoom Items
 
