@@ -87,6 +87,9 @@
 * Added a tree behind the fence near the start.
 <img src="https://i.imgur.com/tbd9oFg.jpeg" width="400">
 
+* Added a tree near the hittable car by the bus drop.
+<img src="https://i.imgur.com/YITEAif.jpg" width="400">
+
 * Added a chimney on the roof to the left of the trailer drop for spawns and to access a higher section of roof.
 <img src="https://i.imgur.com/rPFlWdp.jpg" width="400">
 
@@ -101,6 +104,9 @@
 
 * Added a fence cover at the end of the street after the trailer drop.
 <img src="https://i.imgur.com/5wUieyU.jpeg" width="400">
+
+* Added a van at the back of the sewer drop street.
+<img src="https://i.imgur.com/qC5MC7y.jpg" width="400">
 
 * Added a leaning manhole cover at the sewer drop.
 <img src="https://i.imgur.com/bzkxuHV.jpg" width="400">
