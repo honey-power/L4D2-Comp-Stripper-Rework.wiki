@@ -88,6 +88,9 @@
 * Removed all damage triggers from the bombing events.
 
 ### Ladders
+* Added an infected ladder to climb up to the one way drop balcony from the van.
+<img src="https://i.imgur.com/StEC9mk.jpg" width="400">
+
 * Added an infected ladder to climb up to the event drop balcony on the side where survivors usually drop.
 <img src="https://i.imgur.com/khgkbnt.jpg" width="400">
 
