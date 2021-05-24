@@ -47,7 +47,8 @@
 * The pill cabinet on the lower event route has been moved to the hallway on the other side of the wall from the room it was in.
 
 ### Ammo Piles
-* Added an ammo pile on the boxes after the stairs on the event path
+* Added an ammo pile by the gun spawn after the 2nd set of escalators.
+* Added an ammo pile on the boxes after the stairs on the event path.
 * Ammo is now available in the Just For Kidz store at the event (was removed in previous configs).
 
 ### Hittables
@@ -62,6 +63,9 @@
 ### Stuck Spots
 
 ### Nuisance & Quality of Life Changes
+* Added a platform to allow infected to reach the top floor using a ladder by the main event escalator.
+* Removed some glass panels around the event to help the infected.
+* Removed some glass panels around the end saferoom to help the infected.
 * Removed a glass panel that was inside another glass panel.
 > **Fun Fact:** This appears to be left over/cut content from when the map had a different, more dark aesthetic.
 
