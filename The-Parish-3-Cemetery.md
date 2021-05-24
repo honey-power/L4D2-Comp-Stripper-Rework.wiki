@@ -149,6 +149,9 @@
 * Added an infected ladder to get back over a fence in the open area near the start.
 <img src="https://i.imgur.com/phERTnN.jpg" width="400">
 
+* Added an infected ladder to get on the house behind the trailer.
+<img src="https://i.imgur.com/0qB6D7A.jpg" width="400">
+
 * Added infected ladders to get over the fences around the sewer drop.
 <img src="https://i.imgur.com/Vy8GlPT.jpg" width="400">
 <img src="https://i.imgur.com/nv4Tbza.jpeg" width="400">
