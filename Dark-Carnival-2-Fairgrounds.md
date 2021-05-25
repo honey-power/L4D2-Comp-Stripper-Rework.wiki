@@ -87,6 +87,8 @@
 * Added wrong way signs where an invisible wall cuts through the map at the back of Kiddyland.
 * Added clipping to the bottom of the slide to prevent extreme ice-like movement.
 * Allowed infected ghosts to pass through the breakable walls by the one way drop.
+* Prevented players from activating the shooting gallery to troll.
+* Allowed players to take the gnome without completing the shooting gallery.
 
 ### Props
 * Added a sign on the closed game building by the Peanut Gallery.
