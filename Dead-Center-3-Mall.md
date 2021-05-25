@@ -63,7 +63,7 @@
 ### Stuck Spots
 
 ### Nuisance & Quality of Life Changes
-* Added a platform to allow infected to reach the top floor using a ladder by the main event escalator.
+* Added a platform to allow infected to reach the top floor from a ladder by the main event escalator.
 * Removed some glass panels around the event to help the infected.
 * Removed some glass panels around the end saferoom to help the infected.
 * Removed a glass panel that was inside another glass panel.
