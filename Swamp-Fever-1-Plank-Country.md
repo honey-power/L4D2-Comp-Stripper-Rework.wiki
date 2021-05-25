@@ -68,6 +68,7 @@
 * Blocked LOS under _**40**_ floating trees.
 * Disabled the jukebox to prevent trolling.
 * Removed floating / fallen over oil barrels.
+* Added a bridge to the ferry while survivors are crossing the river for ghost infected that spawn on the survivors.
 * Clipped between 2 trees by the ferry exit to allow players to pass between them without jumping.
 <img src="https://i.imgur.com/CJZQQVN.jpeg" width="400">
 
