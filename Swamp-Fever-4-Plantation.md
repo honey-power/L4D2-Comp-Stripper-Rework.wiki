@@ -48,7 +48,7 @@
 
 ### Hittables
 * Added a haybale inside the large building on the left after saferoom.
-<img src="https://i.imgur.com/8iiOwbS.jpeg" width="400">
+<img src="https://i.imgur.com/BTmKL8r.jpeg" width="400">
 
 ### Exploits Blocked
 * Blocked survivors from standing on the saferoom roof.
