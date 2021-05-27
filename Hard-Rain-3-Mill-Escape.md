@@ -84,6 +84,7 @@
 * Added clipping on the platform by the elevator so that players don't need to jump to get on it in certain places.
 * Added plywood behind a TLS infected ladder on the gas station roof for visibility.
 * Added missing windows to pickup truck by the gas station.
+* Added some preventative measures to fix rare cases of tanks spawning under the map before the elevator.
 
 ### Props
 * Added a generator and additional porta potty to the construction site.
