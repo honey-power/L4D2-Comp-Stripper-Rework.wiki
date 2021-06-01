@@ -29,6 +29,7 @@
 
 ### Map Items
 * Made weapon spawns in the house at the end of the boardwalk always be a shotgun and SMG.
+* Made the gun by the lantern before the event always spawn and adjusted positioning.
 * Made weapon spawns in the shack after the event always be a shotgun and SMG.
 
 ### Ammo Piles
