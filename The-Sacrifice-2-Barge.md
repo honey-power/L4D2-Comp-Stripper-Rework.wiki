@@ -34,6 +34,7 @@
 ### Saferoom Items
 
 ### Map Items
+* Made the guns in the small building by the lake after the brick factory always spawn.
 * Removed a useless pill spawn at the end of the map.
 
 ### Ammo Piles
