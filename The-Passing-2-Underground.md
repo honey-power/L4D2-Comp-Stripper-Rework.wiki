@@ -60,6 +60,7 @@
 * Blocked survivors from getting stuck out of bounds behind an alley near the saferoom.
 
 ### Stuck Spots
+* Remove some barrels that cause a perma-stuck spot in the jazz club underground.
 
 ### Nuisance & Quality of Life Changes
 * Disabled the jukebox to prevent trolling.
