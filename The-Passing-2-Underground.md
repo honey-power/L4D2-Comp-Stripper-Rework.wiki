@@ -100,8 +100,11 @@
 * Added pipes to the left of the first event gate.
 <img src="https://i.imgur.com/lSJXe0I.jpg" width="400">
 
-* Added some rocks by the ladder to climb up to the second gate.
-<img src="https://i.imgur.com/c4kYqgh.jpg" width="400">
+* Added a debris pile by the ladder to climb up to the second gate.
+<img src="https://i.imgur.com/aTrLTqv.jpeg" width="400">
+
+* Added some pipes by the ladder to climb up to the second gate.
+<img src="https://i.imgur.com/jftcjrB.jpeg" width="400">
 
 * Added some pipes and rocks in the area after the second gate.
 <img src="https://i.imgur.com/kC2oEyQ.jpg" width="400">
@@ -153,6 +156,7 @@
 <img src="https://i.imgur.com/9TckLdh.jpg" width="400">
 <img src="https://i.imgur.com/4NTlGDt.jpeg" width="400">
 <img src="https://i.imgur.com/FfnXiaH.jpg" width="400">
+<img src="https://i.imgur.com/FcTPILp.jpeg" width="400">
 
 * Blocked the alleyway entrance next to the Red Flight bar to prevent survivors from skipping the interior entirely.
 <img src="https://i.imgur.com/AFLLyqP.jpeg" width="400">
