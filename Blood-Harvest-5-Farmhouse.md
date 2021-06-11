@@ -59,7 +59,7 @@
 * Added clipping for infected on ramp after train before the one way drop.
 
 ### Props
-* Added railings outside saferoom to reduce death charge potential.
+* Added railings outside the saferoom to reduce death charge potential.
 <img src="https://i.imgur.com/f5pXx4t.jpeg" width="400">
 <img src="https://i.imgur.com/mOtPtjL.jpeg" width="400">
 
