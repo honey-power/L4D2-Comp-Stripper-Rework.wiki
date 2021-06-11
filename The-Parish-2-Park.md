@@ -73,6 +73,7 @@
 
 ### Stuck Spots
 * Blocked a stuck spot on the stairs in the saferoom.
+* Fixed a perma-stuck spot on a ladder before the event that was moved in TLS update.
 
 ### Nuisance & Quality of Life Changes
 * Made the doors on the CEDA trailer open faster.
