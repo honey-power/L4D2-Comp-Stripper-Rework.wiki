@@ -39,7 +39,7 @@
 * Replaced the hittable chair with one accurate to L4D1.
 <img src="https://i.imgur.com/SygcxOZ.jpg" width="400">
 
-* Added 2 haybales by the escape gate (next to the added army truck).
+* Added 2 hittable haybales by the escape gate (next to the added army truck).
 <img src="https://i.imgur.com/1Elg6dd.jpg" width="400">
 
 ### Exploits Blocked
