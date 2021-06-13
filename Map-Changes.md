@@ -2,7 +2,7 @@
 
 <hr>
 
-## Differences listed are in comparison with the standard vanilla game, not with existing competitive configs
+## Differences are in comparison with vanilla, not with existing competitive configs
 
 ### [Global Changes](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Global-Changes) - Changes applied to all maps
 
