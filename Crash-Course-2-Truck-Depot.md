@@ -44,6 +44,10 @@
 * Made the ammo pile in the shipping container area always spawn.
 
 ### Hittables
+* Reduced the number of hittables:
+    * Cars: From **19** to **11**
+    * Dumpsters: From **9** to **6**
+> **Developer Note:** While this may still seem like a lot of hittables, many of the remaining ones are in less accessible locations or are at the very end of the map where they won't see much use
 
 ### Exploits Blocked
 * Blocked survivors from climbing on the generator poles in the finale area.
