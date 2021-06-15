@@ -46,22 +46,22 @@
 ### Hittables
 
 ### Exploits Blocked
-* Block survivors from standing in a window of the ducatel building by the construction site to skip to the upper floor.
-* Block survivors from standing on the awning of the ducatel building by the construction site.
-* Block survivors from standing on the truck in the construction site.
-* Block survivors from standing on the transformer in the construction site.
-* Block survivors from using various unintended / tickrate dependent jumps to get on top of the collapsed silo area.
-* Block survivors from standing on the trailer by the collapsed silos.
-* Block survivors from climbing the broken wall by the trailer building.
-* Block survivors from climbing on top of a silo by the 2 shacks on higher tickrates.
-* Block survivors from standing on the 2 shacks.
-* Block survivors from climbing on all the generator poles.
-* Block survivors from jumping over the white cooling tank in the grinder area.
+* Blocked survivors from standing in a window of the ducatel building by the construction site to skip to the upper floor.
+* Blocked survivors from standing on the awning of the ducatel building by the construction site.
+* Blocked survivors from standing on the truck in the construction site.
+* Blocked survivors from standing on the transformer in the construction site.
+* Blocked survivors from using various unintended / tickrate dependent jumps to get on top of the collapsed silo area.
+* Blocked survivors from standing on the trailer by the collapsed silos.
+* Blocked survivors from climbing the broken wall by the trailer building.
+* Blocked survivors from climbing on top of a silo by the 2 shacks on higher tickrates.
+* Blocked survivors from standing on the 2 shacks.
+* Blocked survivors from climbing on all the generator poles.
+* Blocked survivors from jumping over the white cooling tank in the grinder area.
 * Fixed a jesus spot on the spool by the 2 silos.
-* Block survivors from standing on the fences by the 2 silos near the elevator.
-* Block survivors from standing on the truck by the warehouse near the elevator.
-* Block survivors from standing on the fences by the gas station.
-* Block survivors from standing on the edge of the truck by the gas station.
+* Blocked survivors from standing on the fences by the 2 silos near the elevator.
+* Blocked survivors from standing on the truck by the warehouse near the elevator.
+* Blocked survivors from standing on the fences by the gas station.
+* Blocked survivors from standing on the edge of the truck by the gas station.
 
 ### Out of Bounds
 
