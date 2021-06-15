@@ -47,7 +47,7 @@
 ### Hittables
 
 ### Exploits Blocked
-* Fixed jesus spot on table in burger tank.
+* Fixed a jesus spot on a table in the burger tank.
 * Blocked survivors from getting on the taller building by the burger tank.
 * Blocked survivors from skipping the ladder by playground by using a tickrate dependent jump.
 * Blocked survivors from standing on the tree by the playground.
