@@ -41,6 +41,10 @@
 * Made the ammo pile by the humvee always spawn.
 
 ### Hittables
+* Reduced the number of hittables:
+    * Cars: From **44** to **26**
+    * Dumpsters: From **24** to **16**
+    * Forklifts: Unchanged (**3**)
 
 ### Exploits Blocked
 * Blocked survivors from jumping on a roof outside the end saferoom.
