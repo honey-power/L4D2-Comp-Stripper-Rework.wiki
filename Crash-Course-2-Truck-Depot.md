@@ -73,6 +73,9 @@
 * Added an infected ladder to climb on the upper roof by the alarm car, above the shipping yard warehouse to access the skylight.
 <img src="https://i.imgur.com/kAdGmja.jpg" width="400">
 
+* Added an infected ladder to climb onto platform before the warehouses.
+<img src="https://i.imgur.com/YDIEJ08.jpeg" width="400">
+
 * Added an infected ladder to climb up warehouse shelves in the shipping yard area.
 <img src="https://i.imgur.com/hQ3V8sA.jpeg" width="400">
 
