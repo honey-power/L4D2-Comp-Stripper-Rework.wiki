@@ -45,7 +45,7 @@
 ### Hittables
 
 ### Exploits Blocked
-* Fixed jesus spot on table in burger tank.
+* Fixed a jesus spot on a table in the burger tank.
 * Blocked survivors from getting on the taller building by the burger tank.
 
 ### Out of Bounds
