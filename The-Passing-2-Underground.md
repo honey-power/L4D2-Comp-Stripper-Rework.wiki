@@ -155,7 +155,7 @@
     * The barricade at the Jones & Sons building exit has some boxes to jump back over, the nearby car can also be used.
 <img src="https://i.imgur.com/9TckLdh.jpg" width="400">
 <img src="https://i.imgur.com/4NTlGDt.jpeg" width="400">
-<img src="https://i.imgur.com/FcTPILp.jpeg" width="400">
+<img src="https://i.imgur.com/Mm6YpJQ.jpeg" width="400">
 
 * Blocked the alleyway entrance next to the Red Flight bar to prevent survivors from skipping the interior entirely.
 <img src="https://i.imgur.com/AFLLyqP.jpeg" width="400">
