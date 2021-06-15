@@ -57,6 +57,7 @@
 * Block survivors from standing on the 2 shacks.
 * Block survivors from climbing on all the generator poles.
 * Block survivors from jumping over the white cooling tank in the grinder area.
+* Fixed a jesus spot on the spool by the 2 silos.
 * Block survivors from standing on the fences by the 2 silos near the elevator.
 * Block survivors from standing on the truck by the warehouse near the elevator.
 * Block survivors from standing on the fences by the gas station.
