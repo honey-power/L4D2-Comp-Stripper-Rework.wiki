@@ -3,6 +3,11 @@
     * Some custom campaigns used this redundant entity type that serves no purpose in L4D2, which was preventing the physics prop changes below from being applied to them.
 * Made all forklifts start in their broken state to prevent physics issues when first hit by tanks.
 
+### Item Density Fixes
+* Fixed maps setting item density to 0 for the following items (now set to 1):
+    * Ammo Piles
+    * Pain Pills
+
 ### Weapon Spawns
 * Replaced T2 weapon spawns with T1 weapons.
     * `l4d2_weaponrules` is still required.
