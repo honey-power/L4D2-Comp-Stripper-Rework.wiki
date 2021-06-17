@@ -61,3 +61,9 @@
 2. [Lighthouse](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/The-Last-Stand-2-Lighthouse)
 
 ## Custom Campaigns
+### Detour Ahead
+1. [Detour](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Detour-Ahead-1-Detour)
+2. [Road](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Detour-Ahead-2-Road)
+3. [Warehouse](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Detour-Ahead-3-Warehouse)
+4. [On A Rail](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Detour-Ahead-4-On-A-Rail)
+5. [Final Road](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Detour-Ahead-5-Final-Road)
