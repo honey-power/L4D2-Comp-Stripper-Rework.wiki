@@ -76,13 +76,41 @@
 ### Triggers
 
 ### Ladders
-* Infected ladders to prevent some perma-stuck spots around the saferoom.
-* Infected ladder to get on the saferoom roof.
-* Infected ladder to get on the tent in front of the saferoom.
-* Infected ladders to get over the fences around the open area by the saferoom.
-* Infected ladder to climb on fireworks factory roof.
-* Infected ladder to climb over the concrete wall by the saferoom.
-* Infected ladders to climb over fence before the fireworks factory.
-* Infected ladders to climb over fences by the fireworks factory.
-* Infected ladders to climb over the fences by the end of the map.
-* Infected ladders to climb on the stores by the end of the map.
+* Added infected ladders to prevent some perma-stuck spots around the saferoom.
+* Added an infected ladder to get on the saferoom roof.
+<img src="https://i.imgur.com/OSMSmpx.jpeg" width="400">
+
+* Added an infected ladder to get on the tent in front of the saferoom.
+<img src="https://i.imgur.com/g7c58DH.jpeg" width="400">
+
+* Added infected ladders to get over the fences around the open area by the saferoom.
+<img src="https://i.imgur.com/hMCJpgp.jpeg" width="400">
+<img src="https://i.imgur.com/HZSpg5t.jpeg" width="400">
+<img src="https://i.imgur.com/gyCI18f.jpeg" width="400">
+<img src="https://i.imgur.com/DzGp4DO.jpeg" width="400">
+
+* Added an infected ladder to climb on fireworks factory roof.
+<img src="https://i.imgur.com/brJgIrq.jpeg" width="400">
+
+* Added an infected ladder to climb over the concrete wall by the saferoom.
+<img src="https://i.imgur.com/K1d4ftS.jpeg" width="400">
+
+* Added infected ladders to climb over fence before the fireworks factory.
+<img src="https://i.imgur.com/BOPiGp4.jpeg" width="400">
+<img src="https://i.imgur.com/YzG2dKd.jpeg" width="400">
+
+* Added infected ladders to climb over fences by the fireworks factory.
+<img src="https://i.imgur.com/IQokztN.jpeg" width="400">
+<img src="https://i.imgur.com/rKTBeAL.jpeg" width="400">
+
+* Added infected ladders to climb over the fences by the end of the map.
+<img src="https://i.imgur.com/JBGp23E.jpeg" width="400">
+<img src="https://i.imgur.com/JjQPMu8.jpeg" width="400">
+<img src="https://i.imgur.com/DYqf0Dv.jpeg" width="400">
+<img src="https://i.imgur.com/viIJTfi.jpeg" width="400">
+<img src="https://i.imgur.com/7y1J6kg.jpeg" width="400">
+<img src="https://i.imgur.com/bnLlMq4.jpeg" width="400">
+
+* Added infected ladders to climb on the stores by the end of the map.
+<img src="https://i.imgur.com/9bWcGdJ.jpeg" width="400">
+<img src="https://i.imgur.com/dovkeNW.jpeg" width="400">
