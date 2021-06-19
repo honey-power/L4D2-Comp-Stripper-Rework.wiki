@@ -74,47 +74,47 @@
 ### Triggers
 
 ### Ladders
-* Infected ladder to get on the saferoom roof.
+* Added an infected ladder to get on the saferoom roof.
 <img src="https://i.imgur.com/P8QG9Yn.jpeg" width="400">
 
-* Infected ladder to prevent a perma-stuck spot behind the saferoom.
-* Infected ladder to prevent a perma-stuck spot behind a fence near the saferoom.
-* Infected ladder to get on the garage roof outside the saferoom.
+* Added an infected ladder to prevent a perma-stuck spot behind the saferoom.
+* Added an infected ladder to prevent a perma-stuck spot behind a fence near the saferoom.
+* Added an infected ladder to get on the garage roof outside the saferoom.
 <img src="https://i.imgur.com/SBrQqK7.jpeg" width="400">
 
-* Infected ladder to get on the trailer in front of the junkyard.
+* Added an infected ladder to get on the trailer in front of the junkyard.
 <img src="https://i.imgur.com/aOWFUzu.jpeg" width="400">
 
-* Infected ladder to prevent a perma-stuck spot behind a fence in the trailer park.
-* Infected ladders to get over fences by the trailer park exit.
+* Added an infected ladder to prevent a perma-stuck spot behind a fence in the trailer park.
+* Added infected ladders to get over fences by the trailer park exit.
 <img src="https://i.imgur.com/RRNOC3p.jpeg" width="400">
 <img src="https://i.imgur.com/CC4OX6b.jpeg" width="400">
 
-* Infected ladders to climb on the CEDA trailers.
+* Added infected ladders to climb on the CEDA trailers.
 <img src="https://i.imgur.com/hsjxPUU.jpeg" width="400">
 <img src="https://i.imgur.com/v2eG9W2.jpeg" width="400">
 
-* Infected ladder to climb on the train cars before the bridge.
+* Added an infected ladder to climb on the train cars before the bridge.
 <img src="https://i.imgur.com/NwuuHKL.jpeg" width="400">
 
-* Infected ladder to climb on the train cars after the bridge.
+* Added an infected ladder to climb on the train cars after the bridge.
 <img src="https://i.imgur.com/whc0aC8.jpeg" width="400">
 
-* Infected ladders to climb over the walls before the warehouse.
+* Added infected ladders to climb over the walls before the warehouse.
 <img src="https://i.imgur.com/sOkZN3e.jpeg" width="400">
 <img src="https://i.imgur.com/4QYkBHT.jpeg" width="400">
 
-* Infected ladder to get on the red warehouse outside the main warehouse.
+* Added an infected ladder to get on the red warehouse outside the main warehouse.
 <img src="https://i.imgur.com/h8AuBw8.jpeg" width="400">
 
-* Infected ladders to climb on the warehouse roof.
+* Added infected ladders to climb on the warehouse roof.
 <img src="https://i.imgur.com/92ucVC6.jpeg" width="400">
 
-* Removed unusable infected ladder in the warehouse and replaced it with a usable one.
+* Removed an unusable infected ladder in the warehouse and replaced it with a usable one.
 <img src="https://i.imgur.com/1rxnybx.jpeg" width="400">
 
-* Infected ladders to climb up warehouse shelves and onto catwalk.
+* Added infected ladders to climb up warehouse shelves and onto catwalk.
 <img src="https://i.imgur.com/OiHDPTQ.jpeg" width="400">
 
-* Infected ladders to climb on tents by the end saferoom.
+* Added infected ladders to climb on tents by the end saferoom.
 <img src="https://i.imgur.com/qQs0Uj0.jpeg" width="400">
