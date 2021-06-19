@@ -69,35 +69,35 @@
 * Added an additional kill trigger in water near the end of the map to fix infected not getting killed by the water.
 
 ### Ladders
-* Infected ladder to climb up a rock on top of cliff by the bridge.
+* Added an infected ladder to climb up a rock on top of cliff by the bridge.
 <img src="https://i.imgur.com/h9dsdE5.jpeg" width="400">
 
-* Infected ladders to climb over sides of bridge from the cliff.
+* Added infected ladders to climb over sides of bridge from the cliff.
 <img src="https://i.imgur.com/siNxfO0.jpeg" width="400">
 <img src="https://i.imgur.com/rSCFHlz.jpeg" width="400">
 
-* Infected ladder to get on the cliff above the bus outside saferoom.
+* Added an infected ladder to get on the cliff above the bus outside saferoom.
 <img src="https://i.imgur.com/GuGaRYZ.jpeg" width="400">
 
-* Infected ladders to climb up the cliff on the right in the ravine outside saferoom.
+* Added infected ladders to climb up the cliff on the right in the ravine outside saferoom.
 <img src="https://i.imgur.com/0vfJhra.jpeg" width="400">
 
-* Infected ladders to get on the bridge up a hill in the ravine.
+* Added infected ladders to get on the bridge up a hill in the ravine.
 <img src="https://i.imgur.com/icwa1Id.jpeg" width="400">
 
-* Infected ladders to get over the wooden fence at the ravine exit.
+* Added infected ladders to get over the wooden fence at the ravine exit.
 <img src="https://i.imgur.com/RGvyIoO.jpeg" width="400">
 
-* Infected ladder to climb into the window survivors can jump into the house from.
+* Added an infected ladder to climb into the window survivors can jump into the house from.
 <img src="https://i.imgur.com/G321msG.jpeg" width="400">
 
-* Infected ladder to get on the house from the alarm car side.
+* Added an infected ladder to get on the house from the alarm car side.
 <img src="https://i.imgur.com/30uPxF2.jpeg" width="400">
 
-* Infected ladder to get over the white fences by the house.
+* Added an infected ladder to get over the white fences by the house.
 <img src="https://i.imgur.com/OCSC3H1.jpeg" width="400">
 
-* Infected ladders to get over the fences outside the end saferoom.
+* Added infected ladders to get over the fences outside the end saferoom.
 <img src="https://i.imgur.com/EMdQMOy.jpeg" width="400">
 <img src="https://i.imgur.com/zYZOyGe.jpeg" width="400">
 <img src="https://i.imgur.com/b5cC4f1.jpeg" width="400">
