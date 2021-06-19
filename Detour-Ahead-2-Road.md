@@ -80,43 +80,42 @@
 * Fixed an infected ladder on the fence by gas station being too low.
 * Fixed broken infected ladders around the event.
 * Added an infected ladder to get over the fence left of the gas station.
-<img src="image" width="400">
+<img src="https://i.imgur.com/sGGxAsV.jpeg" width="400">
 
 * Added an infected ladder to get on the gas station roof from the awning.
-<img src="image" width="400">
+<img src="https://i.imgur.com/cLT3c5W.jpeg" width="400">
 
 * Added infected ladders to get over the fence after the gas station.
-<img src="image" width="400">
+<img src="https://i.imgur.com/6OIL4FR.jpeg" width="400">#
+<img src="https://i.imgur.com/MlJvXmf.jpeg" width="400">
 
 * Added infected ladders to prevent a perma-stuck spot behind a fence after the gas station.
-<img src="image" width="400">
-
 * Added an infected ladder to climb on the house in the forest.
-<img src="image" width="400">
+<img src="https://i.imgur.com/rNzYUIy.jpeg" width="400">
 
 * Added an infected ladder to climb on bus before the event.
-<img src="image" width="400">
+<img src="https://i.imgur.com/FSWzTOf.jpeg" width="400">
 
 * Added an infected ladder to climb up back of truck before the event.
-<img src="image" width="400">
+<img src="https://i.imgur.com/YOvRl8n.jpeg" width="400">
 
 * Added an infected ladder to get over the fence before the event.
-<img src="image" width="400">
+<img src="https://i.imgur.com/AJ6hlsu.jpeg" width="400">
 
 * Added an infected ladder to get on the electrical building at the event.
-<img src="image" width="400">
+<img src="https://i.imgur.com/85wM2th.jpeg" width="400">
 
 * Added an infected ladder to climb on the tent at the event.
-<img src="image" width="400">
+<img src="https://i.imgur.com/M5bhjk5.jpeg" width="400">
 
 * Added an infected ladder to get over fence by the porta potties at the event.
-<img src="image" width="400">
+<img src="https://i.imgur.com/v3J0w8J.jpeg" width="400">
 
 * Added an infected ladder to get over the graffiti wall by the event button.
-<img src="image" width="400">
+<img src="https://i.imgur.com/9LpgRvo.jpeg" width="400">
 
 * Added an infected ladder to climb on the truck by the end saferoom.
-<img src="image" width="400">
+<img src="https://i.imgur.com/a0pUEnC.jpeg" width="400">
 
 * Added an infected ladder to get on the end saferoom roof.
-<img src="image" width="400">
+<img src="https://i.imgur.com/wkn7Cm6.jpeg" width="400">
