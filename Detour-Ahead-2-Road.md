@@ -1,5 +1,3 @@
-`> **Developer Note:**`
-
 `<img src="image" width="400">`
 
 ### Detour Ahead Maps
@@ -17,40 +15,60 @@
 **Rework:** <br>
 
 ### Tank Ban Range
-**Vanilla:** <br>
-**Zonemod 1.9.X:** <br>
-**Rework:** <br>
+**Vanilla:** N/A <br>
+**Zonemod 1.9.X:** N/A <br>
+**Rework:** 61% - 100% <br>
+* Ban range starts just before the event, and lasts for the rest of the map.
 
 ### Event Horde Limit
-**Vanilla:** <br>
-**Zonemod 1.9.X:** <br>
-**Rework:** <br>
+**Vanilla:** N/A <br>
+**Zonemod 1.9.X:** 120 <br>
+**Rework:** 120 <br>
 
 <hr>
 
 ### Director & Event Modification
+* Removed director script that causes the map to spawn natural hordes.
+* Removed trigger that prevents any horde from spawning before the event.
 
 ### Saferoom Items
 
 ### Map Items
+* Made both T1 guns spawn by the police car before the event.
 
 ### Ammo Piles
+* Added an ammo pile on house porch.
+* Made the ammo pile in the police car before the event always spawn.
+* Added an ammo pile on crates near the end of the event.
 
 ### Hittables
+* Fixed hittable cars using the wrong entity type for the glass.
+* Made the 2 cars by the house unhittable.
+* Made the car between the 2 buses before the event unhittable.
 
 ### Exploits Blocked
+* Blocked survivors from jumping onto the first fence at the event.
+* Blocked survivors from jumping on the fence by the garage to block the roof spawns.
 
 ### Out of Bounds
+* Blocked an under the map exploit in the back area by the event.
 
 ### Stuck Spots
 
 ### Nuisance & Quality of Life Changes
+* Fix gas pumps glowing like hittables and moving when hit by a hittable.
+* Solidified sign by the start of the event.
+* Added a hedge behind house at event to stop infected from getting perma-stuck.
+* Solidified hedge behind house at the event to let players get over the fence.
+* Fixed the alarm button glowing after being turned off.
+* Reduced the health of the wooden boards blocking the end saferoom.
 
 ### Props
 
 ### Ladder Attack Nerf
 
 ### Map Sounds
+* Event alarm fades out after a few seconds.
 
 ### Particles and Visual Effects
 
@@ -59,9 +77,46 @@
 ### Triggers
 
 ### Ladders
+* Fixed an infected ladder on the fence by gas station being too low.
+* Fixed broken infected ladders around the event.
+* Added an infected ladder to get over the fence left of the gas station.
+<img src="image" width="400">
 
-### [Map Specific Changes]
+* Added an infected ladder to get on the gas station roof from the awning.
+<img src="image" width="400">
 
-<hr>
+* Added infected ladders to get over the fence after the gas station.
+<img src="image" width="400">
 
-### Spit Block
+* Added infected ladders to prevent a perma-stuck spot behind a fence after the gas station.
+<img src="image" width="400">
+
+* Added an infected ladder to climb on the house in the forest.
+<img src="image" width="400">
+
+* Added an infected ladder to climb on bus before the event.
+<img src="image" width="400">
+
+* Added an infected ladder to climb up back of truck before the event.
+<img src="image" width="400">
+
+* Added an infected ladder to get over the fence before the event.
+<img src="image" width="400">
+
+* Added an infected ladder to get on the electrical building at the event.
+<img src="image" width="400">
+
+* Added an infected ladder to climb on the tent at the event.
+<img src="image" width="400">
+
+* Added an infected ladder to get over fence by the porta potties at the event.
+<img src="image" width="400">
+
+* Added an infected ladder to get over the graffiti wall by the event button.
+<img src="image" width="400">
+
+* Added an infected ladder to climb on the truck by the end saferoom.
+<img src="image" width="400">
+
+* Added an infected ladder to get on the end saferoom roof.
+<img src="image" width="400">
