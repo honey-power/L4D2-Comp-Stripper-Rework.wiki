@@ -94,13 +94,3 @@
 <img src="https://i.imgur.com/EMdQMOy.jpeg" width="400">
 <img src="https://i.imgur.com/zYZOyGe.jpeg" width="400">
 <img src="https://i.imgur.com/b5cC4f1.jpeg" width="400">
-
-### [Map Specific Changes]
-
-<hr>
-
-### Spit Block
-
-### Tank Spawn Fix
-
-Non-stripper changes, e.g. config changes, spit block, spawns, tank spawn warps/fixes
