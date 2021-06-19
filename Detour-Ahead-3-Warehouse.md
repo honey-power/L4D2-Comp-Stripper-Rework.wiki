@@ -15,7 +15,8 @@
 ### Tank Ban Range
 **Vanilla:** N/A <br>
 **Zonemod 1.9.X:** 55% - 78% <br>
-**Rework:** 60% - 78% <br>
+**Rework:** 60% - 79% <br>
+* Bank range starts after the first 2 large rooms in the sewer, and ends before the large tunnel at the sewer exit.
 
 ### Event Horde Limit
 **Vanilla:** N/A <br>
