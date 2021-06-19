@@ -1,5 +1,3 @@
-`<img src="image" width="400">`
-
 ### Detour Ahead Maps
 1. [Detour](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Detour-Ahead-1-Detour)
 2. [Road](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Detour-Ahead-2-Road)
