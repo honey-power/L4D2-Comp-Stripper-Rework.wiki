@@ -86,7 +86,7 @@
 <img src="https://i.imgur.com/cLT3c5W.jpeg" width="400">
 
 * Added infected ladders to get over the fence after the gas station.
-<img src="https://i.imgur.com/6OIL4FR.jpeg" width="400">#
+<img src="https://i.imgur.com/6OIL4FR.jpeg" width="400">
 <img src="https://i.imgur.com/MlJvXmf.jpeg" width="400">
 
 * Added infected ladders to prevent a perma-stuck spot behind a fence after the gas station.
