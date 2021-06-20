@@ -27,6 +27,7 @@
 <hr>
 
 ### Director & Event Modification
+* Reduced the intensity of the horde during the event.
 * Removed scripted common spawns when the event is triggered.
 
 ### Saferoom Items
