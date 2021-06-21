@@ -86,4 +86,6 @@
 <img src="https://i.imgur.com/9n50Z7q.jpeg" width="400">
 
 * Added an infected ladder to climb up to window in room after the ramp.
+<img src="https://i.imgur.com/6yqhtc9.jpeg" width="400">
+
 * Added infected ladders to get on the end saferoom roof.
