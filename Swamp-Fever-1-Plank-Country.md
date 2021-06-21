@@ -34,8 +34,8 @@
 ### Map Items
 
 ### Ammo Piles
-* Added an ammo pile in the 2-story house before the town entrance.
-<img src="https://i.imgur.com/quSgSa8.jpg" width="400">
+* Added an ammo pile on the porch outside the 2-story house before the town entrance.
+<img src="https://i.imgur.com/28yWGfA.jpeg" width="400">
 
 * Added an ammo pile in the picnic area after the ferry.
 <img src="https://i.imgur.com/vheTplJ.jpeg" width="400">
