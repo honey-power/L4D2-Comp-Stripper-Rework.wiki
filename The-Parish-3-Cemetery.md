@@ -75,6 +75,7 @@
 * Clipped a fridge door in the broken house before the trailer drop.
 * Clipped the draped bodies after the trailer drop by the green dumpster.
 * Added a prop for a ladder by the sewer drop.
+* Blocked LOS under van by the sewer drop.
 * Added clipping on the stairs leading to the bridge after the parking lot to stop players getting stuck on the corners.
 * Clipped the tires on a wrecked car at the back end of the bridge to stop players getting stuck.
 * Removed a fallen over barrel by the shed.
