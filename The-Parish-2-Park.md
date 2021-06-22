@@ -83,6 +83,7 @@
 * Added a clip to assist infected with the jump from the roof to the bridge before the CEDA trailer.
 * Added a clip on the fence to the right of the CEDA trailer to help infected jump onto the higher part of the fences.
 * Added plywood on the tarps at the event so players can walk over the fences without jumping and allow jockeys to take survivors over the fence.
+* Added missing texture to roof in the event area.
 * Ghost SI can pass through the bus station doors before they are open.
 * Added props to improve visibility of ladders on the bus station building due to the lighting.
 
