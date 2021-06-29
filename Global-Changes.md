@@ -80,6 +80,7 @@
 <img src="https://i.imgur.com/3BlYaD8.jpg" width="400">
 <img src="https://i.imgur.com/yjlsKao.jpg" width="400">
 <img src="https://i.imgur.com/2D0loMj.jpg" width="400">
+<img src="https://i.imgur.com/r33iA5T.jpeg" width="400">
 
 ### Prop Collsion Fix
 * Removed collision from most physics props in the game.
