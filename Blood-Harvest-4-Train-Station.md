@@ -16,8 +16,8 @@
 **Vanilla:** N/A <br>
 **Zonemod 1.9.X:** N/A <br>
 **Rework:** 39% - 54% <br>
-<img src="https://i.imgur.com/u5KsIo9.jpg" width="400">
-<img src="https://i.imgur.com/LPNPffA.jpeg" width="400">
+<img src="https://i.imgur.com/Eo3vjE8.jpeg" width="400">
+<img src="https://i.imgur.com/fyGC7Qi.jpeg" width="400">
 * Ban range starts outside the warehouse entrance, and ends when approaching the exit from behind.
 
 ### Event Horde Limit
