@@ -4,9 +4,9 @@
 * Made all forklifts start in their broken state to prevent physics issues when first hit by tanks.
 
 ### Item Density Fixes
-* Fixed maps setting item density to 0 for the following items (now set to 1):
-    * Ammo Piles
-    * Pain Pills
+* Fixed maps setting item density to 0 for the following items:
+    * Ammo Piles (now set to 2)
+    * Pain Pills (now set to 1)
 
 ### Weapon Spawns
 * Replaced T2 weapon spawns with T1 weapons.
