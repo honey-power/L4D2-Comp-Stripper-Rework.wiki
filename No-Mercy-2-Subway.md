@@ -1,7 +1,3 @@
-`> **Developer Note:**`
-
-`<img src="image" width="400">`
-
 ### No Mercy Maps
 1. [Apartments](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/No-Mercy-1-Apartments)
 2. [Subway](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/No-Mercy-2-Subway)
