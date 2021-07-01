@@ -12,19 +12,19 @@
 <hr>
 
 ### Distance Points
-**Vanilla:** <br>
-**Zonemod 1.9.X:** <br>
-**Rework:** <br>
+**Vanilla:** 700 <br>
+**Zonemod 1.9.X:** 500 <br>
+**Rework:** 500 <br>
 
 ### Tank Ban Range
-**Vanilla:** <br>
-**Zonemod 1.9.X:** <br>
-**Rework:** <br>
+**Vanilla:** 0% - 25% <br>
+**Zonemod 1.9.X:** N/A <br>
+**Rework:** 45% - 80% <br>
 
 ### Event Horde Limit
-**Vanilla:** <br>
-**Zonemod 1.9.X:** <br>
-**Rework:** <br>
+**Vanilla:** N/A <br>
+**Zonemod 1.9.X:** N/A <br>
+**Rework:** N/A <br>
 
 <hr>
 
@@ -35,16 +35,21 @@
 ### Map Items
 
 ### Ammo Piles
+* Added an ammo pile in the lobby kitchen area.
 
 ### Hittables
 
 ### Exploits Blocked
+* Blocked survivors from standing on the wooden boards in the lobby.
+* Blocked survivors from standing inside the scaffolding after the elevator.
 
 ### Out of Bounds
 
 ### Stuck Spots
 
 ### Nuisance & Quality of Life Changes
+* Removed the second set of railings in the lobby.
+* Made the end saferoom door spawn facing into the saferoom.
 
 ### Props
 
@@ -53,15 +58,21 @@
 ### Map Sounds
 
 ### Particles and Visual Effects
+* Removed lightning flashes.
 
 ### Clips
+* Allowed ghosts to walk through the breakable walls by the elevator before the event has started.
 
 ### Triggers
+* Made the vents in the elevator area break when player infected stand on them.
 
 ### Ladders
+* Infected ladder on other side of the lobby.
+<img src="https://i.imgur.com/ZKBVH1F.jpeg" width="400">
 
-### [Map Specific Changes]
+* Infected ladder to climb into collapsed ceiling by the elevator.
+<img src="https://i.imgur.com/VJg4yZL.jpeg" width="400">
 
-<hr>
-
-### Spit Block
+* Infected ladders to climb over scaffolding after the elevator.
+<img src="https://i.imgur.com/zSGbW0t.jpeg" width="400">
+<img src="https://i.imgur.com/JcvDSle.jpeg" width="400">
