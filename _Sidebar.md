@@ -4,6 +4,7 @@
 
 #### [Global Changes](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Global-Changes)
 
+## Official Campaigns
 ### Dead Center
 1. [Hotel](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dead-Center-1-Hotel)
 2. [Streets](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dead-Center-2-Streets)
