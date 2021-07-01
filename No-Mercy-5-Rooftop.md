@@ -12,19 +12,20 @@
 <hr>
 
 ### Distance Points
-**Vanilla:** <br>
-**Zonemod 1.9.X:** <br>
-**Rework:** <br>
+**Vanilla:** 800 <br>
+**Zonemod 1.9.X:** 800 <br>
+**Rework:** 800 <br>
 
 ### Tank Ban Range
-**Vanilla:** <br>
-**Zonemod 1.9.X:** <br>
-**Rework:** <br>
+**Vanilla:** 0% - 100% <br>
+**Zonemod 1.9.X:** 0% - 55% <br>
+**Rework:** 0% - 45% <br>
+* Ban range starts in the saferoom and ends at the halfway point on the stairs outside the saferoom.
 
 ### Event Horde Limit
-**Vanilla:** <br>
-**Zonemod 1.9.X:** <br>
-**Rework:** <br>
+**Vanilla:** N/A <br>
+**Zonemod 1.9.X:** N/A <br>
+**Rework:** N/A <br>
 
 <hr>
 
@@ -39,29 +40,43 @@
 ### Hittables
 
 ### Exploits Blocked
+* Blocked survivors from standing on the highest platform on the yellow building.
+* Blocked survivors from standing in a hard to reach spot under the minigun.
 
 ### Out of Bounds
 
 ### Stuck Spots
 
 ### Nuisance & Quality of Life Changes
+* Removed some of the junk props in the large room in the hallway.
 
 ### Props
+* Added an additional railing on the ladder choke to reduce deaths.
+<img src="https://i.imgur.com/rDL3amJ.jpeg" width="400">
 
 ### Ladder Attack Nerf
+* Prevented fall damage at the ladder choke.
 
 ### Map Sounds
+* Helicopter sound fades out after a few seconds.
 
 ### Particles and Visual Effects
+* Removed lightning flashes.
 
 ### Clips
 
 ### Triggers
 
 ### Ladders
+* Removed the ladder in the saferoom added by TLS.
+* Infected ladder to get on the yellow building.
+<img src="https://i.imgur.com/XNgdTid.jpeg" width="400">
 
-### [Map Specific Changes]
+* Infected ladder to get on the military crate building.
+<img src="https://i.imgur.com/MGg6kJ9.jpeg" width="400">
 
-<hr>
+* Infected ladder to get on the central building.
+<img src="https://i.imgur.com/1oahJi9.jpeg" width="400">
 
-### Spit Block
+* Infected ladder to get on the platform by the helipad.
+<img src="https://i.imgur.com/yXHrsMB.jpeg" width="400">
