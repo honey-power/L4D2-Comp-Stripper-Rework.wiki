@@ -119,3 +119,6 @@
 
 * Added an infected ladder to get on the end saferoom roof.
 <img src="https://i.imgur.com/3lN5otc.jpeg" width="400">
+
+### Spit Block
+* Spit does not deal damage on the final ladder in the sewer.
