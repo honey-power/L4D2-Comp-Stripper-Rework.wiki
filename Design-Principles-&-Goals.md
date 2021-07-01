@@ -77,8 +77,8 @@ There are **5** main goals that changes should be designed to meet:
 * Changes should not unpredictably block player movement and cause frustration.
 * Changes should be implemented with great care, effort and accuracy, props and fixes should not be lazily added to a map with little effort put into their placement.
 * Performance considerations should be made when there are a significant number of additions to maps.
-    * Large numbers of props could affect performance on weaker PCs, by default dynamic props are always rendered regardless of range or **[visleaf](https://developer.valvesoftware.com/wiki/Visleaf)**.
-    * Source engine maps have **[limits](https://developer.valvesoftware.com/wiki/Entity_limit)** on the number of entities they can contain, going over these limtis can cause instability. Some official maps are already dangerously close to these limits.
+    * Large numbers of props could affect performance on weaker PCs, by default dynamic props seem to always render regardless of range or **[visleaf](https://developer.valvesoftware.com/wiki/Visleaf)**.
+    * Source engine maps have **[limits](https://developer.valvesoftware.com/wiki/Entity_limit)** on the number of entities they can contain, going over these limits can cause instability. Some official maps are already dangerously close to these limits.
 
 
 ## Custom Campaigns
