@@ -59,7 +59,7 @@
 1. [Junkyard](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/The-Last-Stand-1-Junkyard)
 2. [Lighthouse](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/The-Last-Stand-2-Lighthouse)
 
-### [Custom Campaigns](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Map-Changes#custom-campaigns)
+## [Custom Campaigns](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Map-Changes#custom-campaigns)
 ### Detour Ahead
 1. [Detour](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Detour-Ahead-1-Detour)
 2. [Road](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Detour-Ahead-2-Road)
