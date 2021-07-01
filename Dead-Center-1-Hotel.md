@@ -17,7 +17,8 @@
 **Rework:** 0% - 24% / 38% - 79% <br>
 <img src="https://i.imgur.com/ECp06ef.jpg" width="400"><br>
 <img src="https://i.imgur.com/3d5QK5p.jpg" width="400"> <img src="https://i.imgur.com/RTCSl8H.jpg" width="400">
-* Ban range starts from the start of the map, end ends after the first 2 sets of rooms. It continues at the first outside section, and ends after taking a few steps out of the elevator.
+* The first ban range starts from the start of the map, end ends after the first 2 sets of rooms.
+* The second band range starts at the first outside section, and ends after taking a few steps out of the elevator.
 
 ### Event Horde Limit
 **Vanilla:** N/A <br>
