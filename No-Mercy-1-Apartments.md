@@ -97,7 +97,7 @@
     * Clip on roof back corner of the parking lot.
     * Clips on the Simon Dairy Products building roof.
     * Clip on roof above end saferoom area.
-* Removed some of Valve's clips in the alley that blocked both survivors and infected.
+* Removed some clips in the alley that blocked both survivors and infected.
 
 ### Triggers
 
