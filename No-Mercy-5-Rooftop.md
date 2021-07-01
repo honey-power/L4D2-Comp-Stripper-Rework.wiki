@@ -20,6 +20,7 @@
 **Vanilla:** 0% - 100% <br>
 **Zonemod 1.9.X:** 0% - 55% <br>
 **Rework:** 0% - 45% <br>
+<img src="https://i.imgur.com/hk24b0X.jpeg" width="400">
 * Ban range starts in the saferoom and ends at the halfway point on the stairs outside the saferoom.
 
 ### Event Horde Limit
