@@ -13,7 +13,7 @@
 **Rework:** 600 <br>
 
 ### Tank Ban Range
-**Vanilla:** N/A <br>
+**Vanilla:** 35% - 90% <br>
 **Zonemod 1.9.X:** 55% - 80% <br>
 **Rework:** 29% - 35% / 50% - 70% <br>
 <img src="https://i.imgur.com/Em351S3.jpeg" width="400">
