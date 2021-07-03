@@ -87,7 +87,7 @@ There are **5** main goals that changes should be designed to meet:
 * Changes should be implemented with great care, effort and accuracy, props and fixes should not be lazily added to a map with little effort put into their placement.
 * Performance considerations should be made when there are a significant number of additions to maps.
     * Large numbers of props could affect performance on weaker PCs, by default dynamic props seem to always render regardless of range or **[visleaf](https://developer.valvesoftware.com/wiki/Visleaf)**.
-    * Source engine maps can only contain a **[limited](https://developer.valvesoftware.com/wiki/Entity_limit)** number of entities, going over these limits can cause instability. Some official maps are already dangerously close to these limits.
+    * Source engine maps can only contain a **[limited](https://developer.valvesoftware.com/wiki/Entity_limit)** number of entities, going over these limits can cause instability or crashes. Some official maps are already dangerously close to these limits.
 * Where Stripper:Source or other more reliable solutions are available, plugins or other mods should be avoided as they can cause unintended or unnoticed issues, while Stripper is 100% issue free when used correctly.
 * Directly modifying the official mapfixes vscripts should **always** be avoided where possible. Changes from these scripts can easily be removed or reverted using Stripper.
     * Modifying any of these files **will** cause issues when further updates are made to the game as any local modifications will overwrite the updated files.
