@@ -100,6 +100,7 @@ Custom campaigns have some additional principles that should be followed due to 
     * Glitch fixes and exploit blocks are perfectly fine.
     * Addressing major balance issues or unfair sections is fine.
     * Players are largely unfamiliar with most custom campaigns, adding more changes on top of limited knowledge can make playing these maps even less appealing.
+    * The fewer new things players have to learn about, the better.
 * Aim to improve quality of life where possible.
     * Many custom maps overlook infected ladders and spawns.
     * Custom maps often have many minor issues throughout that can be easily fixed.
