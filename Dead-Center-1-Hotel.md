@@ -80,7 +80,7 @@
 * Added a vending machine in the room before the elevator for spawns.
 * Added some vending machines to the banquet hall for some extra spawns.
 * Added some extra props by the end saferoom for spawns.
-    * Pictured: Baggage cart, dresser, hotel chair, luggage pile.
+    * Pictured: Baggage cart, dressers, hotel chair, luggage pile.
 
 <img src="https://i.imgur.com/OfjcNPu.jpeg" width="400"> <img src="https://i.imgur.com/fhUBUxq.jpg" width="400"> <img src="https://i.imgur.com/WPvzwSU.jpg" width="400">
 
