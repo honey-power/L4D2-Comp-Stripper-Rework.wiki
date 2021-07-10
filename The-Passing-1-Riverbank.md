@@ -69,6 +69,7 @@
 * Prevented infected from getting stuck behind a roof above the end saferoom.
 
 ### Nuisance & Quality of Life Changes
+* Soldified props on roof above saferoom.
 * Clipped the pavement at the back of the saferoom to stop players from getting stuck.
 * Clipped the store entrances to stop players from getting stuck on the steps.
 * Added missing glass to vehicles.
