@@ -82,7 +82,7 @@
 * Added some extra props by the end saferoom for spawns.
     * Pictured: Baggage cart, dresser, hotel chair, luggage pile.
 
-<img src="https://i.imgur.com/4bJyJPP.jpg" width="400"> <img src="https://i.imgur.com/fhUBUxq.jpg" width="400"> <img src="https://i.imgur.com/WPvzwSU.jpg" width="400">
+<img src="https://i.imgur.com/OfjcNPu.jpeg" width="400"> <img src="https://i.imgur.com/fhUBUxq.jpg" width="400"> <img src="https://i.imgur.com/WPvzwSU.jpg" width="400">
 
 ### Ladder Attack Nerf
 
