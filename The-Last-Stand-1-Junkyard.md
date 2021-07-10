@@ -38,6 +38,7 @@
 ### Hittables
 
 ### Exploits Blocked
+* Added some failsafes to prevent issues caused by the tank punching the shipping container, causing it to disappear.
 
 ### Out of Bounds
 
