@@ -59,6 +59,7 @@
 
 ### Nuisance & Quality of Life Changes
 * Improved visual collision of rock cliff by the ramp.
+* Made the top section of the collapsed bridge block LOS.
 
 ### Props
 * Added rocks in front of the bridge by the end saferoom.
