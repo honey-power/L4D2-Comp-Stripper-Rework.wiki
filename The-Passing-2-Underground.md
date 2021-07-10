@@ -142,6 +142,13 @@
 * Added an infected ladder to get to the top floor of the Jones & Sons building exit.
 <img src="https://i.imgur.com/tfbQG0P.jpg" width="400">
 
+* Added infected ladder to climb on food cart outside the jazz club.
+<img src="https://i.imgur.com/bDctTBt.jpeg" width="400">
+
+* Added infected ladders to climb on AC units outside the jazz club.
+<img src="https://i.imgur.com/otk6iJU.jpeg" width="400">
+<img src="https://i.imgur.com/84mz5kI.jpeg" width="400">
+
 * Added an infected ladder to get on top of the jazz club awning.
 * Added many infected ladders to the walkways in the sewer.
 <img src="https://i.imgur.com/HOEFyIM.jpeg" width="400">
