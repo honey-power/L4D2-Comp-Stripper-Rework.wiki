@@ -140,7 +140,7 @@
 <img src="https://i.imgur.com/mK1m4Rh.jpg" width="400">
 
 * Added an infected ladder to get to the top floor of the Jones & Sons building exit.
-<img src="https://i.imgur.com/tfbQG0P.jpg" width="400">
+<img src="https://i.imgur.com/IVhyAxj.jpeg" width="400">
 
 * Added infected ladder to climb on food cart outside the jazz club.
 <img src="https://i.imgur.com/bDctTBt.jpeg" width="400">
