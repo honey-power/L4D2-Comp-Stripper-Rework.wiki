@@ -31,6 +31,8 @@
 
 > **Developer Note:** Obscured spawns are in blue, regular spawns are represented by the green areas. This should help with tank fights in this room, and make landing boomers spawn horde much closer to the survivors.
 
+* The event will now stop once survivors reach the stairs by the saferoom.
+
 ### Saferoom Items
 
 ### Map Items
