@@ -25,7 +25,7 @@
 <hr>
 
 ### Director & Event Modification
-* The event will now stop once survivors reach the saferoom
+* The event will now stop once survivors reach the saferoom.
 
 ### Saferoom Items
 * Added a pistol spawn to the saferoom.
