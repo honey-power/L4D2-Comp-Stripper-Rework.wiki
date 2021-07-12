@@ -29,7 +29,7 @@
 * Converted `trigger_hurt_ghost` entities into regular `trigger_hurt` entities.
 
 ### Pill Cabinet Limit
-* Pill cabinets are limited to a maximum of 2 pills.
+* Pill cabinets are limited to a maximum of **2** pills.
 
 ### Door Prop Fixes
 * Fixed porta potty doors being unbreakable before they have been opened.
