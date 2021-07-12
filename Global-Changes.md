@@ -1,5 +1,5 @@
 ### Witch Removal
-* Removes scripted witch spawns from maps, e.g. Bride Witch on The Passing.
+* Removed scripted witch spawns from maps, e.g. Bride Witch on The Passing.
 > **Developer Note:** Disabled by default, uncomment the `Witch Removal` section in `global_filters.cfg` to enable.
 
 ### Entity Type Fixes
