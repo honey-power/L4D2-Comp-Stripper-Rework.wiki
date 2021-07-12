@@ -10,7 +10,7 @@
 
 ### Weapon Skins
 * Alternative weapon skins now have a chance of randomly spawning.
-    * Each supported weapon has a **5%** chance of spawning **1** weapon with an alternative skin.
+    * Each supported weapon has a **5%** chance of an alternative skin spawning **1** time in the map.
     * Weapons currently supported:
         * Crowbar
         * Cricket Bat
