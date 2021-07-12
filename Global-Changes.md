@@ -8,6 +8,14 @@
     * Ammo Piles (now set to 2)
     * Pain Pills (now set to 1)
 
+### Weapon Skins
+* Alternative weapon skins now have a chance of randomly spawning.
+    * There is a **5%** chance that **1** of each weapon will spawn with an alternative skin.
+    * Weapons currently supported:
+        * Crowbar
+        * Cricket Bat
+        * Magnum
+
 ### Weapon Spawns
 * Replaced T2 weapon spawns with T1 weapons.
     * `l4d2_weaponrules` is still required.
