@@ -3,7 +3,7 @@
 > **Developer Note:** Disabled by default, uncomment the `Witch Removal` section in `global_filters.cfg` to enable.
 
 ### Entity Type Fixes
-* Replaced all `prop_physics_multiplayer` entities with `prop_physics`.
+* Converted all `prop_physics_multiplayer` entities with `prop_physics` entities.
     * Some custom campaigns used this redundant entity type that serves no purpose in L4D2, which was preventing the physics prop changes below from being applied to them.
 * Made all forklifts start in their broken state to prevent physics issues when first hit by tanks.
 
