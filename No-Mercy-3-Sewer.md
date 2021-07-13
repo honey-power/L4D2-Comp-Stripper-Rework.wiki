@@ -62,6 +62,7 @@
 
 ### Nuisance & Quality of Life Changes
 * Fixed the fog by the burger tank causing tanks to lose rage even while they have sight.
+* Removed final fire particle effect after some time as it is not visible on low or medium shaders, and the damage trigger has been removed.
 * Added clipping on gas station debris to prevent getting stuck.
 
 ### Props
@@ -90,7 +91,7 @@
 * Reduced the damage of the lingering fire from the gas station explosion:
     * Initial damage per second: 5 (was 10).
     * Maximum damage per second: 15 (was 20).
-* Removed damage triggers from the gas station once the fire has disappeared.
+* Remove gas station damage trigger that lingers around long after the explosion.
 * Removed a redundant gas station damage trigger.
 
 ### Ladders
