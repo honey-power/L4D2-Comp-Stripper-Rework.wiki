@@ -58,6 +58,7 @@
 
 ### Nuisance & Quality of Life Changes
 * Added clipping to help players get into the escape vehicle without jumping.
+* Blocked LOS under buses in the truck depot.
 
 ### Props
 
