@@ -91,7 +91,7 @@
 * Reduced the damage of the lingering fire from the gas station explosion:
     * Initial damage per second: 5 (was 10).
     * Maximum damage per second: 15 (was 20).
-* Remove gas station damage trigger that lingers around long after the explosion.
+* Removed gas station damage trigger that lingers around long after the explosion.
 * Removed a redundant gas station damage trigger.
 
 ### Ladders
