@@ -53,6 +53,11 @@
 1. [Alleys](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Crash-Course-1-Alleys)
 2. [Truck Depot](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Crash-Course-2-Truck-Depot)
 ### Death Toll
+1. [Turnpike](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Death-Toll-1-Turnpike)
+2. [Drains](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Death-Toll-2-Drains)
+3. [Church](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Death-Toll-3-Church)
+4. [Town](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Death-Toll-4-Town)
+5. [Boathouse](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Death-Toll-5-Boathouse)
 ### Dead Air
 ### Blood Harvest
 1. [Woods](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Blood-Harvest-1-Woods)
