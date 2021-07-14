@@ -2,12 +2,12 @@
 
 `<img src="image" width="400">`
 
-### [Campaign] Maps
-1.
-2.
-3.
-4.
-5.
+### Death Toll Maps
+1. [Turnpike](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Death-Toll-1-Turnpike)
+2. [Drains](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Death-Toll-2-Drains)
+3. [Church](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Death-Toll-3-Church)
+4. [Town](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Death-Toll-4-Town)
+5. [Boathouse](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Death-Toll-5-Boathouse)
 
 <hr>
 
