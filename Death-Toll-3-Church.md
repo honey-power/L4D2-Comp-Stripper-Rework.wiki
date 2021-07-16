@@ -30,6 +30,7 @@
 
 ### Director & Event Modification
 * Made the 2 trees on the left side of the graveyard obscured spawns.
+<img src="https://i.imgur.com/fAv9UiA.jpeg" width="400">
 
 ### Saferoom Items
 
@@ -59,6 +60,8 @@
 * Fixed a window in the tower glowing like a hittable and being unbreakable.
 * Fixed the tower in the trainyard not blocking LOS.
 * Removed some breakable boards at the start of the walkway to open up a small reset.
+<img src="https://i.imgur.com/10AYno2.jpeg" width="400">
+
 * Allowed the breakable window in the shed by the church to be broken without opening the door.
 * Made the gravestones only breakable by tanks.
 * Blocked LOS in church window behind the map.
@@ -66,9 +69,16 @@
 
 ### Props
 * Added a bus after the trainyard.
+<img src="https://i.imgur.com/TAsaxWn.jpeg" width="400">
+
 * Added a rock outside the graveyard.
+<img src="https://i.imgur.com/qrvN6tF.jpeg" width="400">
+
 * Added a tree cluster near the start of the graveyard.
+<img src="https://i.imgur.com/Iy16HU3.jpeg" width="400">
+
 * Extended a wall column in the middle of the graveyard.
+<img src="https://i.imgur.com/hqJvLqp.jpeg" width="400">
 
 ### Ladder Attack Nerf
 
@@ -86,7 +96,15 @@
 
 ### Ladders
 * Added an infected ladder to climb on the silos in the trainyard.
+<img src="https://i.imgur.com/pIS68Bi.jpeg" width="400">
+
 * Added an infected ladder to climb on the graffiti building on the edge of the train yard.
+<img src="https://i.imgur.com/JpcKOiC.jpeg" width="400">
+
 * Added an infected ladder to climb up the side of the walkway in the trainyard.
+<img src="https://i.imgur.com/NZtFu9H.jpeg" width="400">
+
 * Added additional infected ladders to climb over the wall in the graveyard.
+<img src="https://i.imgur.com/OcEEcKj.jpeg" width="400">
+
 * Fixed a hard to use ladder on the crashed bus.
