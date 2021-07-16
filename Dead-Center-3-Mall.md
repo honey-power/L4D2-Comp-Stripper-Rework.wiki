@@ -38,7 +38,7 @@
 * The items on the standard path to the event through the store have been removed. This does not include the items in the Just For Kidz store itself.
 > **Developer Note:** Survivors can choose to shop for ammo, weapons and pills in the store if they need to.
 * Removed a script that caused natural hordes to spawn before the event.
-* Removed script that caused natural hordes to spawn after stopping the event.
+* Removed a script that caused natural hordes to spawn after stopping the event.
 
 ### Saferoom Items
 
