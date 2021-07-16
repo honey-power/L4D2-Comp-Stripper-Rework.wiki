@@ -30,7 +30,7 @@
 
 ### Map Items
 * Made the pistol spawn before the bridge room a multiple pickup spawn.
-* Made the guns before the bridge room always spawn and ensure both T1 guns always spawn.
+* Made the guns before the bridge room always spawn and ensured both T1 guns always spawn.
 * Removed pill spawns by the end saferoom.
 
 ### Ammo Piles
