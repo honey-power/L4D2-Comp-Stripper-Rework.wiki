@@ -1,7 +1,3 @@
-`> **Developer Note:**`
-
-`<img src="image" width="400">`
-
 ### Death Toll Maps
 1. [Turnpike](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Death-Toll-1-Turnpike)
 2. [Drains](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Death-Toll-2-Drains)
