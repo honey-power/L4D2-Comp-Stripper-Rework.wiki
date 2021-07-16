@@ -29,39 +29,64 @@
 <hr>
 
 ### Director & Event Modification
+* Made the 2 trees on the left side of the graveyard obscured spawns.
 
 ### Saferoom Items
 
 ### Map Items
+* Made the pistol spawn by the crashed bus a multiple pickup spawn.
+* Added an additional weapon spawn in the pill cabinet hut, and ensured both T1s spawn there.
 
 ### Ammo Piles
+* Added an ammo pile in the trainyard office.
 
 ### Hittables
+* Made 1 of the cars by the graveyard unhittable.
 
 ### Exploits Blocked
+* Blocked survivors from ledge hanging on an awning on the trainyard tower.
+* Blocked high tickrate jumps to get onto the walkway from below.
+* Blocked survivors from standing on the balcony in the church.
 
 ### Out of Bounds
+* Blocked infected from going out of bounds around the map.
+* Blocked survivors from going out of bounds by jumping on the building at the end of the trainyard.
 
 ### Stuck Spots
+* Prevented a perma-stuck spot on the barricade by the graveyard.
 
 ### Nuisance & Quality of Life Changes
+* Fixed a window in the tower glowing like a hittable and being unbreakable.
+* Fixed the tower in the trainyard not blocking LOS.
+* Removed some breakable boards at the start of the walkway to open up a small reset.
+* Allowed the breakable window in the shed by the church to be broken without opening the door.
+* Made the gravestones only breakable by tanks.
+* Blocked LOS in church window behind the map.
+* Removed filing cabinets in the saferoom that prevented the door from opening inwards.
 
 ### Props
+* Added a bus after the trainyard.
+* Added a rock outside the graveyard.
+* Added a tree cluster near the start of the graveyard.
+* Extended a wall column in the middle of the graveyard.
 
 ### Ladder Attack Nerf
 
 ### Map Sounds
+* Church bells fade out after a few seconds.
 
 ### Particles and Visual Effects
 
 ### Clips
+* Removed TLS clips after loading:
+    * Clip above Hersch building.
+    * Clip above building in trainyard, replaced.
 
 ### Triggers
 
 ### Ladders
-
-### [Map Specific Changes]
-
-<hr>
-
-### Spit Block
+* Added an infected ladder to climb on the silos in the trainyard.
+* Added an infected ladder to climb on the graffiti building on the edge of the train yard.
+* Added an infected ladder to climb up the side of the walkway in the trainyard.
+* Added additional infected ladders to climb over the wall in the graveyard.
+* Fixed a hard to use ladder on the crashed bus.
