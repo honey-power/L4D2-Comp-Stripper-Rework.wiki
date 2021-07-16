@@ -33,20 +33,45 @@
 ### Saferoom Items
 
 ### Map Items
+* Added a magnum on the car by the bridge.
+* Removed pills in the room above the end saferoom.
 
 ### Ammo Piles
+* Added an ammo pile near the tunnel entrance.
+* Added an ammo pile near the tunnel exit.
+* Made the ammo pile in the maintenance room always spawn.
 
 ### Hittables
+* Made the 2 cars by the saferoom unhittable.
+* Made 4 cars by the tunnel entrance unhittable.
 
 ### Exploits Blocked
+* Blocked survivors from being able to skip the ladder choke by jumping across the bridge.
+* Blocked survivors from standing on a clip at the end of the tunnel.
+* Blocked survivors from skipping to the end saferoom by jumping on some trees.
 
 ### Out of Bounds
+* Blocked out of bounds spots across the map.
 
 ### Stuck Spots
+* Blocked stuck spot on top of the truck in the car pile up.
+* Prevented stuck spots under lights in the sewer saferoom.
 
 ### Nuisance & Quality of Life Changes
+* Added clipping on rocks on the left side of the valley.
+* Blocked gap in wall at the ladder choke that could be seen through.
+* Solidified railing on the left side ladder.
+* Added clipping to stop players getting stuck on the broken wall near the start of the tunnel.
+* Added clipping on tire of overturned car in the tunnel.
+* Added clipping on pipe in the collapsed ceiling near the end of the tunnel.
+* Added clipping on some cracks in the wall at the end of the tunnel to stop survivors from getting stuck.
 
 ### Props
+* Added a rock in the back of the saferoom.
+<img src="https://i.imgur.com/qQqAZuB.jpeg" width="400">
+
+* Added a bus outside the saferoom.
+<img src="https://i.imgur.com/ATTyQnb.jpeg" width="400">
 
 ### Ladder Attack Nerf
 
@@ -55,13 +80,18 @@
 ### Particles and Visual Effects
 
 ### Clips
+* Removed TLS clips after loading:
+    * Clips above the tunnel entrance.
 
 ### Triggers
 
 ### Ladders
+* Added an infected ladder to climb on the cliff above the saferoom at the bridge.
+<img src="https://i.imgur.com/0T01mFM.jpeg" width="400">
 
-### [Map Specific Changes]
+* Fixed getting knocked off infected ladder on cliff by the bridge.
+* Fixed getting knocked off infected ladder on cliff by the end saferoom.
 
-<hr>
-
-### Spit Block
+### Tree Cards
+* Stopped tanks from hiding behind the tree cards on the left of the saferoom.
+<img src="https://i.imgur.com/X3U3mc5.jpeg" width="400">
