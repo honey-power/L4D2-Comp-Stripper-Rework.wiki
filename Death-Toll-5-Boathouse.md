@@ -54,7 +54,7 @@
 <img src="https://i.imgur.com/tTWwgcj.jpeg" width="400">
 
 * Added a rock in the back of the finale area by the hittable rock.
-<img src="" width="400">
+<img src="https://i.imgur.com/uv5O4XM.jpg" width="400">
 
 * Added a tall rock next to the docks.
 <img src="image" width="400">
