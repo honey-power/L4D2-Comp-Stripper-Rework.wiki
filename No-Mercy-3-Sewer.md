@@ -21,8 +21,9 @@
 <img src="https://i.imgur.com/Lfe1dOU.jpeg" width="400">
 <img src="https://i.imgur.com/AcNCTfx.jpeg" width="400">
 
-* The first ban range starts by the trucks after the burger tank and ends after entering the warehouse.
-* The second ban range starts at the stairs after the warehouse and ends shortly after the one way drop into the sewer.
+* The first ban range starts from the saferoom and ends near the burger tank exit.
+* The second ban range starts by the trucks after the burger tank and ends after entering the warehouse.
+* The last ban range starts at the stairs after the warehouse and ends shortly after the one way drop into the sewer.
 
 ### Event Horde Limit
 **Vanilla:** 2 horde waves <br>
