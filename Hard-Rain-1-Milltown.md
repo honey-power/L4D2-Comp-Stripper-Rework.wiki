@@ -17,7 +17,8 @@
 ### Tank Ban Range
 **Vanilla:** N/A  
 **Zonemod 1.9.X:** N/A  
-**Rework:** N/A  
+**Rework:** 0% - 20%
+* Ban range ends when survivors exit the burger tank.  
 
 ### Event Horde Limit
 **Vanilla:** N/A  
