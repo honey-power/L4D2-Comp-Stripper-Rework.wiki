@@ -7,8 +7,6 @@
 
 <hr>
 
-> **Developer Note:** There are no longer any inconsistencies between changes made to the daytime maps and the return maps, no more magically appearing fences, or exploits blocked in one version but not the other.<br>
-
 ### Distance Points
 **Vanilla:** 700  
 **Zonemod 1.9.X:** 400  
