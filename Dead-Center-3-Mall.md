@@ -69,7 +69,6 @@
 * Removed some glass panels around the event to help the infected.
 * Removed some glass panels around the end saferoom to help the infected.
 * Removed a glass panel that was inside another glass panel.
-> **Fun Fact:** This appears to be left over/cut content from when the map had a different, more dark aesthetic.
 
 ### Props
 * Added covers and props to various fences around the map.
