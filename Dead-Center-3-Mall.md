@@ -64,6 +64,7 @@
 ### Stuck Spots
 
 ### Nuisance & Quality of Life Changes
+* Made the office chair used for the return shortcut solid.
 * Added a platform to allow infected to reach the top floor from a ladder by the main event escalator.
 * Removed some glass panels around the event to help the infected.
 * Removed some glass panels around the end saferoom to help the infected.
