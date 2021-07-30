@@ -69,6 +69,7 @@
 * Added clipping on delivery van added by TLS to fix collsion issues.
 * Blocked LOS under the delivery van added by TLS.
 * Added the florist shop sign to the delivery van added by TLS.
+* Removed trash can in the middle of the street before the florist.
 * Removed garbage can in the parking lot before the offices.
 * Added clipping for infected on pavement tiles on event street.
 * Added clipping on shelving unit on the event street.
