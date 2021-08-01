@@ -57,6 +57,7 @@
 ### Stuck Spots
 
 ### Nuisance & Quality of Life Changes
+* Solidified police barricade by the crashed bus.
 * Added clipping to help players get into the escape vehicle without jumping.
 * Blocked LOS under buses in the truck depot.
 
