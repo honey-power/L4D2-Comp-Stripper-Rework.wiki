@@ -59,6 +59,11 @@
 4. [Town](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Death-Toll-4-Town)
 5. [Boathouse](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Death-Toll-5-Boathouse)
 ### Dead Air
+1. [Greenhouse](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dead-Air-1-Greenhouse)
+2. [Crane](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dead-Air-2-Crane)
+3. [Construction Site](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dead-Air-3-Construction-Site)
+4. [Terminal](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dead-Air-4-Terminal)
+5. [Runway](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dead-Air-5-Runway)
 ### Blood Harvest
 1. [Woods](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Blood-Harvest-1-Woods)
 2. [Tunnel](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Blood-Harvest-2-Tunnel)
