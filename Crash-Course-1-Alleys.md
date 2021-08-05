@@ -42,7 +42,7 @@
 
 ### Hittables
 * Reduced the number of hittables:
-    * Cars: From **44** to **26**
+    * Cars: From **44** to **24**
     * Dumpsters: From **24** to **16**
     * Forklifts: Unchanged (**3**)
 > **Developer Note:** While this may still seem like a lot of hittables, many of the remaining ones are in less accessible locations or are at the very end of the map where they won't see much use
