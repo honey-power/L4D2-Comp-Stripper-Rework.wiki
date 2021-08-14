@@ -1,7 +1,3 @@
-`> **Developer Note:**`
-
-`<img src="image" width="400">`
-
 ### Dead Air Maps
 1. [Greenhouse](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dead-Air-1-Greenhouse)
 2. [Crane](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dead-Air-2-Crane)
