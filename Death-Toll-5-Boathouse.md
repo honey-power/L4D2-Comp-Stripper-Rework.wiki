@@ -29,6 +29,7 @@
 ### Saferoom Items
 
 ### Map Items
+* Fixed finale pills disappearing.
 
 ### Ammo Piles
 * Made the ammo pile in the house after the saferoom always spawn.
