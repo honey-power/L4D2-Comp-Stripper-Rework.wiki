@@ -16,9 +16,8 @@ Depending on how your server loads confogl you will need to place the `mapinfo.t
 * `addons/sourcemod/configs/l4d2lib/`
 * **OR** wherever you previously loaded `mapinfo.txt` from
 
-The `boss_spawns.cfg` and `spit_block.cfg` files found in `cfg/cfgogl/` are loaded by adding the following commands to your server's config files:
-* `exec cfgogl/boss_spawns`
-* `exec cfgogl/spit_block`
+The `.cfg` files found in `cfg/cfgogl/` are loaded by adding the following commands to your server's config files:
+* Example: `exec cfgogl/boss_spawns`
 
 ### cfg/stripper/
 Add the files located in `cfg/stripper/` on this repo to `left4dead2/addons/stripper/`.
@@ -34,9 +33,8 @@ Create a folder for your config within `cfg/cfgogl/` and add the `mapinfo.txt` f
 For example: `cfg/cfgogl/zonemod/`<br>
 This file defines the map distance points and tank spawn blocking values.
 
-The `boss_spawns.cfg` and `spit_block.cfg` files found in `cfg/cfgogl/` are loaded by replacing the relevant sections in your config's `shared_settings.cfg` file with:
-* `exec cfgogl/boss_spawns`
-* `exec cfgogl/spit_block`
+The `.cfg` files found in `cfg/cfgogl/` are loaded by replacing the relevant sections in your config's `shared_settings.cfg` file with:
+* Example: `exec cfgogl/boss_spawns`
 
 This allows these fixes to be applied universally to all configs as a set of map changes, rather than config specific modifications.\
 For configs that want to use different settings, add a copy of these files to your config's folder and load them through the same method in the `shared_settings.cfg` file with the corrected file path.
