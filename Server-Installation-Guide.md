@@ -30,7 +30,7 @@ The files found in this repo are already located in the correct folders for inte
 
 ### cfg/cfgogl/
 Create a folder for your config within `cfg/cfgogl/` and add the `mapinfo.txt` file found on this repo to the folder, overwriting the existing file.<br>
-For example: `cfg/cfgogl/zonemod/`<br>
+* Example: `cfg/cfgogl/zonemod/`<br>
 This file defines the map distance points and tank spawn blocking values.
 
 The `.cfg` files found in `cfg/cfgogl/` are loaded by replacing the relevant sections in your config's `shared_settings.cfg` file with:
@@ -41,7 +41,7 @@ For configs that want to use different settings, add a copy of these files to yo
 
 ### cfg/stripper/
 Create a folder for your config within `cfg/stripper/` and add the `global_filters.cfg` file found on this repo to it.<br>
-For example: `cfg/stripper/zonemod/`
+* Example: `cfg/stripper/zonemod/`
 
 Add the `cfg/stripper/maps/` folder found on this repo to the same folder.<br>
-For example: `cfg/stripper/zonemod/maps/`
+* Example: `cfg/stripper/zonemod/maps/`
