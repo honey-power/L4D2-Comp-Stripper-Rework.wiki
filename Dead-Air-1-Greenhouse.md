@@ -43,6 +43,8 @@
 
 ### Exploits Blocked
 * Blocked survivors from standing on the greenhouse rafters.
+<img src="https://i.imgur.com/svYVIjl.jpeg" width="400">
+
 * Blocked survivors from getting on the greenhouse roof.
 * Blocked survivors from standing on the satellite dish roof.
 
@@ -59,7 +61,10 @@
 
 ### Props
 * Added a bookcase by the end saferoom.
+<img src="https://i.imgur.com/ot8C4wy.jpeg" width="400">
+
 * Added a sofa by the end saferoom.
+<img src="https://i.imgur.com/crxw4wN.jpeg" width="400">
 
 ### Ladder Attack Nerf
 
@@ -80,5 +85,10 @@
 ### Ladders
 * Added infected ladders to stop infected getting perma-stuck out of bounds below the greenhouse.
 * Added an infected ladder to climb on the building left of the plank crossing from the greenhouse side.
+<img src="https://i.imgur.com/FT7FloW.jpeg" width="400">
+
 * Added an infected ladder to climb on the roof to the left of the ladder choke.
+<img src="https://i.imgur.com/impy4GY.jpeg" width="400">
+
 * Added an infected ladder to get on the roof above the one way drop apartments.
+<img src="https://i.imgur.com/AjE3RCS.jpeg" width="400">
