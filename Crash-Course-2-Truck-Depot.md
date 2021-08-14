@@ -32,6 +32,7 @@
 ### Saferoom Items
 
 ### Map Items
+* Fixed finale pills disappearing.
 * Increased melee weapon spawn density.
 * Added a melee weapon in the warehouse opposite the saferoom.
 * Added a melee weapon in the back of the army truck before the alarm car.
