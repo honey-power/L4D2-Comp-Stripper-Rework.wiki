@@ -12,56 +12,73 @@
 <hr>
 
 ### Distance Points
-**Vanilla:** <br>
-**Zonemod 1.9.X:** <br>
-**Rework:** <br>
+**Vanilla:** 400<br>
+**Zonemod 1.9.X:** 300<br>
+**Rework:** 300<br>
 
 ### Tank Ban Range
-**Vanilla:** <br>
-**Zonemod 1.9.X:** <br>
-**Rework:** <br>
+**Vanilla:** N/A<br>
+**Zonemod 1.9.X:** N/A<br>
+**Rework:** N/A<br>
 
 ### Event Horde Limit
-**Vanilla:** <br>
-**Zonemod 1.9.X:** <br>
-**Rework:** <br>
+**Vanilla:** N/A<br>
+**Zonemod 1.9.X:** N/A<br>
+**Rework:** N/A<br>
 
 <hr>
 
 ### Director & Event Modification
 
 ### Saferoom Items
+* Allowed the chrome and silenced SMG to spawn in the saferoom.
 
 ### Map Items
+* Added a melee weapon spawn in the apartment after the one way drop.
 
 ### Ammo Piles
+* Added an ammo pile in the apartment after the one way drop.
 
 ### Hittables
 
 ### Exploits Blocked
+* Blocked survivors from standing on the greenhouse rafters.
+* Blocked survivors from getting on the greenhouse roof.
+* Blocked survivors from standing on the satellite dish roof.
 
 ### Out of Bounds
 
 ### Stuck Spots
 
 ### Nuisance & Quality of Life Changes
+* Added clipping on the greenhouse roof supports above the saferoom area.
+* Added clipping on the broken water tower.
+* Added clipping on electrical box above ladder by the one way drop, replaces TLS clip.
+* Added clipping on trash bags below a ladder by the end saferoom.
+* Added Clipping on hotel entrance windows to stop players getting stuck.
 
 ### Props
+* Added a bookcase by the end saferoom.
+* Added a sofa by the end saferoom.
 
 ### Ladder Attack Nerf
 
 ### Map Sounds
+* Removed the plane sound from the intro.
 
 ### Particles and Visual Effects
 
 ### Clips
+* Remove TLS clips:
+    * Clips on the greenhouse roof.
+    * Clips on the water tower roof.
+    * Clip on ladder by one way drop.
+    * Clips on roof near end saferoom.
 
 ### Triggers
 
 ### Ladders
-
-### [Map Specific Changes]
-
-<hr>
-
-### Spit Block
+* Added infected ladders to stop infected getting perma-stuck out of bounds below the greenhouse.
+* Added an infected ladder to climb on the building left of the plank crossing from the greenhouse side.
+* Added an infected ladder to climb on the roof to the left of the ladder choke.
+* Added an infected ladder to get on the roof above the one way drop apartments.
