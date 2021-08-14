@@ -31,7 +31,7 @@
 ### Saferoom Items
 
 ### Map Items
-* Fixed issues with additional pills spawning and finale pills disappearing.
+* Fixed finale pills disappearing.
 
 ### Ammo Piles
 
