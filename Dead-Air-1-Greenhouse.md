@@ -55,7 +55,7 @@
 * Added clipping on the broken water tower.
 * Added clipping on electrical box above ladder by the one way drop, replaces TLS clip.
 * Added clipping on trash bags below a ladder by the end saferoom.
-* Added Clipping on hotel entrance windows to stop players getting stuck.
+* Added clipping on hotel entrance windows to stop players getting stuck.
 
 ### Props
 * Added a bookcase by the end saferoom.
