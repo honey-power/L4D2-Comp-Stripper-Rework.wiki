@@ -32,6 +32,7 @@
 ### Saferoom Items
 
 ### Map Items
+* Fixed finale pills disappearing.
 * Made the gun in the back of the pickup truck by the one way drop spawn in versus.
 
 ### Ammo Piles
