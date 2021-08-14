@@ -34,7 +34,7 @@
 * Reworked the metal detector gauntlet event:
     * Significantly reduced the intensity of the horde during the event.
     * Added a button to end the event early.
-    * The event will also end if the survivors reach the saferoom without pressing the button.
+* The event will end when the survivors reach the saferoom (regardless of the added button).
 
 ### Saferoom Items
 
