@@ -35,6 +35,7 @@
 ### Saferoom Items
 
 ### Map Items
+* Fixed finale pills disappearing.
 
 ### Ammo Piles
 
