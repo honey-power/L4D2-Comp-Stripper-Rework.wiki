@@ -70,7 +70,7 @@
 ### Particles and Visual Effects
 
 ### Clips
-* Remove TLS clips:
+* Removed TLS clips:
     * Clips on the greenhouse roof.
     * Clips on the water tower roof.
     * Clip on ladder by one way drop.
