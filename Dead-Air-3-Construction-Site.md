@@ -43,6 +43,8 @@
 
 ### Hittables
 * Removed **1** of the dumpsters by the saferoom.
+<img src="https://i.imgur.com/zhmBiGw.jpeg" width="400">
+
 * Made the pickup truck before the power station unhittable.
 * Removed the forklift in the room before the airport entrance.
 * Made the **2** taxis outside the parking lot unhittable.
@@ -67,16 +69,35 @@
 
 ### Props
 * Added boxes outside the starting saferoom.
+<img src="https://i.imgur.com/7QnXgqK.jpeg" width="400">
+
 * Added a ramp on one way drop fence by the saferoom.
-* Added wire spools in red room before the airport entrance, in place of the removed forklift.
+<img src="https://i.imgur.com/ljHUWxq.jpeg" width="400">
+
+* Added wire spools in boiler room before the airport entrance, in place of the removed forklift.
+<img src="https://i.imgur.com/qj0rgYG.jpeg" width="400">
+
 * Added boxes on the parking lot ramp.
+<img src="https://i.imgur.com/B3j55J4.jpeg" width="400">
+
 * Added fences blocking the path after the ramp in the garage to force survivors around on a longer path.
+<img src="https://i.imgur.com/tJyxhNh.jpeg" width="400">
+<img src="https://i.imgur.com/CAUOwb2.jpeg" width="400">
+
 * Added concrete bags before the terminal walkway.
+<img src="https://i.imgur.com/A42SReF.jpeg" width="400">
+
 * Added boxes on the terminal walkway.
 * Added phone booths on the terminal walkway.
 * Added a vending machine on the terminal walkway.
+<img src="https://i.imgur.com/SOs49DI.jpeg" width="400">
+
 * Added an airport desk on the terminal walkway.
+<img src="https://i.imgur.com/uVi1VoQ.jpeg" width="400">
+
 * Added an ATM and departures board by the end saferoom.
+<img src="https://i.imgur.com/gkxbD2D.jpeg" width="400">
+
 * Added plates to block LOS on walkway doors.
 * Added crates in room next to end saferoom.
 
@@ -98,8 +119,19 @@
 
 ### Ladders
 * Added a ladder to allow survivors to get back over the fence at the one way drop.
+<img src="https://i.imgur.com/dn0x7Tz.jpeg" width="400">
+
 * Added an infected ladder to prevent a perma-stuck spot behind the saferoom.
 * Added infected ladders to climb up the scaffolding holdout area.
+<img src="https://i.imgur.com/S8aoM2n.jpeg" width="400">
+<img src="https://i.imgur.com/3UgcEGs.jpeg" width="400">
+<img src="https://i.imgur.com/2jIcv96.jpeg" width="400">
+
 * Added an infected ladder to climb over fence behind the power station by the van.
+<img src="https://i.imgur.com/Wz8Y6VP.jpeg" width="400">
+
 * Added an infected ladder to climb on the airport roof by the crashed van.
+<img src="https://i.imgur.com/Voktxlv.jpeg" width="400">
+
 * Added an infected ladder to climb on the garage roof by the alarm car.
+<img src="https://i.imgur.com/jyTQgmo.jpeg" width="400">
