@@ -28,7 +28,7 @@
 * Ensured a shotgun and SMG will always spawn in the saferoom.
 
 ### Map Items
-* Fixed all items disappearing on the second round.
+* Fixed finale pills disappearing.
 
 ### Ammo Piles
 * Added an ammo pile in the shop that connects to The Sacrifice at the top of the ramp.
