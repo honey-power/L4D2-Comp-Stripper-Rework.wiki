@@ -47,7 +47,7 @@ There are **5** main goals that changes should be designed to meet:
 * Rather than blocking "unfair" spots where infected cannot reach survivors easily, consider adding infected counter play for those spots.
     * Now that new infected ladders can be added that allow infected to reach any part of a map, blocking these spots is less necessary.
     * Where there is no good way to improve infected access to these spots they can be blocked, but care should be taken to not restrict survivor positioning too much.
-* Variety and creative use of player map knowledge should always be encouraged.
+* Variety and creative use of a player's map knowledge should always be encouraged.
     * In particular, try to prevent tank play from becoming stale or power creeping an area for infected through too many changes.
 
 ### Player understanding and perception
