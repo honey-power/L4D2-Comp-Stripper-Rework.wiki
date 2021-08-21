@@ -47,20 +47,20 @@ There are **5** main goals that changes should be designed to meet:
 * Rather than blocking "unfair" spots where infected cannot reach survivors easily, consider adding infected counter play for those spots.
     * Now that new infected ladders can be added that allow infected to reach any part of a map, blocking these spots is less necessary.
     * Where there is no good way to improve infected access to these spots they can be blocked, but care should be taken to not restrict survivor positioning too much.
-* Variety and creative use of a player's map knowledge should always be encouraged.
+* Variety and creative use of a player's map knowledge should be encouraged.
     * In particular, try to prevent tank play from becoming stale or power creeping an area for infected through too many changes.
 
 ### Player understanding and perception
 * Players should immediately understand what to do in the map.
     * Players should **always** know how to progress through a map.
-    * Players should not require someone else to explain to them how the new change functions.
-    * Competitive configs should be immediately accessible to someone without meta knowledge of changes to maps.
-    * Players should not be _**consistently**_ surprised by something that is changed in the map (being surprised the first time or two is expected).
+    * Players should not require someone else to explain to them how a new change functions.
+    * Competitive configs should be immediately accessible to someone without meta knowledge of changes to maps by the config.
+    * Players should not _**consistently**_ be surprised by something that is changed in the map (being surprised the first time or two is expected).
 * Changes that deviate too far from how any official map functions should be avoided.
     * Exceptions can be made if the change is implemented in a very clear, polished, and well designed way.
-    * Avoid adding new types of interactions, complicated new events, or pathing that is not instantly clear to the player or clearly telegraphed with visual / audio additions.
-    * Changes that deviate from this principle can negatively affect player and _**viewer**_ perception of competitive configs, and also deter new players.
-* Avoid removing "official" changes or designs where possible.
+    * Avoid adding new types of interactions, complicated new events, or pathing that is not instantly clear to the player or clearly telegraphed with visual / audio cues.
+    * Changes that deviate from this principle can negatively affect player and _**viewer**_ perception of competitive configs, and also deter players that are new to competitive configs.
+* Avoid removing "official" changes / intended map design where possible.
     * Time should be allowed for meta to develop around changes from official updates before deciding that they are bad and should be removed.
     * Changes should be considered critically and objectively, and not based solely on player demands and complaints.
     * Consistency and existing knowledge is important, especially for newer players.
@@ -93,7 +93,7 @@ There are **5** main goals that changes should be designed to meet:
     * Large numbers of props could affect performance on weaker PCs, by default dynamic props seem to always render regardless of range or **[visleaf](https://developer.valvesoftware.com/wiki/Visleaf)**.
     * Source engine maps can only contain a **[limited](https://developer.valvesoftware.com/wiki/Entity_limit)** number of entities, going over these limits can cause instability or crashes. Some official maps are already dangerously close to these limits.
 * Where Stripper:Source or other more reliable solutions are available, plugins or other mods should be avoided as they can cause unintended or unnoticed issues, while Stripper is 100% issue free when used correctly.
-* Directly modifying the official mapfixes vscripts should **always** be avoided where possible. Changes from these scripts can easily be removed or reverted using Stripper.
+* Directly modifying the official `anv_` VScripts should **always** be avoided where possible. Changes from these scripts can easily be removed or reverted using Stripper.
     * Modifying any of these files **will** cause issues when further updates are made to the game as any local modifications will overwrite the updated files.
 
 
