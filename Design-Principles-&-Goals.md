@@ -37,7 +37,7 @@ There are **5** main goals that changes should be designed to meet:
 * Props placed as pseudo infected ladders should be avoided where they restrict survivor movement, unless the prop is also intended to be used as a spawn or used by the survivors in some way.
 * All skill levels should be considered when making changes.
 * Distance points should reflected **both** the difficulty and length of the map, as well as how the map compares to the rest of the maps in the campaign.
-* Tank spawn ranges should be opened up as much as possible where they don't cause issues to increase variety and encourage different strategies.
+* Ideally tank spawn ranges shouldn't be blocked unless nothing can be done to make those ranges fair for both teams.
 
 ### Exploit prevention and fairness
 * Exploits that are known and actively being abused that provide a definite unfair advantage for one team should be blocked.
