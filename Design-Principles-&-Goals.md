@@ -14,7 +14,7 @@ There are **5** main goals that changes should be designed to meet:
 5. Quality control
 
 ## Principles
-###
+### General
 * Observe how players adapt to changes and make adjustments as necessary.
     * Give time for players to familiarize themselves with changes before making further adjustments.
     * Sometimes a change will not always play out how you thought it might, or may even go unnoticed by most players.
