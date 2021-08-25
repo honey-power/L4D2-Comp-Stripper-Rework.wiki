@@ -32,6 +32,7 @@
 
 ### Ammo Piles
 * Added an ammo pile in the lobby kitchen area.
+* Added an ammo pile after the elevator.
 
 ### Hittables
 
@@ -63,9 +64,6 @@
 * Made the vents in the elevator area break when player infected stand on them.
 
 ### Ladders
-* Infected ladder on other side of the lobby.
-<img src="https://i.imgur.com/ZKBVH1F.jpeg" width="400">
-
 * Infected ladder to climb into collapsed ceiling by the elevator.
 <img src="https://i.imgur.com/VJg4yZL.jpeg" width="400">
 
