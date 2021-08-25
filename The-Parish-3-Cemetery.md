@@ -50,6 +50,8 @@
     * Other nearby ammo piles will no longer spawn as they no longer serve a purpose.
 
 ### Hittables
+* Added a hittable car behind the fence outside the saferoom.
+<img src="https://i.imgur.com/wI6R3u1.jpeg" width="400">
 
 ### Exploits Blocked
 * Blocked survivors from standing on the fence next to the saferoom.
