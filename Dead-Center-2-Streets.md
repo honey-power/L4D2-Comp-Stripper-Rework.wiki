@@ -64,9 +64,9 @@
 * Blocked infected going too far out of bounds behind the street at the underpass near the start.
 
 ### Stuck Spots
-Blocked a stuck spot on top of the saferoom door barricade.
-Prevented a stuck spot on top of the saferoom photocopier.
-Prevented a stuck spot on top of the Save 4 Less photocopier.
+* Blocked a stuck spot on top of the saferoom door barricade.
+* Prevented a stuck spot on top of the saferoom photocopier.
+* Prevented a stuck spot on top of the Save 4 Less photocopier.
 
 ### Nuisance & Quality of Life Changes
 * Made all of the red trashbags on the map solid.
