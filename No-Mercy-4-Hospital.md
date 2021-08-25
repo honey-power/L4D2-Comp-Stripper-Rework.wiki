@@ -64,9 +64,8 @@
 * Made the vents in the elevator area break when player infected stand on them.
 
 ### Ladders
-* Infected ladder to climb into collapsed ceiling by the elevator.
+* Added an infected ladder to climb into collapsed ceiling by the elevator.
 <img src="https://i.imgur.com/VJg4yZL.jpeg" width="400">
 
-* Infected ladders to climb over scaffolding after the elevator.
+* Added an infected ladder to climb over scaffolding after the elevator.
 <img src="https://i.imgur.com/zSGbW0t.jpeg" width="400">
-<img src="https://i.imgur.com/JcvDSle.jpeg" width="400">
