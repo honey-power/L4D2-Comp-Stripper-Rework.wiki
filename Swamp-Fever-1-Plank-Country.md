@@ -62,7 +62,9 @@
 * Blocked infected from going out of bounds by the end saferoom.
 
 ### Stuck Spots
-* Prevented players from getting perma-stuck in a bush behind the gas station
+* Prevented players from getting perma-stuck in a bush behind the gas station.
+* Prevented getting stuck on top of the photocopier in the store by the event.
+* Prevented a stuck spot on the radiator in the store by the event.
 
 ### Nuisance & Quality of Life Changes
 * Blocked LOS under _**40**_ floating trees.
