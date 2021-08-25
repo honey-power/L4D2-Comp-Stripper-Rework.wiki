@@ -68,7 +68,8 @@
 * Removed the storm effect from the map, which also prevents a glitch where the storm becomes permanently active.
 
 ### Clips
-* Fixed issues with hittable physics near the generator by the burger tank.
+* Replaced angled clips on the generator by the burger tank that cause issues with hittables.
+* Replaced and improved Valve's commentary blockers on trees and shrubs.
 
 ### Triggers
 
