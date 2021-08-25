@@ -37,6 +37,7 @@
 
 ### Ammo Piles
 * Added an ammo pile on the table by the playground.
+* Added an ammo pile on porch by the raised up house at the end of the street.
 * Added an ammo pile on the tarp covered boxes by the garage sale / treehouse.
 
 ### Hittables
@@ -98,6 +99,7 @@
 
 ### Clips
 * Removed the clip on the white fence by the garage sale from the Last Stand update, replaced it with a more precise clip.
+* Replaced and improved Valve's commentary blockers on trees and shrubs.
 
 ### Triggers
 
