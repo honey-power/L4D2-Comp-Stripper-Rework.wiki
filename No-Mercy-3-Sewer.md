@@ -62,6 +62,7 @@
 ### Stuck Spots
 * Prevented a perma-stuck spot behind the gas station / garages.
 * Blocked a stuck spot on the warehouse roof.
+* Prevented a stuck spot on a desk in the warehouse offices.
 
 ### Nuisance & Quality of Life Changes
 * Fixed the fog by the burger tank causing tanks to lose rage even while they have sight.
