@@ -50,7 +50,6 @@
 ### Exploits Blocked
 * Blocked survivors from standing on both of the white trucks.
 * Blocked survivors from climbing up all the generator poles.
-* Blocked survivors from standing on the edge of the tent at the start of the map.
 * Blocked survivors from standing on the hedges at the start of the map.
 * Blocked survivors from standing on the electrical box outside before the one way drop.
 * Blocked surviors from standing on the hedge up the stairs after the one way drop.
