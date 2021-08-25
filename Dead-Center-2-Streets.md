@@ -28,11 +28,10 @@
 <hr>
 
 ### Director & Event Modification
+* Reduced the intensity of the event horde slightly.
+
 * Moved the cola to a new location outside the store room in the middle of the store.
 <img src="https://i.imgur.com/t8piKWK.jpg" width="400">
-
-* Added a crate as an alternative way up the stairs at the gun store exit.
-<img src="https://i.imgur.com/BwI3dcp.jpg" width="400">
 
 * Enabled 2 alarm cars after the event.
 
@@ -40,7 +39,6 @@
 
 ### Map Items
 * Added pickups for all of the alternative weapon skins in the gun store.
-* Added the Counter Strike: Source weapons to the gun store.
 
 ### Ammo Piles
 
@@ -67,7 +65,8 @@
 
 ### Stuck Spots
 Blocked a stuck spot on top of the saferoom door barricade.
-Blocked a stuck spot on top of the saferoom photocopier.
+Prevented a stuck spot on top of the saferoom photocopier.
+Prevented a stuck spot on top of the Save 4 Less photocopier.
 
 ### Nuisance & Quality of Life Changes
 * Made all of the red trashbags on the map solid.
@@ -96,6 +95,9 @@ Blocked a stuck spot on top of the saferoom photocopier.
 * Added boxes to the walkway before the gun store.
 * Added a billboard by the walkway before the gun store.
 <img src="https://i.imgur.com/OBEa8ZB.jpg" width="400">
+
+* Added a crate as an alternative way up the stairs at the gun store exit.
+<img src="https://i.imgur.com/BwI3dcp.jpg" width="400">
 
 * Added a bus and concrete blocks after the event.
 <img src="https://i.imgur.com/60IOxrb.jpeg" width="400">
