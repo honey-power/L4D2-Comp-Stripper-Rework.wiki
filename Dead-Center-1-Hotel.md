@@ -66,7 +66,7 @@
 ### Stuck Spots
 * Blocked a stuck spot on top of the suitcase pile before the kitchen.
 * Blocked a stuck spot on top of the saferoom door barricade.
-* Blocked a stuck spot on top of the saferoom photocopier.
+* Prevented a stuck spot on top of the saferoom photocopier.
 
 ### Nuisance & Quality of Life Changes
 * Removed the window by the elevator that can occasionally prevent death charges and ledge hangs.
@@ -78,10 +78,18 @@
 
 * Added a vending machine in the room before the elevator for spawns.
 * Added some vending machines to the banquet hall for some extra spawns.
-* Added some extra props by the end saferoom for spawns.
-    * Pictured: Baggage cart, dressers, hotel chair, luggage pile.
+* Added drinks machines behind the check-in desk by the end saferoom.
+<img src="https://i.imgur.com/WwhBFYF.jpeg" width="400">
 
-<img src="https://i.imgur.com/OfjcNPu.jpeg" width="400"> <img src="https://i.imgur.com/fhUBUxq.jpg" width="400"> <img src="https://i.imgur.com/WPvzwSU.jpg" width="400">
+* Added a baggage cart by the end saferoom.
+* Added dressers by the end saferoom.
+<img src="https://i.imgur.com/OfjcNPu.jpeg" width="400">
+
+* Added a hotel chair by the end saferoom.
+<img src="https://i.imgur.com/fhUBUxq.jpg" width="400">
+
+* Added a luggage pile by the end saferoom
+<img src="https://i.imgur.com/WPvzwSU.jpg" width="400">
 
 ### Ladder Attack Nerf
 
