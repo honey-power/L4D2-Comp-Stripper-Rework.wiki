@@ -62,9 +62,11 @@
 
 ### Stuck Spots
 * Added an auto crouch trigger on top of the stairs leading to the pool room to prevent a stuck spot.
+* Blocked stuck spots on out of bounds roofs by the final street.
 
 ### Nuisance & Quality of Life Changes
 * Clipped around the tree and plants to the left of the saferoom to stop players getting stuck as much.
+* Solidified some non-solid window props on various roofs.
 * Ghost SI can now access the breakable rooms by the event drop at all times.
 * Clipped a plant pot under a ladder at the event to make it easier to climb on.
 * Added a railing on a balcony after the event to indicate an invisible clip there.
