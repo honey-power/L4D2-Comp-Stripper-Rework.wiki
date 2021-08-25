@@ -44,13 +44,14 @@
 
 ### Map Items
 * Removed an impossible to reach item spawn at the start of the map.
-* Added guareneteed shotgun and SMG spawns to the back corner before the event path.
+* Added guaranteed shotgun and SMG spawns to the back corner before the event path.
 * The pill cabinet on the lower event route has been moved to the hallway on the other side of the wall from the room it was in.
 
 ### Ammo Piles
 * Added an ammo pile by the gun spawn after the 2nd set of escalators.
 * Added an ammo pile on the boxes after the stairs on the event path.
 * Ammo is now available in the Just For Kidz store at the event (was removed in previous configs).
+* Added an ammo pile before the button at the end of the event.
 
 ### Hittables
 * Moved the hand truck at the start of the event path to a less obtrusive position.
@@ -80,7 +81,7 @@
 <img src="https://i.imgur.com/RtXJkhM.jpg" width="400">
 
 * Added a vending machine to help survivors return back over the drop.
-* Added kiosks by the escalator leading to the end saferoom.
+* Added kiosks around the floors by the end saferoom.
 * Added some boxes and plywood by the end saferoom.
 
 ### Ladder Attack Nerf
@@ -95,12 +96,10 @@
 ### Triggers
 
 ### Ladders
-* Added ladders to climb over some of the added in props.
 
 ### End Saferoom Route Reword
 * The path survivors must take to reach the end saferoom has been extended, forcing them to loop around the middle floor to reach the escalator.
 * The small gap in the fences where survivors enter the room has been blocked.
-* Added kiosks along the new route for spawns.
-<img src="https://i.imgur.com/NAh9NCi.jpeg" width="400">
+<img src="https://i.imgur.com/dVv5hiK.jpeg" width="400">
 
 <hr>
