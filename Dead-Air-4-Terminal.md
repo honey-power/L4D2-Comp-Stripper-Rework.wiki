@@ -29,12 +29,7 @@
 
 ### Director & Event Modification
 * Removed scripted common spawns from both events.
-* Reworked the metal detector gauntlet event:
-    * Significantly reduced the intensity of the horde during the event.
-    * Added a button to end the event early.
-<img src="https://i.imgur.com/SuQ3viG.jpeg" width="400">
-
-* The event will end when the survivors reach the saferoom (regardless of the added button).
+* The metal detector event will end when the survivors reach the saferoom (if event is enabled).
 
 ### Saferoom Items
 
