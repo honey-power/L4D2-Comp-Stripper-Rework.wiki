@@ -166,6 +166,7 @@
 * Added an infected ladder to climb on the slanted room in Kiddyland.
 * Added infected ladders to the opposite sides of the Kiddyland telephone poles.
 * Added an infected ladder to climb on the group of tents before the alley in Kiddyland.
+* Added an infected ladder to climb up the platform at the top of the slide.
 * Added an infected ladder to climb on the hotdog stand by the slide.
 > **Developer Note:** Survivors can jump on the hotdog stand legitimately, so the ladder allow infected to reach the survivors here instead of blocking it.
 * Added an infected ladder to climb over the carousel fence from the inside.
@@ -193,7 +194,5 @@
 <img src="https://i.imgur.com/Nie41ED.jpg" width="400">
 
 * Added a potential pill spawn to one of the game buildings.
-
-> **Fun Fact:** This area was intented to be part of the scavenge map on Fairgrounds, but many of the maps for the other gamemodes on Dark Carnival were not finished before L4D2's release.
 
 <hr>
