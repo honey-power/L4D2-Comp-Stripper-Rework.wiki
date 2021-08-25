@@ -51,6 +51,7 @@
 
 ### Ammo Piles
 * Added an ammo pile by the event button.
+* Added an ammo pile inside the CEDA trailer.
 
 ### Hittables
 * Made the car outside saferoom unhittable.
