@@ -97,13 +97,17 @@ Blocked a stuck spot on top of the saferoom photocopier.
 * Added a billboard by the walkway before the gun store.
 <img src="https://i.imgur.com/OBEa8ZB.jpg" width="400">
 
-* Added a crashed bus after the event.
-<img src="https://i.imgur.com/LE4BoS5.jpeg" width="400">
+* Added a bus and concrete blocks after the event.
+<img src="https://i.imgur.com/60IOxrb.jpeg" width="400">
 
-* Added some props by the end saferoom for extra spawns.
-    * Pictured: Bus, hedges, van.
+* Added a bus near the first tent by the end saferoom.
+<img src="https://i.imgur.com/vBWe4g4.jpg" width="400">
 
-<img src="https://i.imgur.com/vBWe4g4.jpg" width="400"> <img src="https://i.imgur.com/0ChoSAY.jpeg" width="400"> <img src="https://i.imgur.com/dkLVKXB.jpg" width="400">
+* Added hedges in the middle of the parking lot by the end saferoom.
+<img src="https://i.imgur.com/0ChoSAY.jpeg" width="400">
+
+* Added a van by the end saferoom
+<img src="https://i.imgur.com/dkLVKXB.jpg" width="400">
 
 ### Ladder Attack Nerf
 
