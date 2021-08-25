@@ -112,6 +112,9 @@
 * Added an infected ladder to climb on to the pipe at the ramp drop return point.
 <img src="https://i.imgur.com/2KS5ItJ.jpg" width="400">
 
+* Added an infected ladder to climb up at the ramp drop.
+<img src="https://i.imgur.com/JCfNjFy.jpeg" width="400">
+
 * Added an infected ladder to get on the gas station roof without jumping over some props.
 * Added a survivor ladder at the back of the gas station.
 <img src="https://i.imgur.com/oqRVORE.jpg" width="400">
