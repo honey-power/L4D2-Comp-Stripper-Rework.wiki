@@ -82,9 +82,6 @@
 ### Triggers
 
 ### Ladders
-* Added an infected ladder to climb on the cliff above the saferoom at the bridge.
-<img src="https://i.imgur.com/0T01mFM.jpeg" width="400">
-
 * Fixed getting knocked off infected ladder on cliff by the bridge.
 * Fixed getting knocked off infected ladder on cliff by the end saferoom.
 
