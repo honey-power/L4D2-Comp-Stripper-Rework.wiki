@@ -20,7 +20,7 @@
 **Zonemod 1.9.X:** N/A<br>
 **Rework:** 82% - 100%<br>
 * Ban range starts just before the event.
-<img src="image" width="400">
+<img src="https://i.imgur.com/dbzQK7R.jpeg" width="400">
 
 ### Event Horde Limit
 **Vanilla:** N/A<br>
