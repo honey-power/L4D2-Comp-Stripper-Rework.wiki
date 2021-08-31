@@ -1,7 +1,3 @@
-`> **Developer Note:**`
-
-`<img src="image" width="400">`
-
 ### Cold Stream Maps
 1. [Alpine Creek](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Cold-Stream-1-Alpine-Creek)
 2. [South Pine Bridge](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Cold-Stream-2-South-Pine-Bridge)
