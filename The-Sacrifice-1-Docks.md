@@ -61,3 +61,4 @@
 ### Triggers
 
 ### Ladders
+* Added an infected ladder to climb on slanted roof by the burning barricade.
