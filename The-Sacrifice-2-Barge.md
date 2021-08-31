@@ -51,6 +51,7 @@
 
 ### Nuisance & Quality of Life Changes
 * Clipped a fallen lamp post before open water section to stop players from getting stuck.
+* Added missing glass to vehicles.
 
 ### Props
 
