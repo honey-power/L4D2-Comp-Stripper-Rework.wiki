@@ -68,6 +68,11 @@
 3. [Bridge](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Blood-Harvest-3-Bridge)
 4. [Train Station](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Blood-Harvest-4-Train-Station)
 5. [Farmhouse](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Blood-Harvest-5-Farmhouse)
+### Cold Stream
+1. [Alpine Creek](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Cold-Stream-1-Alpine-Creek)
+2. [South Pine Bridge](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Cold-Stream-2-South-Pine-Bridge)
+3. [Memorial Bridge](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Cold-Stream-3-Memorial-Bridge)
+4. [Cut Throat Creek](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Cold-Stream-4-Cut-Throat-Creek)
 ### The Last Stand
 1. [Junkyard](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/The-Last-Stand-1-Junkyard)
 2. [Lighthouse](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/The-Last-Stand-2-Lighthouse)
