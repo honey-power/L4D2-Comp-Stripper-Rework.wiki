@@ -20,6 +20,7 @@
 **Zonemod 1.9.X:** N/A <br>
 **Rework:** 87% - 100% <br>
 * Ban range starts just before the one way drop at the end of the map.
+<img src="https://i.imgur.com/zypFQg2.jpeg" width="400">
 
 ### Event Horde Limit
 **Vanilla:** N/A <br>
