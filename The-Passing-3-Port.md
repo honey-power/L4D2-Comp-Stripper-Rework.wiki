@@ -44,6 +44,7 @@
 
 ### Nuisance & Quality of Life Changes
 * Disabled the jukebox to prevent trolling.
+* Solidified awning on the store.
 
 ### Props
 
