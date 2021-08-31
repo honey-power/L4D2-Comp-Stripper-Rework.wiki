@@ -11,31 +11,37 @@
 <hr>
 
 ### Distance Points
-**Vanilla:** <br>
-**Zonemod 1.9.X:** <br>
-**Rework:** <br>
+**Vanilla:** 800<br>
+**Zonemod 1.9.X:** 800<br>
+**Rework:** 600<br>
 
 ### Tank Ban Range
-**Vanilla:** <br>
-**Zonemod 1.9.X:** <br>
-**Rework:** <br>
+**Vanilla:** N/A<br>
+**Zonemod 1.9.X:** N/A<br>
+**Rework:** N/A<br>
 
 ### Event Horde Limit
-**Vanilla:** <br>
-**Zonemod 1.9.X:** <br>
-**Rework:** <br>
+**Vanilla:** N/A<br>
+**Zonemod 1.9.X:** No Event<br>
+**Rework:** N/A<br>
 
 <hr>
 
 ### Director & Event Modification
+* Removed the tank spawn by the escape vehicle.
 
 ### Saferoom Items
 
 ### Map Items
+* Removed item spawns throughout the map.
+* Added 2 guaranteed pill spawns by the tank at the drop.
 
 ### Ammo Piles
 
 ### Hittables
+* Removed the original hittable log.
+* Removed TLS hittable log.
+* Added a new log on top of the cliff.
 
 ### Exploits Blocked
 
@@ -44,23 +50,21 @@
 ### Stuck Spots
 
 ### Nuisance & Quality of Life Changes
+* Solidified trash bags by the escape vehicle.
 
 ### Props
 
 ### Ladder Attack Nerf
 
 ### Map Sounds
+* Removed chopper sounds.
 
 ### Particles and Visual Effects
+* Removed smoke particles.
 
 ### Clips
 
 ### Triggers
+* Removed infected kill/push triggers by the helicopter.
 
 ### Ladders
-
-### [Map Specific Changes]
-
-<hr>
-
-### Spit Block
