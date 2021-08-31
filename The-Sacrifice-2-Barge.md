@@ -72,5 +72,13 @@
 * Added an infected ladder to climb on the truck on the bridge before the car shop.
 <img src="https://i.imgur.com/eiPoGOY.jpeg" width="400">
 
+* Added an infected ladder to climb on top of the grounded boat in the open water area.
+<img src="https://i.imgur.com/mFtQgG2.jpeg" width="400">
+
+* Added infected ladders to climb up from inside the barge.
+<img src="https://i.imgur.com/Af5fYDB.jpeg" width="400">
+<img src="https://i.imgur.com/R7wqEez.jpeg" width="400">
+<img src="https://i.imgur.com/nzBOB1w.jpeg" width="400">
+
 * Added an infected ladder to get on the higher part of a roof by the end saferoom.
 <img src="https://i.imgur.com/j6fKBuW.jpg" width="400">
