@@ -112,9 +112,6 @@
 * Added a tunnel of love heart near the middle of the room.
 * Added some swans in the back of the room.
 * Added some fences to block the door from the previous map.
-<img src="https://i.imgur.com/vVZlM9s.jpeg" width="400">
 <img src="https://i.imgur.com/R5hLNpX.jpeg" width="400">
-
-> **Developer Note:** Rather than completely removing a potential strategy to fight the tank, this version of the saferoom rework aims to focus more on limiting the space to fight the tank just enough and make chipping the tank less safe, rather than having no space for movement and adding so many SI spawns that it becomes too unreasonable to block them.
 
 <hr>
