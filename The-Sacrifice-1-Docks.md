@@ -62,3 +62,4 @@
 
 ### Ladders
 * Added an infected ladder to climb on slanted roof by the burning barricade.
+<img src="https://i.imgur.com/xFLHdCj.jpeg" width="400">
