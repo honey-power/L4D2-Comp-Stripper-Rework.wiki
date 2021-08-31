@@ -2,39 +2,42 @@
 
 `<img src="image" width="400">`
 
-### [Campaign] Maps
-1.
-2.
-3.
-4.
-5.
+### Cold Stream Maps
+1. [Alpine Creek](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Cold-Stream-1-Alpine-Creek)
+2. [South Pine Bridge](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Cold-Stream-2-South-Pine-Bridge)
+3. [Memorial Bridge](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Cold-Stream-3-Memorial-Bridge)
+4. [Cut Throat Creek](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Cold-Stream-4-Cut-Throat-Creek)
 
 <hr>
 
 ### Distance Points
-**Vanilla:** <br>
-**Zonemod 1.9.X:** <br>
-**Rework:** <br>
+**Vanilla:** 500 <br>
+**Zonemod 1.9.X:** 500 <br>
+**Rework:** 300 <br>
 
 ### Tank Ban Range
-**Vanilla:** <br>
-**Zonemod 1.9.X:** <br>
-**Rework:** <br>
+**Vanilla:** N/A <br>
+**Zonemod 1.9.X:** N/A <br>
+**Rework:** 87% - 100% <br>
+* Ban range starts just before the one way drop at the end of the map.
 
 ### Event Horde Limit
-**Vanilla:** <br>
-**Zonemod 1.9.X:** <br>
-**Rework:** <br>
+**Vanilla:** N/A <br>
+**Zonemod 1.9.X:** N/A <br>
+**Rework:** N/A <br>
 
 <hr>
 
 ### Director & Event Modification
+* Removed scripted common spawns inside the bunker.
+* Made the bunker door open with a single button press.
 
 ### Saferoom Items
 
 ### Map Items
 
 ### Ammo Piles
+* Added an ammo pile by the radio tower.
 
 ### Hittables
 
@@ -43,8 +46,11 @@
 ### Out of Bounds
 
 ### Stuck Spots
+* Blocked a perma-stuck spot by the end of the map.
 
 ### Nuisance & Quality of Life Changes
+* Allowed the window in the radio tower to be broken by anyone.
+* Made the glow on the event button line up with the handles.
 
 ### Props
 
@@ -57,11 +63,6 @@
 ### Clips
 
 ### Triggers
+* Remove the forced walking on the log.
 
 ### Ladders
-
-### [Map Specific Changes]
-
-<hr>
-
-### Spit Block
