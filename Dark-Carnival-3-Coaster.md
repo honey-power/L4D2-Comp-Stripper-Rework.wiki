@@ -113,5 +113,3 @@
 * Added some swans in the back of the room.
 * Added some fences to block the door from the previous map.
 <img src="https://i.imgur.com/R5hLNpX.jpeg" width="400">
-
-<hr>
