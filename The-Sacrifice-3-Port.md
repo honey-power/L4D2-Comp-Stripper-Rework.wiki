@@ -50,6 +50,7 @@
 ### Nuisance & Quality of Life Changes
 * Disabled jukebox to prevent trolling.
 * Solidified awning on the store.
+* Added missing glass to vehicles.
 
 ### Props
 
