@@ -39,6 +39,7 @@
 ### Hittables
 
 ### Exploits Blocked
+* Blocked survivors from being able to stand in a tree by the train car.
 
 ### Out of Bounds
 
