@@ -105,9 +105,6 @@
 * Added an AC vent on the warehouse roof to reach the upper part and for spawns.
 * Added fences to the Kiddyland train tracks.
 * Added extra trains to the Kiddyland train tracks.
-* Added a blue tent by the buggies ride in Kiddyland.
-<img src="https://i.imgur.com/S5eEfRT.jpeg" width="400">
-
 * Added a small pipe to allow infected to jump from the slanted roof into the room above in Kiddyland. The pipe is only solid for infected.
 * Added fence covers to the fences under the pill room before the one way drop.
 * Added a vending machine and boxes under the pill room before the one way drop by the slide.
