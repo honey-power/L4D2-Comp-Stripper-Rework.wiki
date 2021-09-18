@@ -125,28 +125,28 @@
 * Added a wall on the right side of the park.
 <img src="https://i.imgur.com/jRtcoAt.jpeg" width="400">
 
-* Added hedges on the right side of the park.
-<img src="https://i.imgur.com/IVM5fhJ.jpeg" width="400">
-
 * Added a tree on the right side of the park.
 <img src="https://i.imgur.com/AiUsha6.jpeg" width="400">
 
+* Added hedges on the right side of the park.
+<img src="https://i.imgur.com/H5TYsyU.jpeg" width="400">
+
 * Added lamp posts on the right side of the park.
-<img src="" width="400">
+<img src="https://i.imgur.com/IVM5fhJ.jpeg" width="400">
 
 * Added some small bushes on the right side of the park.
 
 * Added a platform by the wall before the restrooms on the right side of the park.
-<img src="" width="400">
-
-* Added a tree by the restrooms on the right side of the park.
-<img src="" width="400">
-
-* Added a hedge by the exit to the middle of the park on the right side.
-<img src="" width="400">
+<img src="https://i.imgur.com/Kvq5Bm8.jpeg" width="400">
 
 * Added a hedge by the wall before the restrooms on the right side of the park.
-<img src="" width="400">
+<img src="https://i.imgur.com/DxUb5uS.jpeg" width="400">
+
+* Added a tree by the restrooms on the right side of the park.
+<img src="https://i.imgur.com/q4rRGIh.jpeg" width="400">
+
+* Added a hedge by the exit to the middle of the park on the right side.
+<img src="https://i.imgur.com/KQuslOW.jpeg" width="400">
 
 * Added some porta potties at the park exit before the alley.
 <img src="https://i.imgur.com/8DHng5F.jpg" width="400">
