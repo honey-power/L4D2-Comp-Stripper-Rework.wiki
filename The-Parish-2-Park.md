@@ -88,41 +88,33 @@
 * Added props to improve visibility of ladders on the bus station building due to the lighting.
 
 ### Props
-* Extended a wall in the park near the start of the left path.
-<img src="https://i.imgur.com/kknEwau.jpg" width="400">
+* Extended the wall by the stairs at the park entrance on the left side of the park.
+<img src="https://i.imgur.com/gvxy2D2.jpeg" width="400">
 
-* Extended a wall and hedge by the gazebo to create a more restricted path.
-<img src="https://i.imgur.com/wvDvKu0.jpg" width="400">
+* Added a hedge on the corner at the start of the left side of the park.
+<img src="https://i.imgur.com/lzOE38I.jpeg" width="400">
 
-* Extended a hedge vertically next to the gazebo for spawns.
-<img src="https://i.imgur.com/ef6cXuw.jpg" width="400">
+* Extended hedges at the start of the left side of the park.
+<img src="https://i.imgur.com/CCpRzq4.jpeg" width="400">
 
-* Extended a wall in front of the gazebo by the park exit.
-<img src="https://i.imgur.com/WyH4dXx.jpg" width="400">
+* Added a wall at the start of the left side of the park.
+<img src="https://i.imgur.com/FbBFZ8O.jpeg" width="400">
+
+* Added a wall and hedges before the gazebo.
+<img src="https://i.imgur.com/bLiIhwz.jpeg" width="400">
+
+* Added a tree in the corner behind the gazebo.
+<img src="https://i.imgur.com/hKCbvF8.jpeg" width="400">
+
+* Added a wall in front of the gazebo by the park exit.
+<img src="https://i.imgur.com/7dNYHeJ.jpeg" width="400">
+
+* Added a hedge by the exit to the middle of the park on the left side.
+<img src="https://i.imgur.com/sPu5FqP.jpeg" width="400">
 
 * Blocked the gate in the park wall in front of the alley with more wall.
     * Tier 1 weapons cannot wallbang through this.
 <img src="https://i.imgur.com/llryONJ.jpg" width="400">
-
-* Extended the hedges in the park at the start of the right path.
-<img src="https://i.imgur.com/WtVphEt.jpg" width="400">
-
-* Extended a wall near the start at the right side of the park.
-<img src="https://i.imgur.com/6ZyTopK.jpg" width="400">
-
-* Added some trees on the right side of the park.
-* Added some lamps on the right side of the park.
-<img src="https://i.imgur.com/3LCARik.jpg" width="400">
-
-* Extended the hedge by the wall before the restrooms on the right side of the park.
-<img src="https://i.imgur.com/iAtUbVG.jpg" width="400">
-
-* Added foliage to the right side of the park.
-* Added a tree by the restrooms on the right side of the park.
-<img src="https://i.imgur.com/m5ssd0b.jpg" width="400">
-
-* Extended a hedge on the right side of the park, near the restrooms / park exit.
-<img src="https://i.imgur.com/ZewkYnX.jpg" width="400">
 
 * Added some porta potties at the park exit before the alley.
 <img src="https://i.imgur.com/8DHng5F.jpg" width="400">
@@ -139,8 +131,6 @@
 
 * Added an additional bus by the end saferoom.
 <img src="https://i.imgur.com/q9r2jpt.jpeg" width="400">
-
-> **Developer Note:** This bus makes survivors have to choose a path to get around it and allows for more attack opportunities at the end of the map.
 
 ### Ladder / Elevator Attack Nerf
 
@@ -196,11 +186,3 @@
 
 * Added an infected ladder to get on the bridge above the alley at the end of the map.
 <img src="https://i.imgur.com/35G2xKs.jpg" width="400">
-
-### Park Route Rework
-* Blocked off access to the left and right paths at the park entrance, forcing survivors to go through the middle of the park.
-> **Developer Note:** This should make attacks in the park an actual threat, and add some variety to the tank fights here. <br>
-Early tanks now have the potential to stop survivors from getting through the park, instead of being fought at the gazebo every single time. This also limits survivors' space when fighting a tank on either side of the park, preventing them from kiting back into an open area forever.
-* Added infected ladders to climb over the new walls and hedges.
-<img src="https://i.imgur.com/UtRkO43.jpg" width="400">
-<img src="https://i.imgur.com/RYUM4zG.jpg" width="400">
