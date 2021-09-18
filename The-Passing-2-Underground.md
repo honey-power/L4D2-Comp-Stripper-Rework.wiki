@@ -57,6 +57,7 @@
 * Blocked survivors from standing on the food cart outside the jazz club.
 * Blocked survivors from standing on the electrical box outside the jazz club.
 * Blocked survivors from getting behind the pipes in the corner at the start of the jazz club underground.
+* Prevented players from being able to block the gates in the sewer from opening.
 
 ### Out of Bounds
 * Blocked survivors from getting stuck out of bounds behind an alley near the saferoom.
