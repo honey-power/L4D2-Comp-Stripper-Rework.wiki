@@ -27,8 +27,6 @@
 ### Director & Event Modification
 * Every alarm car is active.
 
-### Saferoom Items
-
 ### Map Items
 * Removed health cabinets from the map.
 * Removed the hunting rifle spawn in the treehouse.
@@ -63,6 +61,7 @@
 
 ### Nuisance & Quality of Life Changes
 * Added windows to all vehicles without any windows.
+* Blocked LOS under the fence by the ladder before the playground.
 * Added clipping on the balcony by the playground.
 * Added clipping to the blue SUV by the garage sale to stop players getting stuck and make it easier to jump onto.
 * Added clipping on the green dumpster by the sugarmill saferoom.
@@ -87,10 +86,9 @@
 * Added a log pile by the blue SUV.
 * Extended the white fence by the blue SUV.
 * Added a pickup truck by the sugarmill saferoom.
-* Added some boxes in the boat garage by the sugarmill saferoom.
-<img src="https://i.imgur.com/JXdCgKg.jpg" width="400">
+* Added 2 washes boxes by the house by the sugarmill saferoom.
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 
