@@ -29,8 +29,6 @@
 
 ### Director & Event Modification
 
-### Saferoom Items
-
 ### Map Items
 
 ### Ammo Piles
@@ -44,6 +42,9 @@
 <img src="https://i.imgur.com/zZtWkBw.jpeg" width="400">
 
 ### Hittables
+* Added a hittable log in the area on the left after the ferry
+<img src="https://i.imgur.com/qSRUAJ1.jpeg" width="400">
+
 * Added a hittable dumpster by the ladder near the upper house after the ferry.
 <img src="https://i.imgur.com/Oiwr5q1.jpg" width="400">
 
@@ -97,7 +98,7 @@
 <img src="https://i.imgur.com/InKzNmo.jpeg" width="400">
 
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 
