@@ -35,11 +35,9 @@
     * Chat prints have been added to inform players of these states.
 * Limited maximum queued horde during event to stop excessive amounts of horde spawning after the event is stopped.
 
-### Saferoom Items
-* Made the weapon spawns in the saferoom always be a shotgun and SMG.
-
 ### Map Items
-* Remove 3 (out of 4) pill spawns by the humvee outside saferoom.
+* Made the weapon spawns in the saferoom always be a shotgun and SMG.
+* Remove pill spawns by the humvee outside saferoom.
 * Removed pill spawn behind porta potties outside the saferoom.
 * Made the weapon spawns in the park consistent:
     * The gazebo on the left will always have an SMG.
@@ -60,6 +58,7 @@
 ### Exploits Blocked
 * Blocked survivors from standing on the fences outside the saferoom.
 * Blocked survivors from climbing on all the generator poles.
+* Blocked survivors from jumping on the walls before the park entrance.
 * Blocked survivors from standing on the restrooms by the park entrance.
 * Blocked survivors from standing on the restrooms by the park exit.
 * Blocked survivors from standing on an exploitable balcony before the alley.
@@ -143,7 +142,7 @@
 
 > **Developer Note:** This bus makes survivors have to choose a path to get around it and allows for more attack opportunities at the end of the map.
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 * Event alarm fades out after a few seconds.
@@ -161,6 +160,15 @@
 * Added an infected ladder to get on the roof above the police car from behind the fence.
 * Added an infected ladder to get over the concrete barricade outside the saferoom.
 <img src="https://i.imgur.com/makoOu3.jpeg" width="400">
+
+* Added an infected ladder to climb onto the hedge-covered platform on the left.
+<img src="https://i.imgur.com/udsAbjn.jpeg" width="400">
+
+* Added an infected ladder to climb over the wall behind the stairs on the right side of the park entrance.
+<img src="https://i.imgur.com/UBFDwqE.jpeg" width="400">
+
+* Added an infected ladder to climb onto the hedges on the right of the park near the start.
+<img src="https://i.imgur.com/d2g1rO7.jpeg" width="400">
 
 * Added an infected ladder on a tree by the gazebo to get on the roof.
 <img src="https://i.imgur.com/PuJ8fkQ.jpg" width="400">
