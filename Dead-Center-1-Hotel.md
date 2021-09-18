@@ -33,11 +33,9 @@
     * The event lasts about 30 seconds from pressing the button to the doors opening
 * Removed scripted zombie spawns that fall through the windows at the end saferoom
 
-### Saferoom Items
+### Map Items
 * Added a single pickup Chrome Shotgun and Silenced SMG to the saferoom.
 * Added a fireaxe to the saferoom stairwell.
-
-### Map Items
 * Added a single pickup magnum on the cleaning cart just outside the saferoom.
 * Added a single pickup Pump Shotgun and Unsilenced SMG on a table by the cleaning cart on the corner of the first hallway.
 <img src="https://i.imgur.com/YGMc7Th.jpg" width="400">
@@ -91,7 +89,8 @@
 * Added a luggage pile by the end saferoom
 <img src="https://i.imgur.com/WPvzwSU.jpg" width="400">
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
+* Solidified railings in the elevator, allowing players to stand on them.
 
 ### Map Sounds
 * Removed the chopper sound effect during the intro.
@@ -113,8 +112,3 @@
 * Infected will no longer be killed by going near the glass above the end saferoom area.
 
 ### Ladders
-
-<hr>
-
-### Spit Block
-* Spit does not deal damage in the elevator.
