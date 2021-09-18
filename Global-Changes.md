@@ -5,7 +5,6 @@
 ### Entity Type Fixes
 * Converted all `prop_physics_multiplayer` entities to `prop_physics` entities.
     * Some custom campaigns used this redundant entity type that serves no purpose in L4D2, which was preventing the physics prop changes below from being applied to them.
-* Made all forklifts start in their broken state to prevent physics issues when first hit by tanks.
 
 ### Item Density Fixes
 * Fixed maps setting item density to **0** for the following items:
@@ -46,9 +45,10 @@
     * This means playing on shaders above low is no longer a disadvantage.
     * This does not change the actual lighting on maps.
 
-### Hittable Render Distance
+### Hittable Fixes
+* Prevented forklifts from breaking when hit.
 * Prevented hittable props from fading out over far distances.
-    * This was especially noticable on lower graphics settings where hittables would start fading out sooner.
+    * This was especially noticeable on lower graphics settings where hittables would start fading out sooner.
 
 ### Item Pickup Fix
 * Prevented melee weapons, pills and other item spawns from having more than 1 pickup.
