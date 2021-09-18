@@ -31,8 +31,6 @@
 
 ### Director & Event Modification
 
-### Saferoom Items
-
 ### Map Items
 * Removed 2 pill spawns outside the saferoom.
 * Removed 1 pill spawn from the dark room under the bus drop, where 2 sets could spawn together.
@@ -123,7 +121,8 @@
 * Extended the wall by the cemetery entrance
 <img src="https://i.imgur.com/ycFeS1K.jpeg" width="400">
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
+* Added a pipe to stand on at the sewer ladder.
 * Added guard railings at the top of the sewer exit ladder.
 <img src="https://i.imgur.com/T266YHI.jpg" width="400">
 
