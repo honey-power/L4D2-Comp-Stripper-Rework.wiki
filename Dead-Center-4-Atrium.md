@@ -30,8 +30,6 @@
 * Removed randomness from panic wave horde sizes, it will now always spawn 20 common instead of a random number which would differ between teams.
 > **Developer Note:** Due to limitations with modifying finale scripts, this applies to all configs.
 
-### Saferoom Items
-
 ### Map Items
 
 ### Ammo Piles
@@ -50,7 +48,8 @@
 
 ### Props
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
+* Added railings in the elevator, allowing survivors to stand on them.
 
 ### Map Sounds
 
