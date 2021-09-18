@@ -60,6 +60,7 @@
 
 ### Nuisance & Quality of Life Changes
 * Improved visual collision of rock cliff by the ramp.
+* Solidified a non-solid tree by the bridge.
 * Made the top section of the collapsed bridge block LOS.
 
 ### Props
