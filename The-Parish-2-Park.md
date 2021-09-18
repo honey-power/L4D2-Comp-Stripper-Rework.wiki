@@ -91,7 +91,7 @@
 * Extended the wall by the stairs at the park entrance on the left side of the park.
 <img src="https://i.imgur.com/gvxy2D2.jpeg" width="400">
 
-* Added a hedge on the corner at the start of the left side of the park.
+* Added a hedge in the corner at the start of the left side of the park.
 <img src="https://i.imgur.com/lzOE38I.jpeg" width="400">
 
 * Extended hedges at the start of the left side of the park.
@@ -115,6 +115,38 @@
 * Blocked the gate in the park wall in front of the alley with more wall.
     * Tier 1 weapons cannot wallbang through this.
 <img src="https://i.imgur.com/llryONJ.jpg" width="400">
+
+* Extended short hedges at the start of the right side of the park.
+<img src="https://i.imgur.com/UMTk9WG.jpeg" width="400">
+
+* Added a hedge in the corner at the start of the right side of the park.
+<img src="https://i.imgur.com/KoXr22T.jpeg" width="400">
+
+* Added a wall on the right side of the park.
+<img src="https://i.imgur.com/jRtcoAt.jpeg" width="400">
+
+* Added hedges on the right side of the park.
+<img src="https://i.imgur.com/IVM5fhJ.jpeg" width="400">
+
+* Added a tree on the right side of the park.
+<img src="https://i.imgur.com/AiUsha6.jpeg" width="400">
+
+* Added lamp posts on the right side of the park.
+<img src="" width="400">
+
+* Added some small bushes on the right side of the park.
+
+* Added a platform by the wall before the restrooms on the right side of the park.
+<img src="" width="400">
+
+* Added a tree by the restrooms on the right side of the park.
+<img src="" width="400">
+
+* Added a hedge by the exit to the middle of the park on the right side.
+<img src="" width="400">
+
+* Added a hedge by the wall before the restrooms on the right side of the park.
+<img src="" width="400">
 
 * Added some porta potties at the park exit before the alley.
 <img src="https://i.imgur.com/8DHng5F.jpg" width="400">
