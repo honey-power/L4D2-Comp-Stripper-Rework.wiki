@@ -31,11 +31,9 @@
 
 * Every alarm car is active.
 
-### Saferoom Items
+### Map Items
 * Added a single pickup magnum outside the burger tank.
 * The guns in the burger tank are always a chrome shotgun and silenced uzi.
-
-### Map Items
 * Removed health cabinets from the map.
 
 ### Ammo Piles
@@ -60,7 +58,7 @@
 * Added a tree near the collapsed fence by the burger tank.
 <img src="https://i.imgur.com/fH9L9AB.jpeg" width="400">
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 
