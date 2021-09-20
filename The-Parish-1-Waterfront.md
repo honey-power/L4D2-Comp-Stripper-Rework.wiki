@@ -27,8 +27,6 @@
 
 ### Director & Event Modification
 
-### Saferoom Items
-
 ### Map Items
 * The room near the start will always have a shotgun and SMG.
 
@@ -72,7 +70,7 @@
 
 * Added a plywood board to help players get on the end saferoom roof and be consistent with the next map.
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 
