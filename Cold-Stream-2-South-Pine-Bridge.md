@@ -32,8 +32,6 @@
 * Prevented the event explosion from damaging players.
 * The event will stop once survivors reach the door at the end of the tunnel.
 
-### Saferoom Items
-
 ### Map Items
 
 ### Ammo Piles
@@ -70,7 +68,7 @@
 
 * Added boxes on the platform above the end saferoom.
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 * Event alarm sound fades out after a few seconds.
