@@ -26,10 +26,8 @@
 
 ### Director & Event Modification
 
-### Saferoom Items
-* The saferoom will now always spawn a shotgun and SMG.
-
 ### Map Items
+* The saferoom will now always spawn a shotgun and SMG.
 
 ### Ammo Piles
 * Added an ammo pile by the cloth covered boxes in front of the stage.
@@ -75,7 +73,7 @@
 
 > **Developer Note:** These props by the scaffolding provide slightly closer spawns for the infected if survivors aren't carefully positioned to block spawns.
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 * Removed the concert firework sounds.
