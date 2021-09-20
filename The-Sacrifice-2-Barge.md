@@ -31,8 +31,6 @@
 * Fixed scavenge spawn positions being incorrect due to the addon that combines The Passing and The Sacrifice causing L4D2 survivors to be used.
 > **Developer Note:** Scavenge configs need to add this fix to their scavenge Stripper:Source configs
 
-### Saferoom Items
-
 ### Map Items
 * Made the guns in the small building by the lake after the brick factory always spawn.
 * Removed a useless pill spawn at the end of the map.
@@ -55,7 +53,7 @@
 
 ### Props
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 
