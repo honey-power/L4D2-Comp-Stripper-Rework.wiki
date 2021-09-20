@@ -26,10 +26,8 @@
 
 ### Director & Event Modification
 
-### Saferoom Items
-* Allowed the chrome and silenced SMG to spawn in the saferoom.
-
 ### Map Items
+* Allowed the chrome and silenced SMG to spawn in the saferoom.
 * Added a melee weapon spawn in the apartment after the one way drop.
 
 ### Ammo Piles
@@ -62,7 +60,7 @@
 * Added a sofa by the end saferoom.
 <img src="https://i.imgur.com/crxw4wN.jpeg" width="400">
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 * Removed the plane sound from the intro.
