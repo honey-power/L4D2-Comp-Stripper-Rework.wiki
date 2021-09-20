@@ -29,7 +29,6 @@
 
 ### Map Items
 * Removed health cabinets from the map.
-* Removed the hunting rifle spawn in the treehouse.
 * The guns in the house by the sugarmill saferoom will always spawn a shotgun and SMG.
 * Removed inaccessible item spawns from the burger tank area.
 
