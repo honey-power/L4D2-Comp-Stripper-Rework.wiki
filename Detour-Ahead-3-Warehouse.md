@@ -30,8 +30,6 @@
 * Made the boxes blocking the path in the apartment always spawn and made them solid.
 * Made the sewer path consistent and always the same for both teams, open right-side paths on both paths.
 
-### Saferoom Items
-
 ### Map Items
 * Removed some excess/very hidden pill spawns to improve pill distribution.
     * Added new pill spawns to help with distribution where it was lacking.
@@ -79,7 +77,7 @@
 
 ### Props
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 * Prevented fall damage on the penultimate ladder in the sewer.
 * Fixed the fall damage prevention trigger on the final ladder.
 
