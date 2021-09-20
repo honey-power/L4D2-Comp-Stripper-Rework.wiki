@@ -39,8 +39,6 @@
 * Fixed the event shortcut door causing map flow to be ~15% higher while it's closed.
 > **Developer Note:** This fixes major inconsistencies with tank spawns later on in the map depending on if teams opened the door or not.
 
-### Saferoom Items
-
 ### Map Items
 * Mdke the guns in the room by the gas station always spawn.
 * Removed some pill spawns by the starting saferoom.
@@ -71,7 +69,7 @@
 
 ### Props
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 * Added a pipe to stand on at the ladder choke.
 <img src="https://i.imgur.com/U7QGHBq.jpeg" width="400">
 
