@@ -26,8 +26,6 @@
     * Reduced number of panic event hordes to 1, instead of 2 panic event hordes.
 * Fixed the howitzer explosion not launching the cars by the barrier.
 
-### Saferoom Items
-
 ### Map Items
 * Increased melee weapon spawn density.
 * Made a shotgun and SMG always spawn outside the quarantined office building.
@@ -59,7 +57,7 @@
 
 ### Props
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 * Reduced the volume of the howitzer explosion.
