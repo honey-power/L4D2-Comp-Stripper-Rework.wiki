@@ -26,8 +26,6 @@
 
 ### Director & Event Modification
 
-### Saferoom Items
-
 ### Map Items
 * Fixed finale pills disappearing.
 
@@ -57,7 +55,7 @@
 * Added crates by the fuel truck.
 <img src="https://i.imgur.com/e8R0KwL.jpeg" width="400">
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 * Removed the plane crash sound.
