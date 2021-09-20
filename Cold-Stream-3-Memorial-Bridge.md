@@ -28,8 +28,6 @@
 
 ### Director & Event Modification
 
-### Saferoom Items
-
 ### Map Items
 
 ### Ammo Piles
@@ -64,7 +62,7 @@
 * Added a van by the end saferoom.
 <img src="https://i.imgur.com/V0xxtDV.jpeg" width="400">
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 * Added crates to jump on by the ladder.
 <img src="https://i.imgur.com/OR84z8o.jpeg" width="400">
 
