@@ -25,8 +25,6 @@
 
 ### Director & Event Modification
 
-### Saferoom Items
-
 ### Map Items
 * Made weapon spawns in the house at the end of the boardwalk always be a shotgun and SMG.
 * Made the gun by the lantern before the event always spawn and adjusted positioning.
@@ -122,7 +120,7 @@
 * Added a stack of haybales at the walkway by the end saferoom.
 <img src="https://i.imgur.com/aqyIZGZ.jpg" width="400">
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 
