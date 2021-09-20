@@ -29,8 +29,6 @@
     * Reduced the maximum amount of horde and increased the time between waves during the scavenge section.
 > **Developer Note:** Due to limitations with modifying finale scripts, this applies to all configs
 
-### Saferoom Items
-
 ### Map Items
 * Fixed finale pills disappearing.
 * Made the gun in the back of the pickup truck by the one way drop spawn in versus.
@@ -50,7 +48,7 @@
 
 ### Props
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 
