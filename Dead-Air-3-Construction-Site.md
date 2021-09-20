@@ -26,10 +26,8 @@
 
 ### Director & Event Modification
 
-### Saferoom Items
-* Allowed the chrome and silenced SMG to spawn in the saferoom.
-
 ### Map Items
+* Allowed the chrome and silenced SMG to spawn in the saferoom.
 * Added an additional weapon spawn before the power station and ensured both T1 guns spawn.
 * Removed pill spawns by the end saferoom.
 
@@ -97,7 +95,7 @@
 * Added plates to block LOS on walkway doors.
 * Added crates in room next to end saferoom.
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 
