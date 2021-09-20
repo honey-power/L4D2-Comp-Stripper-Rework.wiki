@@ -34,8 +34,6 @@
     * If the horde resumes during tank due to progression, it will spawn **10** common every **10** seconds, instead of the full amount the event normally spawns.
     * Chat prints have been added to inform players of these states.
 
-### Saferoom Items
-
 ### Map Items
 * Removed pill spawns by the end saferoom.
 
@@ -97,7 +95,7 @@
 * Added an additional tree on street before the event.
 <img src="https://i.imgur.com/o4Mw7tH.jpeg" width="400">
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 * Event alarm fades out after a few seconds.
