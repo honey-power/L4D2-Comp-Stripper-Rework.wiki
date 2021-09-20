@@ -26,8 +26,6 @@
 ### Director & Event Modification
 * Removed the tank spawn by the escape vehicle.
 
-### Saferoom Items
-
 ### Map Items
 * Removed item spawns throughout the map.
 * Added 2 guaranteed pill spawns by the tank at the drop.
@@ -51,7 +49,7 @@
 
 ### Props
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 * Removed chopper sounds.
