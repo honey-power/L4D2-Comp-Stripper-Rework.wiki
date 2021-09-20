@@ -48,10 +48,9 @@
 ### Props
 
 ### Ladder / Elevator Attack Nerf
+* Prevented fall damage at the ladder choke.
 * Added an additional railing on the ladder choke to reduce deaths.
 <img src="https://i.imgur.com/rDL3amJ.jpeg" width="400">
-
-* Prevented fall damage at the ladder choke.
 
 ### Map Sounds
 * Helicopter sound fades out after a few seconds.
