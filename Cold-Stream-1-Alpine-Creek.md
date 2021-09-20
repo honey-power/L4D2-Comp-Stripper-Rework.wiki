@@ -29,8 +29,6 @@
 * Removed scripted common spawns inside the bunker.
 * Made the bunker door open with a single button press.
 
-### Saferoom Items
-
 ### Map Items
 
 ### Ammo Piles
@@ -51,7 +49,7 @@
 
 ### Props
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 
