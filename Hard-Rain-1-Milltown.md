@@ -33,7 +33,6 @@
 * Added a single pickup magnum outside the burger tank.
 * The guns in the burger tank are always a chrome shotgun and silenced uzi.
 * Removed health cabinets from the map.
-* Removed the hunting rifle spawn in the treehouse.
 * The guns in the house by the sugarmill saferoom will always spawn a shotgun and SMG.
 * Removed inaccessible item spawns from the playground saferoom.
 
