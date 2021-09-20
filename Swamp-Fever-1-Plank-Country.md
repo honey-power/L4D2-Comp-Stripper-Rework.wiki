@@ -97,7 +97,6 @@
 * Added swamp rock trees by the upper house after the ferry.
 <img src="https://i.imgur.com/InKzNmo.jpeg" width="400">
 
-
 ### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
