@@ -29,8 +29,6 @@
 * Removed director script that causes the map to spawn natural hordes.
 * Removed trigger that prevents any horde from spawning before the event.
 
-### Saferoom Items
-
 ### Map Items
 * Made both T1 guns spawn by the police car before the event.
 
@@ -63,7 +61,7 @@
 
 ### Props
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 * Event alarm fades out after a few seconds.
