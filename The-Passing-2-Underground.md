@@ -33,8 +33,6 @@
 
 * The event will now stop once survivors reach the stairs by the saferoom.
 
-### Saferoom Items
-
 ### Map Items
 * Removed some useless pill spawns near the beginning and end of the map.
 * Added a pill cabinet in the jazz club.
@@ -117,7 +115,7 @@
 <img src="https://i.imgur.com/Y4p5UoS.jpeg" width="400">
 <img src="https://i.imgur.com/cnZLDtD.jpg" width="400">
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 * Both event alarms fade out after a few seconds.
