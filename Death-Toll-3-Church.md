@@ -28,8 +28,6 @@
 * Made the 2 trees on the left side of the graveyard obscured spawns.
 <img src="https://i.imgur.com/fAv9UiA.jpeg" width="400">
 
-### Saferoom Items
-
 ### Map Items
 * Made the pistol spawn by the crashed bus a multiple pickup spawn.
 * Added an additional weapon spawn in the pill cabinet hut, and ensured both T1s spawn there.
@@ -76,7 +74,7 @@
 * Extended a wall column in the middle of the graveyard.
 <img src="https://i.imgur.com/hqJvLqp.jpeg" width="400">
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 * Church bells fade out after a few seconds.
