@@ -19,8 +19,8 @@
 
 ### Event Horde Limit
 **Vanilla:** N/A<br>
-**Zonemod 1.9.X:** No gauntlet<br>
-**Rework:** N/A<br>
+**Zonemod 1.9.X:** Removed metal detector gauntlet<br>
+**Rework:** Removed metal detector gauntlet<br>
 
 <hr>
 
