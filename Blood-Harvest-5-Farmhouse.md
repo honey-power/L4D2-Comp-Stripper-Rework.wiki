@@ -28,8 +28,6 @@
 
 ### Director & Event Modification
 
-### Saferoom Items
-
 ### Map Items
 * Fixed finale pills disappearing.
 
@@ -78,7 +76,7 @@
 * Added an additional rock to a rock behind the farm house.
 * Added an old tree and tree cluster in the back area by the barn and farm house.
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 
