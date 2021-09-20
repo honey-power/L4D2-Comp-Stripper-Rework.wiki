@@ -35,8 +35,6 @@
 
 * Enabled 2 alarm cars after the event.
 
-### Saferoom Items
-
 ### Map Items
 * Added pickups for all of the alternative weapon skins in the gun store.
 
@@ -110,7 +108,7 @@
 * Added a van by the end saferoom
 <img src="https://i.imgur.com/dkLVKXB.jpg" width="400">
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 * Event alarm fades out after a few seconds.
