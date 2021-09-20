@@ -26,10 +26,8 @@
 
 ### Director & Event Modification
 
-### Saferoom Items
-* Allowed the chrome and silenced SMG to spawn in the saferoom.
-
 ### Map Items
+* Allowed the chrome and silenced SMG to spawn in the saferoom.
 * Made the gun in the apartment before the event always spawn and added an additional gun spawn.
 * Removed pill spawns by the end saferoom.
 
@@ -64,7 +62,7 @@
 * Added boxes behind the fence by the end saferoom.
 <img src="https://i.imgur.com/5ZVlEta.jpeg" width="400">
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 * Dumpster squeaking sound fades out after a few seconds.
