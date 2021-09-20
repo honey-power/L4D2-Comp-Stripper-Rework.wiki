@@ -26,8 +26,6 @@
 
 ### Director & Event Modification
 
-### Saferoom Items
-
 ### Map Items
 * Made the weapon spawn in the Kiddyland kitchen always be a shotgun.
 * Added an uzi spawn to the Kiddyland kitchen.
@@ -132,7 +130,7 @@
 
 > **Developer Note:** Survivors now have to take a bigger risk to block spawns here by separating further.
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 * Extended the roof opposite the ladder to reduce unavoidable or unchippable spawns.
     * Only Hunters and Jockeys can reach the highest part of the roof.
 <img src="https://i.imgur.com/pW7LUaB.jpeg" width="400">
