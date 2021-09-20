@@ -27,10 +27,8 @@
 ### Director & Event Modification
 * The event will now stop once survivors reach the saferoom.
 
-### Saferoom Items
-* Added a pistol spawn to the saferoom.
-
 ### Map Items
+* Added a pistol spawn to the saferoom.
 * Made the spawn by the gazebo always be a magnum.
 * Made the weapons in the barn always spawn a shotgun and SMG.
 * Removed pills that spawn in an inaccessible room.
@@ -110,7 +108,7 @@
 
 * Added 2 additional porta potties at the end of the event.
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 * Stopped the Moustachio dialogue from playing more than once.
