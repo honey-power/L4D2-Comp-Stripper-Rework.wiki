@@ -26,8 +26,6 @@
 
 ### Director & Event Modification
 
-### Saferoom Items
-
 ### Map Items
 * Added a fire axe in the stairwell outside the saferoom.
 * Made both T1 guns always spawn in the office.
@@ -74,7 +72,7 @@
 * Added a crashed train car by the end saferoom.
 <img src="https://i.imgur.com/MCHs8ua.jpeg" width="400">
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 * Event alarm fades out after a few seconds.
