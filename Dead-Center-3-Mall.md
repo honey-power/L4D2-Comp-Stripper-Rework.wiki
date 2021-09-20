@@ -40,8 +40,6 @@
 * Removed a script that caused natural hordes to spawn before the event.
 * Removed a script that caused natural hordes to spawn after stopping the event.
 
-### Saferoom Items
-
 ### Map Items
 * Removed an impossible to reach item spawn at the start of the map.
 * Added guaranteed shotgun and SMG spawns to the back corner before the event path.
@@ -84,7 +82,7 @@
 * Added kiosks around the floors by the end saferoom.
 * Added some boxes and plywood by the end saferoom.
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 * Event alarm fades out after a few seconds.
