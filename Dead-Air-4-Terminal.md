@@ -28,8 +28,6 @@
 * Removed scripted common spawns from both events.
 * The metal detector event will end when the survivors reach the saferoom (if event is enabled).
 
-### Saferoom Items
-
 ### Map Items
 * Made the guns after the conference rooms always be a shotgun and SMG.
 
@@ -82,7 +80,7 @@
 * Added a small departure desk by the end saferoom.
 <img src="https://i.imgur.com/wbRCPTd.jpeg" width="400">
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 * Metal detector event alarm fades out after a few seconds.
