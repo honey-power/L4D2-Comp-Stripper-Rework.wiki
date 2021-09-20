@@ -26,8 +26,6 @@
 
 ### Director & Event Modification
 
-### Saferoom Items
-
 ### Map Items
 * Made the pistol spawn before the bridge room a multiple pickup spawn.
 * Made the guns before the bridge room always spawn and ensured both T1 guns always spawn.
@@ -54,7 +52,7 @@
 
 ### Props
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 * Event alarm fades out after a few seconds.
