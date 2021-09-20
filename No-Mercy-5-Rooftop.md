@@ -28,8 +28,6 @@
 
 ### Director & Event Modification
 
-### Saferoom Items
-
 ### Map Items
 
 ### Ammo Piles
@@ -48,10 +46,11 @@
 * Removed some of the junk props in the large room in the hallway.
 
 ### Props
+
+### Ladder / Elevator Attack Nerf
 * Added an additional railing on the ladder choke to reduce deaths.
 <img src="https://i.imgur.com/rDL3amJ.jpeg" width="400">
 
-### Ladder Attack Nerf
 * Prevented fall damage at the ladder choke.
 
 ### Map Sounds
