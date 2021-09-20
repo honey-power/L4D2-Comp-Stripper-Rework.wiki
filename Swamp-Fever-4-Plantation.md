@@ -25,8 +25,6 @@
 
 ### Director & Event Modification
 
-### Saferoom Items
-
 ### Map Items
 * Added an SMG to the crate in the finale area.
 <img src="https://i.imgur.com/YdcSDcz.jpg" width="400">
@@ -98,7 +96,7 @@
 * Added walls to cover some of the gates by the ladder into the mansion.
 <img src="https://i.imgur.com/ExE7uTY.jpeg" width="400">
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 
