@@ -28,8 +28,6 @@
 
 ### Director & Event Modification
 
-### Saferoom Items
-
 ### Map Items
 * Added a fire axe in a tree outside the saferoom.
 * Added a potential pistol spawn on top of a car outside the trailer.
@@ -59,7 +57,7 @@
 * Added an AC unit to the trailer roof.
 * Added some rocks near the end saferoom.
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 
