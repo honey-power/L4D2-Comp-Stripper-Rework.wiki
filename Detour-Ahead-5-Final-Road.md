@@ -31,8 +31,6 @@
 
 * Removed the second tank spawn.
 
-### Saferoom Items
-
 ### Map Items
 * Removed medkit spawns.
 
@@ -56,7 +54,7 @@
 ### Props
 * Added hedges behind fence near the saferoom.
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 * Removed the plane crash sound.
