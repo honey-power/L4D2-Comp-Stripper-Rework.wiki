@@ -27,14 +27,12 @@
 ### Director & Event Modification
 * Removed director script that causes the map to spawn natural hordes.
 
-### Saferoom Items
-* Added an ammo pile in the saferoom.
-
 ### Map Items
 * Removed 2 pill spawns on top of the tunnel outside saferoom.
 * Made both T1 guns spawn at the fire barrel by the ravine exit.
 
 ### Ammo Piles
+* Added an ammo pile in the saferoom.
 * Added an ammo pile by the ambulance after the house.
 
 ### Hittables
@@ -56,7 +54,7 @@
 * Added an AC unit on the end saferoom roof.
 <img src="https://i.imgur.com/AMx3WQO.jpeg" width="400">
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 
