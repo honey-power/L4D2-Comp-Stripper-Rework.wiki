@@ -46,7 +46,6 @@
     * This does not change the actual lighting on maps.
 
 ### Hittable Fixes
-* Prevented forklifts from breaking when hit.
 * Prevented hittable props from fading out over far distances.
     * This was especially noticeable on lower graphics settings where hittables would start fading out sooner.
 
