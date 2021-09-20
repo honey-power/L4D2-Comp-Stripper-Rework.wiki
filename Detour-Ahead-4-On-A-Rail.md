@@ -28,8 +28,6 @@
 * Removed director script that causes the map to spawn natural hordes.
 * Made the train car event move faster.
 
-### Saferoom Items
-
 ### Map Items
 * Made both T1 guns spawn in the train car at the end of the bridge.
 * Removed some excess/very hidden pill spawns to improve pill distribution.
@@ -61,7 +59,7 @@
 * Added a ramp at the event drop to stop it from being a one way drop.
 * Added railings to reduce deaths along most of the bridge.
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 * Added a cage around ladder on the bridge to prevent deaths.
 <img src="https://i.imgur.com/TduO1qE.jpeg" width="400">
 
