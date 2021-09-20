@@ -24,8 +24,6 @@
 
 ### Director & Event Modification
 
-### Saferoom Items
-
 ### Map Items
 * Added a pistol spawn on the counter in the bar.
 * Added a random T1 weapon in the back of the pickup truck at the ramp before the apartments.
@@ -82,7 +80,7 @@
 * Added a bus behind the right-side tent near the end saferoom.
 <img src="https://i.imgur.com/JBoZSeX.jpg" width="400">
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 
