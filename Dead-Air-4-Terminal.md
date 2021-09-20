@@ -15,10 +15,7 @@
 ### Tank Ban Range
 **Vanilla:** N/A<br>
 **Zonemod 1.9.X:** N/A<br>
-**Rework:** 80% - 100%<br>
-<img src="https://i.imgur.com/dJChyHX.jpeg" width="400">
-
-* Ban range starts just before the metal detectors and lasts for the rest of the map
+**Rework:** N/A<br>
 
 ### Event Horde Limit
 **Vanilla:** N/A<br>
