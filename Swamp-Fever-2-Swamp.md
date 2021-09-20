@@ -25,8 +25,6 @@
 
 ### Director & Event Modification
 
-### Saferoom Items
-
 ### Map Items
 * Removed useless pill spawns on the boat at the start of the map.
 * Fixed the parachutist not spawning in the same location with the same items for both teams.
@@ -93,7 +91,6 @@
 <img src="https://i.imgur.com/9EcUb2v.jpeg" width="400">
 <img src="https://i.imgur.com/E7003Pb.jpeg" width="400">
 
-
 * Added trees and shrub walls by the docks after the plane.
 <img src="https://i.imgur.com/TtZ8eZH.jpeg" width="400">
 <img src="https://i.imgur.com/CSsnXgx.jpg" width="400">
@@ -140,7 +137,7 @@
 * Added a trailer and pickup truck by the end saferoom.
 <img src="https://i.imgur.com/4MvE92V.jpg" width="400">
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 
