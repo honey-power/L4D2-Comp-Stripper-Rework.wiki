@@ -24,10 +24,8 @@
 
 ### Director & Event Modification
 
-### Saferoom Items
-* Ensured a shotgun and SMG will always spawn in the saferoom.
-
 ### Map Items
+* Ensured a shotgun and SMG will always spawn in the saferoom.
 * Fixed finale pills disappearing.
 
 ### Ammo Piles
@@ -48,7 +46,7 @@
 
 ### Props
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 
