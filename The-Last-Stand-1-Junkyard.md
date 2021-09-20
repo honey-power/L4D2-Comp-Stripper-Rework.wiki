@@ -25,8 +25,6 @@
 * Reduced the difficulty of the junkyard event:
     * Reduced the size of hordes that spawn when starting the generators.
 
-### Saferoom Items
-
 ### Map Items
 
 ### Ammo Piles
@@ -48,7 +46,7 @@
 
 ### Props
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 
