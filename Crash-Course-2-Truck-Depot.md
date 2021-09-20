@@ -29,8 +29,6 @@
     * Survivors no longer have to restart the generator, it will restart by itself as the finale ends.
 * Made the generator to start the finale glow to help unfamiliar players.
 
-### Saferoom Items
-
 ### Map Items
 * Fixed finale pills disappearing.
 * Increased melee weapon spawn density.
@@ -64,7 +62,7 @@
 
 ### Props
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 * Truck lowering sound fades out after a few seconds.
