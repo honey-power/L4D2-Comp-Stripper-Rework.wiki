@@ -103,9 +103,6 @@
 * Added a wall and hedges before the gazebo.
 <img src="https://i.imgur.com/bLiIhwz.jpeg" width="400">
 
-* Added a tree in the corner behind the gazebo.
-<img src="https://i.imgur.com/hKCbvF8.jpeg" width="400">
-
 * Added a wall in front of the gazebo by the park exit.
 <img src="https://i.imgur.com/7dNYHeJ.jpeg" width="400">
 
@@ -121,9 +118,6 @@
 
 * Added a hedge in the corner at the start of the right side of the park.
 <img src="https://i.imgur.com/KoXr22T.jpeg" width="400">
-
-* Added a wall on the right side of the park.
-<img src="https://i.imgur.com/jRtcoAt.jpeg" width="400">
 
 * Added a tree on the right side of the park.
 <img src="https://i.imgur.com/AiUsha6.jpeg" width="400">
