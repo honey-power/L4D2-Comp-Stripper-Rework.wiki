@@ -28,8 +28,6 @@
 
 ### Director & Event Modification
 
-### Saferoom Items
-
 ### Map Items
 * Made the weapons by the tunnel of love exit always spawn a shotgun and SMG.
 * Added a fireaxe behind the fence at the start of the coaster.
@@ -89,7 +87,7 @@
 * Added 2 physics prop bins outside the starting saferoom for an extra, but preventable, spawn.
 <img src="https://i.imgur.com/qasNrAz.jpeg" width="400">
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 * Event alarm fades out after a few seconds.
