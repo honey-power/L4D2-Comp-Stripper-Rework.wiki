@@ -26,8 +26,6 @@
 
 ### Director & Event Modification
 
-### Saferoom Items
-
 ### Map Items
 * Added spawns for both T1 guns to the pill cabinet room.
 * Added spawns for both T1 guns to the storage room at the back of the parking lot.
@@ -79,7 +77,7 @@
 * Added a van by the stairs before the end saferoom.
 <img src="https://i.imgur.com/594SMjF.jpeg" width="400">
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 * Removed helicopter sounds.
