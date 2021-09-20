@@ -26,8 +26,6 @@
 
 ### Director & Event Modification
 
-### Saferoom Items
-
 ### Map Items
 * Fixed finale pills disappearing.
 
@@ -66,7 +64,7 @@
 * Added a ferry roof over the docks.
 <img src="https://i.imgur.com/6m8pZQr.jpeg" width="400">
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 
