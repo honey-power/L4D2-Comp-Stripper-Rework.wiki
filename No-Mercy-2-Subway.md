@@ -26,8 +26,6 @@
 
 ### Director & Event Modification
 
-### Saferoom Items
-
 ### Map Items
 * Made the guns on the table after the train cars always spawn, and ensured both T1 guns are available.
 
@@ -60,7 +58,7 @@
 * Added a bus by the end saferoom.
 <img src="https://i.imgur.com/gJ6Ur00.jpeg" width="400">
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 * Removed helicopter sounds.
