@@ -48,11 +48,9 @@
 The area after the drop is fairly open and more interesting to fight a tank in, and also has the potential for survivors take risks to chip the tank or rush past it.<br>
 Survivors have to drop to spawn the tank as the offramp area would be too easy to kill a tank, but it is possible to send only 1 survivor down to spawn the tank.
 
-### Saferoom Items
+### Map Items
 * Made the weapons in the saferoom always have a shotgun and SMG.
 * Moved the pistol spawn to the other table to prevent it from disappearing.
-
-### Map Items
 * Added a melee spawn outside the saferoom.
 * 4 pills will spawn in the last truck by the bridge tank.
     * All other health item spawns are removed.
@@ -87,7 +85,7 @@ Survivors have to drop to spawn the tank as the offramp area would be too easy t
 
 > **Developer Note:** This helps makes up for a lack spawns due to the removed cars and makes the van position slightly weaker.
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 * The helicopter startup sound fades out after a few seconds.
