@@ -29,8 +29,6 @@
 * The 2nd train car door automatically opens 20 seconds after the first one is opened.
 > **Developer Note:** This gives the tank an additional option for getting out of the train car, they can now choose to wait for the door to open to avoid the chip from coming out the front, and encourage survivors to aggressively push the tank to prevent a free escape.
 
-### Saferoom Items
-
 ### Map Items
 
 ### Ammo Piles
@@ -51,7 +49,7 @@
 
 ### Props
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 
