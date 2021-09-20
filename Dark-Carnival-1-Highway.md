@@ -26,8 +26,6 @@
 
 ### Director & Event Modification
 
-### Saferoom Items
-
 ### Map Items
 * Added shotgun and SMG spawns to the corner room on the upper floor before the one way drop.
 
@@ -109,11 +107,10 @@
 <img src="https://i.imgur.com/NxnNbkb.jpeg" width="400">
 
 * Added some fence covers around the end saferoom area.
-
 * Added concrete blocks and ramps to the end saferoom roof
 <img src="https://i.imgur.com/mEPR6PA.jpg" width="400">
 
-### Ladder Attack Nerf
+### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
 
