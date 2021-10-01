@@ -42,8 +42,8 @@
 <img src="https://i.imgur.com/zZtWkBw.jpeg" width="400">
 
 ### Hittables
-* Added a hittable log in the area on the left after the ferry
-<img src="https://i.imgur.com/qSRUAJ1.jpeg" width="400">
+* Added a hittable car in the area on the left after the ferry.
+<img src="https://i.imgur.com/jNjjobM.jpeg" width="400">
 
 * Added a hittable dumpster by the ladder near the upper house after the ferry.
 <img src="https://i.imgur.com/Oiwr5q1.jpg" width="400">
