@@ -85,8 +85,8 @@
 * Added a delivery van on street after florist shop.
 <img src="https://i.imgur.com/JqPZaOe.jpeg" width="400">
 
-* Added a cement truck in the parking lot before the offices.
-<img src="https://i.imgur.com/ayMCPsG.jpeg" width="400">
+* Added an ambulance in the parking lot before the offices.
+<img src="https://i.imgur.com/G03UGkY.jpeg" width="400">
 
 * Added boxes on street before the event.
 <img src="https://i.imgur.com/UjIGLum.jpeg" width="400">
