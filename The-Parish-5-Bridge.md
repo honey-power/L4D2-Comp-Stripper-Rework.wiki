@@ -25,28 +25,6 @@
 <hr>
 
 ### Director & Event Modification
-* Added a new tank fight to the final area that spawns once at least 1 survivor drops from the offramp into the helicopter extraction area.
-    * The survivor ladder has been blocked, making this a one way drop.
-    * The tank spawns inside the helicopter.
-    * Once survivors reach the truck on the offramp the gauntlet event stops (same as vanilla).
-    * The standard tank on the bridge still spawns.
-<img src="https://i.imgur.com/tT8iJJN.jpeg" width="400">
-
-* The path on the right is blocked off, survivors must take the longer left path to reach the helicopter.
-    * This prevents survivors from rushing past the tank **too easily**, or surrounding the tank from both sides to bait a rush.
-<img src="https://i.imgur.com/aOxFGxL.jpg" width="400">
-
-* Added additional fence covers near the helicopter to give the tank more cover.
-* Added an infected ladder to get over the fence by the helicopter.
-<img src="https://i.imgur.com/iigTwGb.jpg" width="400">
-
-* Added infected ladders to get over the barricade on the right path.
-<img src="https://i.imgur.com/09vsbRy.jpg" width="400">
-<img src="https://i.imgur.com/L6Qbusb.jpeg" width="400">
-
-> **Developer Note:** Rather than having a tank right at the start of the map in a small area that can easily cause survivors to bleed through the entire event, an additional tank at the end challenges survivors to take the rest of the map well.<br>
-The area after the drop is fairly open and more interesting to fight a tank in, and also has the potential for survivors take risks to chip the tank or rush past it.<br>
-Survivors have to drop to spawn the tank as the offramp area would be too easy to kill a tank, but it is possible to send only 1 survivor down to spawn the tank.
 
 ### Map Items
 * Made the weapons in the saferoom always have a shotgun and SMG.
@@ -83,7 +61,10 @@ Survivors have to drop to spawn the tank as the offramp area would be too easy t
 * Added a bus by the van where the bridge tank is fought.
 <img src="https://i.imgur.com/mjCmuc0.jpg" width="400">
 
-> **Developer Note:** This helps makes up for a lack spawns due to the removed cars and makes the van position slightly weaker.
+* The path on the right is blocked off, survivors must take the longer left path to reach the helicopter.
+<img src="https://i.imgur.com/aOxFGxL.jpg" width="400">
+
+* Added additional fence covers near the helicopter.
 
 ### Ladder / Elevator Attack Nerf
 
@@ -103,6 +84,13 @@ Survivors have to drop to spawn the tank as the offramp area would be too easy t
 * Added infected ladders to climb over the barricade above the saferoom.
 <img src="https://i.imgur.com/s4HkwVc.jpeg" width="400">
 <img src="https://i.imgur.com/A0Vcp7B.jpg" width="400">
+
+* Added infected ladders to get over the barricade on the right path.
+<img src="https://i.imgur.com/09vsbRy.jpg" width="400">
+<img src="https://i.imgur.com/L6Qbusb.jpeg" width="400">
+
+* Added an infected ladder to get over the fence by the helicopter.
+<img src="https://i.imgur.com/iigTwGb.jpg" width="400">
 
 ### Bridge Railings
 * Added bridge railings all the way along most of the bridge, preventing easy death charges.
