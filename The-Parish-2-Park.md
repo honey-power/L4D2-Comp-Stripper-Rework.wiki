@@ -131,7 +131,7 @@
 * Added some small bushes on the right side of the park.
 
 * Added a platform by the wall before the restrooms on the right side of the park.
-<img src="https://i.imgur.com/Kvq5Bm8.jpeg" width="400">
+<img src="https://i.imgur.com/MYR9uak.jpeg" width="400">
 
 * Added a hedge by the wall before the restrooms on the right side of the park.
 <img src="https://i.imgur.com/DxUb5uS.jpeg" width="400">
