@@ -91,6 +91,7 @@
 > **Developer Note:** This should allow for more potential spawns here and add a bit of variety.
 * Fixed LOS issues on the carnival signs before the barn.
 * Clipped the barn roof to allow infected to take survivors off the edges on the lower sections.
+* Solidified a non-solid shrub by the one way drop.
 
 ### Props
 * Added an openable porta potty by the gazebo.
