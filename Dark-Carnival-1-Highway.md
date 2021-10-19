@@ -38,6 +38,9 @@
     * The item spawns on and after the drop will not spawn extra ammo piles.
 
 ### Hittables
+* Added a hittable dumpster outside the saferoom.
+<img src="https://i.imgur.com/gLuqkCo.jpeg" width="400">
+
 * Added an alarm car on the highway before the one way drop.
 <img src="https://i.imgur.com/cyryyka.jpg" width="400">
 
