@@ -64,6 +64,7 @@
 ### Nuisance & Quality of Life Changes
 * Improved clipping on the car window on the left path exiting the saferoom.
 * Improved clipping on the back of the white taxi outside the saferoom so players can jump on it reliably.
+* Solidified non-solid shrubs by the saferoom.
 * The door for the smoker pull at the billboard spawns in an open position.
 * Added windows to trucks that didn't have glass.
 * Clipped the car stoppers in both parking lots to prevent players getting stuck.
