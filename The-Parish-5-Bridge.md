@@ -61,7 +61,7 @@
 * Added a bus by the van where the bridge tank is fought.
 <img src="https://i.imgur.com/mjCmuc0.jpg" width="400">
 
-* The path on the right is blocked off, survivors must take the longer left path to reach the helicopter.
+* Extended barricades to block off the right side path by the helicopter.
 <img src="https://i.imgur.com/aOxFGxL.jpg" width="400">
 
 * Added additional fence covers near the helicopter.
