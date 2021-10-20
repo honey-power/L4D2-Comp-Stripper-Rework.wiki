@@ -80,6 +80,13 @@
 2. [Lighthouse](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/The-Last-Stand-2-Lighthouse)
 
 ## Custom Campaigns
+### Dead Before Dawn DC
+1. [Anna Is Gone](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dead-Before-Dawn-DC-1-Anna-Is-Gone)
+2. [The Mall](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dead-Before-Dawn-DC-2-The-Mall)
+3. [Clean Up](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dead-Before-Dawn-DC-3-Clean-Up)
+4. [Undead Center](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dead-Before-Dawn-DC-4-Undead-Center)
+5. [New Dawn](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dead-Before-Dawn-DC-5-New-Dawn)
+
 ### Detour Ahead
 1. [Detour](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Detour-Ahead-1-Detour)
 2. [Road](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Detour-Ahead-2-Road)
