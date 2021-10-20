@@ -81,7 +81,8 @@
 * Fixed a pallet by forklift glowing for tanks.
 * Fixed non-solid static props throughout the map.
 * Added clipping on debris by the saferoom.
-* Removed glass doors on The Henricks store.
+* Added a filing cabinet to indicate an invisible clip in the offices.
+* Removed glass doors on The Hendricks store.
 * Added a plant pot by forklift event to cover up an invisible wall by the signs.
 * Added textures for unmarked breakable walls.
 * Opened up a breakable wall on a store in the first mall area.
