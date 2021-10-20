@@ -34,6 +34,7 @@
 * Made the helicopter always spawn.
 * Removed the deadly helicopter blade.
 * Removed the tank run away tank sequence.
+* Made the barricade event behave as a gauntlet event instead of a finale event.
 * Made the barricade event end when the barricade has stopped burning.
 * Made the event always last the same amount of time.
 * Removed delay on the trigger by the end saferoom that stops the event, and prevented infected from triggering it.
