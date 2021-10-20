@@ -1,7 +1,3 @@
-`> **Developer Note:**`
-
-`<img src="image" width="400">`
-
 ### Dead Before Dawn DC Maps
 1. [Anna Is Gone](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dead-Before-Dawn-DC-1-Anna-Is-Gone)
 2. [The Mall](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Dead-Before-Dawn-DC-2-The-Mall)
@@ -105,6 +101,8 @@
 
 ### Props
 * Removed the AC vent cover in the saferoom and replace it with a fence (ghosts can pass through this fence).
+<img src="https://i.imgur.com/CrUYVP3.jpeg" width="400">
+
 * Added additional boxes at the vent drop, to prevent players standing in the spit block area.
 * Added a fence to block the back of the security room in the gun store, to prevent standing in the spit block area.
 * Added a vending machine outside the gun shop.
@@ -137,7 +135,11 @@
 
 ### Ladders
 * Added an infected ladder to climb to the upper floor outside saferoom.
+<img src="https://i.imgur.com/KiHOiXU.jpeg" width="400">
+
 * Added infected ladders to climb over fences by the end saferoom.
+<img src="https://i.imgur.com/CvutONE.jpeg" width="400">
+<img src="https://i.imgur.com/ZtYX7Aj.jpeg" width="400">
 
 <hr>
 
