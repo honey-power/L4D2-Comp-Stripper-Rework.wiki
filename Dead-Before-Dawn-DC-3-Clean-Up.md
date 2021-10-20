@@ -87,7 +87,6 @@
 * Prevented players from getting stuck under grass outside the millionth customer door.
 
 ### Nuisance & Quality of Life Changes
-* Added a visual indication of spit block area.
 * Changed color of alarmed ATMs to make it obvious which ones are alarmed, hide sprites when alarm is done, made sound end sooner.
 * Removed ragdolls.
 * Removed breakable ceiling panels by the west door event.
@@ -145,3 +144,4 @@
 
 ### Spit Block
 * Blocked spit in the vent where players are forced to crouch.
+    * Added a visual indication of spit block area.
