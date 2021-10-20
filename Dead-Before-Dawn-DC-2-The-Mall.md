@@ -127,17 +127,15 @@
 
 ### Ladders
 * Added an infected ladder to climb over van at the start of the mall area.
-<img src="image" width="400">
+<img src="https://i.imgur.com/GVpIeEH.jpeg" width="400">
 
 * Added infected ladders to climb over the walls around the event.
-<img src="image" width="400">
+<img src="https://i.imgur.com/nobLRHR.jpeg" width="400">
+<img src="https://i.imgur.com/gANsG1V.jpeg" width="400">
 
 * Added infected ladders to climb on low shelves in the warehouse.
-<img src="image" width="400">
-<img src="image" width="400">
-<img src="image" width="400">
-<img src="image" width="400">
-<img src="image" width="400">
+<img src="https://i.imgur.com/85Y1UCu.jpeg" width="400">
+<img src="https://i.imgur.com/3JhYqpg.jpeg" width="400">
 
 * Added infected ladders to climb on the upper part of the roof section.
-<img src="image" width="400">
+<img src="https://i.imgur.com/AWENwX1.jpeg" width="400">
