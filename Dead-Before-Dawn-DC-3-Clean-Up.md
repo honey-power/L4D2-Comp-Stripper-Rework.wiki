@@ -125,7 +125,7 @@
 ### Triggers
 * Removed weird teleport triggers throughout the map (don't seem to be used).
 * Removed push trigger at the west door event.
-* Players will move 40% faster while being forced to crouch through the event.
+* Players will move 40% faster while being forced to crouch through the vent.
     * Requires l4d2_slowdown_control.
 * Adjusted position of auto crouch trigger slightly.
 * Removed weird kill triggers after the gun shop.
