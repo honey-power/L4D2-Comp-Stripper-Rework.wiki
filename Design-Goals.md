@@ -2,9 +2,7 @@
  [Viewing Changes In Game (Next) ->](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Viewing-Changes-In-Game)
 
 ## What are the goals?
-This page sets out the overall design goals of the project which inform how changes are designed. These principles are flexible, but should always be kept in mind and reviewed when making significant changes. Player feedback on changes should be checked against these goals to see if these principles are being met.
-
-These are not "rules", just some goals and points to keep in mind. There are of course exceptions, such as if a change is beneficial to the quality of gameplay, an experimental change that may be removed or adjusted, or is simply trying to encourage players to play maps that almost never get played.
+This page sets out the overall design goals this project follows. These are not rules, but they are always considered when making changes, along with player responses and feedback.
 
 There are **5** main goals that changes should be designed to meet:
 1. Gameplay balance
@@ -17,8 +15,8 @@ There are **5** main goals that changes should be designed to meet:
 ### General
 * Observe how players adapt to changes and make adjustments as necessary.
     * Give time for players to familiarize themselves with changes before making further adjustments.
-    * Sometimes a change will not always play out how you thought it might, or may even go unnoticed by most players.
-    * Try to understand why players perceive a change in the way that they do and how that perception could be improved.
+    * Sometimes a change will not always play out as intended, or can even go unnoticed by most players.
+    * Try to understand players' perception of a change and adjust to improve it.
 
 ### Gameplay balance
 * Avoid blocking or removing established strategies entirely, instead try to find a way to balance for both teams and provide counter play.
