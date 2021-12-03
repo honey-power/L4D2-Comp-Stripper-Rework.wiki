@@ -1,4 +1,4 @@
-[<- (Previous) Design Principles & Goals](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Design-Principles-&-Goals) |
+[<- (Previous) Design Goals](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Design-Goals) |
  [Viewing Changes In Game (Next) ->](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Viewing-Changes-In-Game)
 
 
