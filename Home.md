@@ -33,8 +33,7 @@ More information on general L4D2 mapping can be found on the **[Valve Developer 
 
 ### Design & Contribution Guides
 1. **[Contribution Style Guide](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Contribution-Style-Guide)**
-2. **[Design Principles & Goals](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Design-Principles-&-Goals)**
-3. **[GitHub Guide](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/GitHub-Guide)**
+2. **[Design Goals](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Design-Goals)**
 
 ### Miscellaneous Guides
 1. **[Viewing Changes In Game](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Viewing-Changes-In-Game)**
