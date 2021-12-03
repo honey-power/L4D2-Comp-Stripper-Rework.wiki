@@ -1,2 +1,2 @@
-[<- (Previous) Hammer Editor Guide - Basics](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hammer-Editor-Guide-(Basics)) |
+[<- (Previous) Hammer Editor Guide](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hammer-Editor-Guide) |
  [Design Goals (Next) ->](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Design-Goals)
