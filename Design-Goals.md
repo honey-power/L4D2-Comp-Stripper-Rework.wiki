@@ -1,5 +1,5 @@
 [<- (Previous) Contribution Style Guide](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Contribution-Style-Guide) |
- [GitHub Guide (Next) ->](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/GitHub-Guide)
+ [Viewing Changes In Game (Next) ->](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Viewing-Changes-In-Game)
 
 ## What are the goals?
 This page sets out the overall design goals of the project which inform how changes are designed. These principles are flexible, but should always be kept in mind and reviewed when making significant changes. Player feedback on changes should be checked against these goals to see if these principles are being met.
