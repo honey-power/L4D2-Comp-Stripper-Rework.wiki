@@ -1,4 +1,4 @@
-[<- (Previous) GitHub Guide](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/GitHub-Guide) |
+[<- (Previous) Design Goals](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Design-Goals) |
  [Understanding Bitwise Operations and Spawnflags (Next) ->](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Understanding-Bitwise-Operations-and-Spawnflags)
 
 ### ShowUpdate() function
