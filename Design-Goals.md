@@ -13,7 +13,7 @@ There are **5** main goals that changes should be designed to meet:
 4. Quality of life improvements
 5. Quality control
 
-## Principles
+## Goals
 ### General
 * Observe how players adapt to changes and make adjustments as necessary.
     * Give time for players to familiarize themselves with changes before making further adjustments.
