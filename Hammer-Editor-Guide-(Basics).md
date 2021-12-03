@@ -1,4 +1,4 @@
 [<- (Previous) Stripper:Source Guide - Advanced](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Stripper:Source-Guide-(Advanced)) |
- [Hammer Editor Guide - Advanced (Next) ->](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hammer-Editor-Guide-(Advanced))
+ [Additional Tools Guide (Next) ->](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Additional-Tools-Guide)
 
 This will only cover Hammer knowledge needed for Stripper edits, there are plenty of Hammer tutorials out there for making maps.
