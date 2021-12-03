@@ -10,7 +10,7 @@
 
 #### Design & Contribution Guides
 [Contribution Style Guide](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Contribution-Style-Guide) |
-  [Design Principles & Goals](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Design-Principles-&-Goals)
+  [Design Goals](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Design-Goals)
 
 #### Miscellaneous Guides
 [Viewing Changes In Game](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Viewing-Changes-In-Game) |
