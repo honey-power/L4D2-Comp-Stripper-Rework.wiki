@@ -40,8 +40,7 @@ There are **5** main goals that changes should be designed to meet:
 ### Exploit prevention and fairness
 * Exploits that are known and actively being abused that provide a definite unfair advantage for one team should be blocked.
     * **However**, not all "exploits" are necessarily problematic or provide an actual advantage with no drawbacks or risks. As such, judgement should be used to decide blocking an exploit is appropriate, or if it is a skilful use of map knowledge.
-* Changes should not create a significantly unfair situations for one or both teams.
-    * For example: creating a spot that is unreachable or unpathable spot for one team, but not the other team.
+* Changes should not give a significant unjustified advantage to one team.
 * Rather than blocking "unfair" spots where infected cannot reach survivors easily, consider adding infected counter play for those spots.
     * Now that new infected ladders can be added that allow infected to reach any part of a map, blocking these spots is less necessary.
     * Where there is no good way to improve infected access to these spots they can be blocked, but care should be taken to not restrict survivor positioning too much.
@@ -87,12 +86,7 @@ There are **5** main goals that changes should be designed to meet:
 * Avoid adding in hittable types that do not appear in the map or campaign.
 * Changes should not unpredictably block player movement and cause frustration.
 * Changes should be implemented with great care, effort and accuracy, props and fixes should not be lazily added to a map with little effort put into their placement.
-* Performance considerations should be made when there are a significant number of additions to maps.
-    * Large numbers of props could affect performance on weaker PCs, by default dynamic props seem to always render regardless of range or **[visleaf](https://developer.valvesoftware.com/wiki/Visleaf)**.
-    * Source engine maps can only contain a **[limited](https://developer.valvesoftware.com/wiki/Entity_limit)** number of entities, going over these limits can cause instability or crashes. Some official maps are already dangerously close to these limits.
-* Where Stripper:Source or other more reliable solutions are available, plugins or other mods should be avoided as they can cause unintended or unnoticed issues, while Stripper is 100% issue free when used correctly.
-* Directly modifying the official `anv_` VScripts should **always** be avoided where possible. Changes from these scripts can easily be removed or reverted using Stripper.
-    * Modifying any of these files **will** cause issues when further updates are made to the game as any local modifications will overwrite the updated files.
+* Avoid adding too many props or noticeable changes to maps as players will often perceive changes that are more obvious in a negative way.
 
 
 ## Custom Campaigns
