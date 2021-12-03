@@ -27,8 +27,6 @@ More information on general L4D2 mapping can be found on the **[Valve Developer 
 3. **[Stripper:Source Guide - Basics](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Stripper:Source-Guide-(Basics))**
 4. **[Stripper:Source Guide - Advanced](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Stripper:Source-Guide-(Advanced))**
 5. **[Hammer Editor Guide - Basics](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hammer-Editor-Guide-(Basics))**
-6. **[Hammer Editor Guide - Advanced](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hammer-Editor-Guide-(Advanced))**
-7. **[Additional Tools Guide](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Additional-Tools-Guide)**
 
 
 ### Design & Contribution Guides
