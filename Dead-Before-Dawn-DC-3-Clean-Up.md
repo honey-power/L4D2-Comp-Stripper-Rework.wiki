@@ -99,7 +99,8 @@
 * Reduced health of a breakable wall by the end saferoom.
 
 ### Props
-* Removed the AC vent cover in the saferoom and replace it with a fence (ghosts can pass through this fence).
+* Removed the AC vent cover in the saferoom and replace it with a fence
+    * Infected ghosts can pass through this fence.
 <img src="https://i.imgur.com/CrUYVP3.jpeg" width="400">
 
 * Added additional boxes at the vent drop, to prevent players standing in the spit block area.
