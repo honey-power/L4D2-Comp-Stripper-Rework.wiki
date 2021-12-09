@@ -52,7 +52,7 @@
 * Made the fences at the end of the map solid for infected.
 
 ### Props
-* Added hedges behind fence near the saferoom.
+* Added hedges behind the fences near the start of the map.
 
 ### Ladder / Elevator Attack Nerf
 
