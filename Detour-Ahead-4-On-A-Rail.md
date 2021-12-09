@@ -56,7 +56,7 @@
 * Added clipping on car stoppers by the end saferoom.
 
 ### Props
-* Added a ramp at the event drop to stop it from being a one way drop.
+* Added a ramp at the event drop so that it is no longer a one way drop.
 * Added railings to reduce deaths along most of the bridge.
 
 ### Ladder / Elevator Attack Nerf
