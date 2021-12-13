@@ -26,12 +26,10 @@ Add the files located in `cfg/stripper/` on this repo to `left4dead2/addons/stri
 This section will cover adding the Stripper rework to your competitive config.<br>
 See **[SirPlease/L4D2-Competitive-Rework](https://github.com/SirPlease/L4D2-Competitive-Rework)** for how to set competitive configs on your server.
 
-The files found in this repo are already located in the correct folders for integration with competitive configs, however to get the changes to load with a config the files need to be within that config's folders.
-
 ### cfg/cfgogl/
-Create a folder for your config within `cfg/cfgogl/` and add the `mapinfo.txt` file found on this repo to the folder, overwriting the existing file.<br>
+Create a folder for your config within `cfg/cfgogl/` and add the `mapinfo.txt` file found on this repo to the folder<br>
 * Example: `cfg/cfgogl/zonemod/`<br>
-This file defines the map distance points and tank spawn blocking values.
+This file sets map distance changes, tank/witch spawn ban ranges, and saferoom areas for confoglcompmod.
 
 The `.cfg` files found in `cfg/cfgogl/` are loaded by replacing the relevant sections in your config's `shared_settings.cfg` file with:
 * Example: `exec cfgogl/boss_spawns`
