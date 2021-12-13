@@ -1,1 +1,0 @@
-[Server Installation Guide (Next) ->](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Server-Installation-Guide)
