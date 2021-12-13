@@ -8,7 +8,6 @@ Some files in the Stripper rework apply global changes that are not config depen
 
 ## Installing Stripper Rework Globally
 This section will cover how to install the Stripper rework as the default Stripper config that always loads on your server. If you are looking for instructions to add the Stripper rework to your competitive config see the **[next](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Server-Installation-Guide#adding-stripper-rework-to-configs)** section.<br>
-If your server always auto-loads a config that is set up through **[SirPlease/L4D2-Competitive-Rework](https://github.com/SirPlease/L4D2-Competitive-Rework)**, see the next section also.
 
 ### cfg/cfgogl/
 Depending on how your server loads confogl you will need to place the `mapinfo.txt` file found in this folder in one of the following locations, replacing the existing `mapinfo.txt` file if it exists:
@@ -24,7 +23,7 @@ Add the files located in `cfg/stripper/` on this repo to `left4dead2/addons/stri
 
 
 ## Adding Stripper Rework To Configs
-This section will cover adding the Stripper rework to your competitive config.
+This section will cover adding the Stripper rework to your competitive config. See **[SirPlease/L4D2-Competitive-Rework](https://github.com/SirPlease/L4D2-Competitive-Rework)** on how to set competitive configs.
 
 The files found in this repo are already located in the correct folders for integration with competitive configs, however to get the changes to load with a config the files need to be within that config's folders.
 
