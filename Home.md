@@ -22,11 +22,10 @@ More information on general L4D2 mapping can be found on the **[Valve Developer 
 
 ## Guides
 ### Technical Guides
-1. **[Setup Guide](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Setup-Guide)** - Setting up SourceMod / Stripper:Source on a local server / your server
-2. **[Server Installation Guide](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Server-Installation-Guide)** - Integrating with your config
-3. **[Stripper:Source Guide - Basics](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Stripper:Source-Guide-(Basics))**
-4. **[Stripper:Source Guide - Advanced](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Stripper:Source-Guide-(Advanced))**
-5. **[Hammer Editor Guide](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hammer-Editor-Guide)**
+1. **[Server Installation Guide](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Server-Installation-Guide)** - Integrating with your config
+2. **[Stripper:Source Guide - Basics](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Stripper:Source-Guide-(Basics))**
+3. **[Stripper:Source Guide - Advanced](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Stripper:Source-Guide-(Advanced))**
+4. **[Hammer Editor Guide](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hammer-Editor-Guide)**
 
 
 ### Design & Contribution Guides
