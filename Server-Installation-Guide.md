@@ -23,7 +23,7 @@ Add the files located in `cfg/stripper/` on this repo to `left4dead2/addons/stri
 
 
 ## Adding Stripper Rework To Configs
-This section will cover adding the Stripper rework to your competitive config.
+This section will cover adding the Stripper rework to your competitive config.<br>
 See **[SirPlease/L4D2-Competitive-Rework](https://github.com/SirPlease/L4D2-Competitive-Rework)** for how to set competitive configs on your server.
 
 The files found in this repo are already located in the correct folders for integration with competitive configs, however to get the changes to load with a config the files need to be within that config's folders.
