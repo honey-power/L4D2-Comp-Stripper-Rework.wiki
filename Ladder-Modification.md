@@ -8,4 +8,5 @@ All ladders have an origin of `0 0 0` and angle of `0 0 0`, this creates some li
 https://i.imgur.com/we7Hado.png
 
 https://github.com/devilesk/rl4d2l-plugins#l4d2_ladder_editorsp
+
 https://github.com/devilesk/rl4d2l-plugins/blob/master/l4d2_ladder_editor.sp
