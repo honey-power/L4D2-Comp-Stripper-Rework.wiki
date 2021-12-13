@@ -7,7 +7,7 @@ Some files in the Stripper rework apply global changes that are not config depen
 * All files in: `scripts/vscripts/`
 
 ## Installing Stripper Rework Globally
-This section will cover how to install the Stripper rework as the default Stripper config that always loads on your server. If you are looking for instructions to add the Stripper rework to your config see the **[next](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Server-Installation-Guide#adding-stripper-rework-to-configs)** section.<br>
+This section will cover how to install the Stripper rework as the default Stripper config that always loads on your server. If you are looking for instructions to add the Stripper rework to your competitive config see the **[next](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Server-Installation-Guide#adding-stripper-rework-to-configs)** section.<br>
 If your server always auto-loads a config that is set up through **[SirPlease/L4D2-Competitive-Rework](https://github.com/SirPlease/L4D2-Competitive-Rework)**, see the next section also.
 
 ### cfg/cfgogl/
