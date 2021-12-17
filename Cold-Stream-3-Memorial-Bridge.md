@@ -53,9 +53,6 @@
 * Added fences to reduce death potential by the ladder at the end of the bridge.
 <img src="https://i.imgur.com/2M1RcWs.jpeg" width="400">
 
-* Added planks in water after the bridge.
-<img src="https://i.imgur.com/ktuBmXh.jpeg" width="400">
-
 * Added dumpsters by the end saferoom.
 <img src="https://i.imgur.com/m3UR4Jr.jpeg" width="400">
 
