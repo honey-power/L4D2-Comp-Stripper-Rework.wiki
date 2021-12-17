@@ -23,7 +23,8 @@
 
 ### Director & Event Modification
 * Reduced the difficulty of the junkyard event:
-    * Reduced the size of hordes that spawn when starting the generators.
+    * Removed the horde that spawns when the event is started.
+    * Removed the horde when the crane is lifting the container.
 
 ### Map Items
 
