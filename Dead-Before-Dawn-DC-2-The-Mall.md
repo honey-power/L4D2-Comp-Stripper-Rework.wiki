@@ -85,6 +85,7 @@
 ### Nuisance & Quality of Life Changes
 * Added clipping on debris by the event.
 * Allowed infected to break the door on the truck by the event.
+* Fixed infected ghosts falling through the plank walkway in the warehouse.
 * Added an arrow to help direct survivors on the rooftop.
 * Removed one of the breakable doors by the stair choke after the rooftop and block the back of the room.
 * Removed a crate that blocks the stairs after the rooftop.
