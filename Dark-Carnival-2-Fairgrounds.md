@@ -112,9 +112,8 @@
 * Added extra trains to the slide train tracks.
 * Added a hedge by the restrooms after the slide.
 * Added an AC vent on the restrooms roof after the slide.
-* Added a fence cover and vending machine in the area before the carousel.
+* Added a fence cover in the area before the carousel.
 <img src="https://i.imgur.com/WrzBfic.jpeg" width="400">
-<img src="https://i.imgur.com/PDkNtZv.jpeg" width="400">
 
 > **Developer Note:** This will help with LOSing tanks after the one way drop, but also open up some potential spawn options.
 * Added a hedge by the stairs leading to the end saferoom.
@@ -188,4 +187,7 @@
 
 * Added a potential pill spawn to one of the game buildings.
 
-<hr>
+### Carousel Room
+* Opened up access to a room after the drop by the carousel for survivors.
+<img src="https://i.imgur.com/3vt38HW.jpeg" width="400">
+<img src="https://i.imgur.com/ybnp4v8.jpeg" width="400">
