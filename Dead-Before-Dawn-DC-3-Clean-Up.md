@@ -28,7 +28,7 @@
 * West Door Event:
     * Made the west door event use a gauntlet script instead of scripted common spawns.
     * Reduced time taken to close the doors to 7 seconds.
-    * Reduced the time taken for the "Real Zoey" door to open after the event ends.
+    * Added a sound to indicate when the door has opened.
 * Millionth Customer Door Event:
     * Made the millionth customer door event use a gauntlet script.
     * Made the event start faster.
