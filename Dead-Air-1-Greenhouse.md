@@ -41,6 +41,8 @@
 
 * Blocked survivors from getting on the greenhouse roof.
 * Blocked survivors from standing on the satellite dish roof.
+* Blocked survivors from getting punched onto the AC unit by the ladder.
+* Blocked survivors from standing on a ledge by the one way drop.
 
 ### Out of Bounds
 
