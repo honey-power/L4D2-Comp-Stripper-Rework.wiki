@@ -82,8 +82,8 @@
 * Removed the barrel on the top of the stack by the shed.
 
 ### Props
-* Added a highway sign and barrel to the bridge above the open area near the start.
-<img src="https://i.imgur.com/qYMYSKt.jpg" width="400">
+* Added highway barrels to the bridge above the open area near the start.
+<img src="https://i.imgur.com/hlB8u7C.jpeg" width="400">
 
 * Added a tree behind the fence near the start.
 <img src="https://i.imgur.com/tbd9oFg.jpeg" width="400">
@@ -123,8 +123,6 @@
 
 ### Ladder / Elevator Attack Nerf
 * Added a pipe to stand on at the sewer ladder.
-* Added guard railings at the top of the sewer exit ladder.
-<img src="https://i.imgur.com/T266YHI.jpg" width="400">
 
 ### Map Sounds
 * Prevented survivors from saying the same annoying lines every single round:
