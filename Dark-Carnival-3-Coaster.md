@@ -83,8 +83,6 @@
 * Improved clipping on the ramp leading to the end saferoom to stop players from getting stuck.
 
 ### Props
-* Added 2 physics prop bins outside the starting saferoom for an extra, but preventable, spawn.
-<img src="https://i.imgur.com/qasNrAz.jpeg" width="400">
 
 ### Ladder / Elevator Attack Nerf
 
