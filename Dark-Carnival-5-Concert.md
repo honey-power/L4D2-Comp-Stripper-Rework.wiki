@@ -59,7 +59,7 @@
 <img src="https://i.imgur.com/vPWjaFy.jpeg" width="400">
 
 * Added barriers in the pre-finale area to make getting hittables inside harder.
-<img src="https://i.imgur.com/IkTzHDP.jpeg" width="400">
+<img src="https://i.imgur.com/tLjLLTO.jpeg" width="400">
 
 > **Developer Note:** Rather than removing the new hittables altogether simply because of the early tank, making them harder to get in play will make them a less viable option, especially when it comes to getting more than 1 hittable.
 * Added additional vending machines by the restrooms, covering up the garbage cans.
