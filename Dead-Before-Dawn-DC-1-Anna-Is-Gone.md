@@ -31,7 +31,7 @@
 * Removed the preacher car event.
 * Removed the jet bombing run event.
 * Removed scripted witch spawn.
-* Made the helicopter always spawn.
+* Made the helicopter always spawn and crash when the map starts.
 * Removed the deadly helicopter blade.
 * Removed the tank run away tank sequence.
 * Made the barricade event behave as a gauntlet event instead of a finale event.
