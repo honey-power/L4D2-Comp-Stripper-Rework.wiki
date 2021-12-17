@@ -71,7 +71,7 @@
 * Added props to visualize ladders between motel balconies.
 * Blocked survivors from being able to spawn tanks early and get extra distance by jumping at a fence near the pool.
 * Improved clipping on the police car to stop players getting stuck on the lights.
-* Added a billboard on the motel roof by the one way drop to show where the skybox cuts through the map, and to block LOS for spawns.
+* Added fences on the motel roof by the one way drop to show where the skybox cuts blocks off the roof.
 
 ### Props
 * Added extra shrubs on both sides of the saferoom.
@@ -111,6 +111,7 @@
 <img src="https://i.imgur.com/NxnNbkb.jpeg" width="400">
 
 * Added some fence covers around the end saferoom area.
+* Added highway barrels by the end saferoom.
 * Added concrete blocks and ramps to the end saferoom roof
 <img src="https://i.imgur.com/mEPR6PA.jpg" width="400">
 
