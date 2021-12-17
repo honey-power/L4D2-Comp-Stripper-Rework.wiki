@@ -86,6 +86,7 @@
 * Added missing texture to roof in the event area.
 * Ghost SI can pass through the bus station doors before they are open.
 * Added props to improve visibility of ladders on the bus station building due to the lighting.
+* Added a failsafe on the CEDA trailer exit door to prevent softlocks.
 
 ### Props
 * Extended the wall by the stairs at the park entrance on the left side of the park.
