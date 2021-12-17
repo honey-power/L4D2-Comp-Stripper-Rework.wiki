@@ -38,7 +38,7 @@
 ### Ammo Piles
 * Made the ammo piles in the warehouse and raised house always spawn.
 * Added an ammo pile on platform by warehouse entrance.
-* Added an ammo pile after dropping out of the final house.
+* Added an ammo pile before dropping out of the final house.
 
 ### Hittables
 
@@ -95,9 +95,6 @@
 * Added an infected ladder to get on warehouse roof from right corner.
 * Added an infected ladder to get on warehouse roof outside the forklift room.
 * Added infected ladders to climb up the warehouse loading bay platform.
-* Added a replacement survivor ladder for train car before the bridge.
-<img src="https://i.imgur.com/5qZtu4Y.jpeg" width="400">
-
 * Added an infected ladder to get on the bridge from above the end saferoom.
 * Fixed an unusable infected ladder on the fence by the final house.
 
