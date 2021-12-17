@@ -3,8 +3,8 @@
 > **Developer Note:** Disabled by default, uncomment the `Witch Removal` section in `global_filters.cfg` to enable.
 
 ### Entity Type Fixes
-* Converted all `prop_physics_multiplayer` entities to `prop_physics` entities.
-    * Some custom campaigns used this redundant entity type that serves no purpose in L4D2, which was preventing the physics prop changes below from being applied to them.
+* Converted all `prop_physics_multiplayer` hittable props to `prop_physics` or `prop_physics_override` entities.
+    * Some custom campaigns used this redundant entity type that serves no purpose in L4D2, and causes issues with some plugins.
 
 ### Item Density Fixes
 * Fixed maps setting item density to **0** for the following items:
