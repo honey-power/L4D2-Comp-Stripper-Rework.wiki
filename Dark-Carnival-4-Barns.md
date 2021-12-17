@@ -34,21 +34,11 @@
 * Removed pills that spawn in an inaccessible room.
 
 ### Ammo Piles
-* Added an ammo pile by the game hut after the bumper cars.
-<img src="https://i.imgur.com/g3rpAhb.jpg" width="400">
-
+* Added an ammo pile after the bumper cars.
 * Added an ammo pile on the picnic tables outside the barn.
-<img src="https://i.imgur.com/NeIJSaO.jpeg" width="400">
 
 ### Hittables
 * Removed one of the bumper cars from the saferoom.
-* Removed one of the dumpsters outside the bumper cars exit.
-<img src="https://i.imgur.com/JSqlE37.jpeg" width="400">
-
-* Added a hittable forklift in the area past the hedges after the bumper cars.
-<img src="https://i.imgur.com/kRcdq7r.jpg" width="400">
-
-> **Developer Note:** The forklift doubles as a more effective spawn and additional hittable here to add more variety. The dumpster was removed to compensate and reduce dependence on hittables here, as well as making it easier to spawn behind the other nearby dumpster.
 
 ### Exploits Blocked
 * Blocked survivors from standing on the saferoom roof.
@@ -100,7 +90,9 @@
 * Added a stack of tires in the bumper car area.
 <img src="https://i.imgur.com/xdjEQ40.jpeg" width="400">
 
-* Added porta potty by hedges after bumper cars.
+* Added porta potty and generator by hedges after bumper cars.
+<img src="https://i.imgur.com/wXoYDE8.jpeg" width="400">
+
 * Added some AC vents on the barn roof.
 * Added a vending machine before the stairs at the event.
 * Added some plywood on the CEDA balcony at the event for spawns.
