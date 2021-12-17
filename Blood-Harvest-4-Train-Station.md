@@ -70,17 +70,11 @@
 * Added a train car blocking the fastest route under the raised house.
 <img src="https://i.imgur.com/tuKOweN.jpeg" width="400">
 
-* Added crates to jump on the train before the bridge instead of the hard to use ladder.
-<img src="https://i.imgur.com/aTVhbH0.jpg" width="400">
-
-* Added a train ore car to block the bridge entrance with a plank to cross onto it from the other train.
-<img src="https://i.imgur.com/h9xNtLG.jpeg" width="400">
+* Added a train ore car to block the bridge entrance and a ladder to climb up it.
+<img src="https://i.imgur.com/5fx9vKX.jpeg" width="400">
 
 * Added a train car and car on the bridge after the ore car.
 <img src="https://i.imgur.com/J0izMCD.jpeg" width="400">
-
-* Added a flat train car and hay bales by the scaffolding.
-<img src="https://i.imgur.com/Wnx0SIZ.jpeg" width="400">
 
 * Added a train car outside end saferoom.
 <img src="https://i.imgur.com/UPeGmf0.jpeg" width="400">
