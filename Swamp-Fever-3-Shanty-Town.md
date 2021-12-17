@@ -149,6 +149,8 @@
 <img src="https://i.imgur.com/Q8OgOjX.jpg" width="400">
 <img src="https://i.imgur.com/02UOueX.jpeg" width="400">
 
+* Added an infected ladder to climb up to the disconnected house by the boardwalk.
+
 * Added an infected ladder to climb over the orange fence by the boardwalk.
 <img src="https://i.imgur.com/1FG5bWM.jpg" width="400">
 
@@ -166,10 +168,3 @@
 <img src="https://i.imgur.com/etUqG5p.jpg" width="400">
 <img src="https://i.imgur.com/QOTff2R.jpeg" width="400">
 <img src="https://i.imgur.com/SoK9eHN.jpeg" width="400">
-
-### Disconnected Boardwalk House Walkway
-* Extended the boardwalk to reach the disconnected house with the broken stairs.
-<img src="https://i.imgur.com/oTH1f9O.jpeg" width="400">
-<img src="https://i.imgur.com/glVevLn.jpeg" width="400">
-
-> **Developer Note:** This gives both the survivors and the infected an additional area to utilize, and provides some extra cover from hittables.
