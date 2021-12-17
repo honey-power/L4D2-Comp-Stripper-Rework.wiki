@@ -43,6 +43,7 @@
 ### Ammo Piles
 * Added an ammo pile in the pool room.
 * Added an ammo pile in the jazz club.
+* Added an ammo pile before the one way drop.
 * Adjusted the position of the floating ammo pile by the event.
 
 ### Hittables
