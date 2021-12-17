@@ -12,6 +12,8 @@
 <hr>
 
 ### Distance Points
+**Vanilla:** <br>
+**Rework:** <br>
 
 ### Tank Ban Range
 
