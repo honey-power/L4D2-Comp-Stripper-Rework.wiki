@@ -10,7 +10,7 @@
 ### Distance Points
 **Vanilla:** 800  
 **Zonemod 1.9.X:** 400  
-**Rework:** 700  
+**Rework:** 400<br>
 
 ### Tank Ban Range
 **Vanilla:** N/A  
@@ -25,10 +25,6 @@
 <hr>
 
 ### Director & Event Modification
-* A pre-event tank now spawns once the survivors reach the collapsed fence (before dropping).
-    * The tank is spawned by the docks, giving the survivors some time to prepare but not allowing them to rush to burger tank.
-<img src="https://i.imgur.com/1Y9hekg.jpeg" width="400">
-
 * Every alarm car is active.
 
 ### Map Items
