@@ -28,11 +28,6 @@
 <hr>
 
 ### Director & Event Modification
-* Reduced the intensity of the horde during the event.
-* Main Street Event:
-    * The horde will stop if survivors do not progress, and will resume if the survivors progress far enough (vanilla behaviour).
-    * If the horde resumes during tank due to progression, it will spawn **10** common every **10** seconds, instead of the full amount the event normally spawns.
-    * Chat prints have been added to inform players of these states.
 
 ### Map Items
 * Removed pill spawns by the end saferoom.
