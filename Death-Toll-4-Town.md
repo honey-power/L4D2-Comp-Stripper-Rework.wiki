@@ -28,6 +28,7 @@
 <hr>
 
 ### Director & Event Modification
+* Reduced the intensity of the horde during the event.
 
 ### Map Items
 * Removed pill spawns by the end saferoom.
