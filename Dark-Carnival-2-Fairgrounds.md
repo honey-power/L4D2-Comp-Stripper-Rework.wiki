@@ -120,6 +120,8 @@
 * Added an open tent with some concert equipment by the end saferoom.
 <img src="https://i.imgur.com/H73h4xI.jpg" width="400">
 
+* Added a tent by the end saferoom.
+
 * Added some porta potties by the end saferoom.
 * Added a vending machine by the end saferoom.
 <img src="https://i.imgur.com/b0n1eg2.jpeg" width="400">
