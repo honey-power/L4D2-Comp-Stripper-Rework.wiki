@@ -31,6 +31,8 @@
 > **Developer Note:** Due to limitations with modifying finale scripts, this applies to all configs.
 
 ### Map Items
+* Added 1 melee weapon spawn before the elevator.
+* Added 1 melee weapon spawn by the information stand.
 
 ### Ammo Piles
 
