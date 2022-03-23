@@ -98,9 +98,6 @@
 <img src="https://i.imgur.com/xXTqWYX.jpg" width="400">
 
 * Added rocks at the top of the one way drop.
-* Added a shrub wall on the island before the final hill.
-<img src="https://i.imgur.com/h8aza11.jpg" width="400">
-
 * Added a tree in the back of the open area before the steep hill.
 * Added a bus at the top of the hill before the end saferoom.
 <img src="https://i.imgur.com/cmnlp4E.jpg" width="400">
