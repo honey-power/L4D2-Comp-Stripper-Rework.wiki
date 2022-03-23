@@ -67,6 +67,8 @@
 * Added a bus outside the saferoom.
 <img src="https://i.imgur.com/ATTyQnb.jpeg" width="400">
 
+* Added a fallen tree to cross between the cliffs in the valley to get above the saferoom.
+
 ### Ladder / Elevator Attack Nerf
 
 ### Map Sounds
