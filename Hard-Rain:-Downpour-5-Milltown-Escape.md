@@ -5,15 +5,15 @@
 ### Hard Rain: Downpour Maps
 1. [Milltown](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain:-Downpour-1-Milltown)
 2. [Sugarmill](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain:-Downpour-2-Sugar-Mill)
-3. [Sugarmill Return](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain:-Downpour-3-Mill-Escape)
-4. [Milltown Return](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain:-Downpour-4-Return-To-Town)
-5. [Milltown Escape](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain:-Downpour-5-Town-Escape)
+3. [Sugarmill Return](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain:-Downpour-3-Sugarmill-Return)
+4. [Milltown Return](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain:-Downpour-4-Milltown-Return)
+5. [Milltown Escape](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain:-Downpour-5-Milltown-Escape)
 
 <hr>
 
 ### Distance Points
-**Vanilla:** <br>
-**Rework:** <br>
+**Vanilla:** 600<br>
+**Rework:** 600<br>
 
 ### Tank Ban Range
 
@@ -24,6 +24,7 @@
 ### Director & Event Modification
 
 ### Map Items
+* Added pistols on the docks in the starting saferoom.
 
 ### Ammo Piles
 
@@ -36,6 +37,7 @@
 ### Stuck Spots
 
 ### Nuisance & Quality of Life Changes
+* Allowed any infected to break the Save 4 Less store windows.
 
 ### Props
 
@@ -50,9 +52,8 @@
 ### Triggers
 
 ### Ladders
+#### Latest Map Version
+* Fixed broken ladder on the collapsed fence after the burger tank.
 
-### [Map Specific Changes]
-
-<hr>
-
-### Spit Block
+#### Older Map Version
+* Fixed broken ladder on Self Storage building roof.
