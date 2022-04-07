@@ -94,7 +94,7 @@
 
 ### Hard Rain: Downpour
 1. [Milltown](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain:-Downpour-1-Milltown)
-2. [Sugar Mill](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain:-Downpour-2-Sugar-Mill)
-3. [Mill Escape](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain:-Downpour-3-Mill-Escape)
-4. [Return To Town](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain:-Downpour-4-Return-To-Town)
-5. [Town Escape](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain:-Downpour-5-Town-Escape)
+2. [Sugarmill](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain:-Downpour-2-Sugar-Mill)
+3. [Sugarmill Return](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain:-Downpour-3-Sugarmill-Return)
+4. [Milltown Return](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain:-Downpour-4-Milltown-Return)
+5. [Milltown Escape](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain:-Downpour-5-Milltown-Escape)
