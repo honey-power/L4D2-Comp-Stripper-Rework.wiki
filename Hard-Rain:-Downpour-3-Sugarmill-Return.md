@@ -1,19 +1,15 @@
-`> **Developer Note:**`
-
-`<img src="image" width="400">`
-
 ### Hard Rain: Downpour Maps
 1. [Milltown](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain:-Downpour-1-Milltown)
 2. [Sugarmill](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain:-Downpour-2-Sugar-Mill)
-3. [Sugarmill Return](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain:-Downpour-3-Mill-Escape)
-4. [Milltown Return](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain:-Downpour-4-Return-To-Town)
-5. [Milltown Escape](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain:-Downpour-5-Town-Escape)
+3. [Sugarmill Return](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain:-Downpour-3-Sugarmill-Return)
+4. [Milltown Return](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain:-Downpour-4-Milltown-Return)
+5. [Milltown Escape](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain:-Downpour-5-Milltown-Escape)
 
 <hr>
 
 ### Distance Points
-**Vanilla:** <br>
-**Rework:** <br>
+**Vanilla:** 600<br>
+**Rework:** 600<br>
 
 ### Tank Ban Range
 
@@ -26,16 +22,21 @@
 ### Map Items
 
 ### Ammo Piles
+* Added an ammo pile in the train yard.
+* Added an ammo pile in the office by the 2 silos.
 
 ### Hittables
 
 ### Exploits Blocked
+* Blocked survivors from jumping on the gas station roof.
 
 ### Out of Bounds
 
 ### Stuck Spots
 
 ### Nuisance & Quality of Life Changes
+* Fixed non-solid trees by the 2 silos.
+* Added clipping between the truck and the roof by the 2 silos.
 
 ### Props
 
@@ -50,9 +51,14 @@
 ### Triggers
 
 ### Ladders
+#### Latest Map Version
+* Added an infected ladder to get on the sugarmill saferoom roof.
+* Added an infected ladder to get on the awning in the construction site.
+* Added an infected ladder to get on the generator room roof.
+* Added an infected ladder to climb on a pipe outside the generator room.
+* Added an infected ladder to climb on the larger slanted roof by the 2 silos.
+* Added an infected ladder to climb on the roof above the bridge by the brick yard.
+* Fixed a broken infected ladder before the 2 silos.
 
-### [Map Specific Changes]
-
-<hr>
-
-### Spit Block
+#### Older Map Version
+* Fixed a broken infected ladder before the 2 silos.
