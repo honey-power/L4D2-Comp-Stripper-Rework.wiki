@@ -1,19 +1,15 @@
-`> **Developer Note:**`
-
-`<img src="image" width="400">`
-
 ### Hard Rain: Downpour Maps
 1. [Milltown](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain:-Downpour-1-Milltown)
 2. [Sugarmill](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain:-Downpour-2-Sugar-Mill)
-3. [Sugarmill Return](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain:-Downpour-3-Mill-Escape)
-4. [Milltown Return](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain:-Downpour-4-Return-To-Town)
-5. [Milltown Escape](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain:-Downpour-5-Town-Escape)
+3. [Sugarmill Return](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain:-Downpour-3-Sugarmill-Return)
+4. [Milltown Return](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain:-Downpour-4-Milltown-Return)
+5. [Milltown Escape](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain:-Downpour-5-Milltown-Escape)
 
 <hr>
 
 ### Distance Points
-**Vanilla:** <br>
-**Rework:** <br>
+**Vanilla:** 400<br>
+**Rework:** 400<br>
 
 ### Tank Ban Range
 
@@ -30,6 +26,7 @@
 ### Hittables
 
 ### Exploits Blocked
+* Blocked survivors from jumping on the house by the playground.
 
 ### Out of Bounds
 
@@ -50,9 +47,13 @@
 ### Triggers
 
 ### Ladders
+#### Latest Map Version
+* Fixed broken ladder on the collapsed fence after the burger tank.
+* Fixed broken ladders on the house by the playground.
+* Fixed broken ladder near the garage sale.
+* Added an infected ladder to climb on the house by the flower garden.
+* Added an infected ladder to climb on the sugarmill saferoom roof.
 
-### [Map Specific Changes]
-
-<hr>
-
-### Spit Block
+#### Older Map Version
+* Fixed broken ladders on the house by the playground.
+* Fixed broken ladder on a house after the one-way drop.
