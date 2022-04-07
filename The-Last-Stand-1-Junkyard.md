@@ -59,4 +59,4 @@
 * Reduced the damage of the fire by the crashed plane to 2 per tick, from 5 per tick.
 
 ### Ladders
-* Added a ladder for survivors to climb back up at the house one-way drop
+* Added a ladder for survivors to climb back up at the house one-way drop.
