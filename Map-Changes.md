@@ -93,3 +93,10 @@
 3. [Warehouse](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Detour-Ahead-3-Warehouse)
 4. [On A Rail](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Detour-Ahead-4-On-A-Rail)
 5. [Final Road](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Detour-Ahead-5-Final-Road)
+
+### Hard Rain: Downpour
+1. [Milltown](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain:-Downpour-1-Milltown)
+2. [Sugar Mill](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain:-Downpour-2-Sugar-Mill)
+3. [Mill Escape](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain:-Downpour-3-Mill-Escape)
+4. [Return To Town](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain:-Downpour-4-Return-To-Town)
+5. [Town Escape](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Hard-Rain:-Downpour-5-Town-Escape)
