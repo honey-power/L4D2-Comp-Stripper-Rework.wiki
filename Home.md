@@ -1,5 +1,7 @@
 ## Welcome to the L4D2 Competitive Stripper Rework wiki!
 
+This wiki documents **all** map changes made in this project, and contains guides for creating your own map changes and setting the project up on your server.
+
 ### [View Map Changes](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Map-Changes)
 
 <hr>
