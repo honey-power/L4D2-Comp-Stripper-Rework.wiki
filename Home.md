@@ -2,6 +2,8 @@
 
 ### [View Map Changes](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Map-Changes)
 
+<hr>
+
 If you notice any problems with the documentation raise an **[issue](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/issues)**.
 
 More information on general L4D2 mapping can be found on the **[Valve Developer Wiki](https://developer.valvesoftware.com/wiki/Main_Page)**. Comprehensive and reliable information on every aspect of the Source engine, L4D2, and mapping can be found here.
