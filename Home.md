@@ -11,7 +11,7 @@ More information on general L4D2 mapping can be found on the **[Valve Developer 
 * **[L4D2 Level Creation](https://developer.valvesoftware.com/wiki/Left_4_Dead_2_Level_Creation)**
 * **[List of L4D2 Entities](https://developer.valvesoftware.com/wiki/List_of_L4D2_Entities)**
 * **[Source Engine Entities](https://developer.valvesoftware.com/wiki/Category:Entities)**
-* **[L4D Level Creation](https://developer.valvesoftware.com/wiki/Left_4_Dead_Level_Creation)** - Written for L4D1, but most of it applies to L4D2
+* **[L4D Level Creation Guides](https://developer.valvesoftware.com/wiki/Left_4_Dead_Level_Creation)** / **[L4D2 Level Creation Guides](https://developer.valvesoftware.com/wiki/Left_4_Dead_2_Level_Creation)**
 
 ## Guides
 ### Technical Guides
